@@ -1,0 +1,9 @@
+arm,dtype,kind,parameters,parameter_bytes,consumed,pairs,first_step_max,maximum,over
+base,bfloat16,full-v-resume,161,702480384,120,2,0.0,0.0,0
+base,bfloat16,resume-v-resume,161,702480384,120,1,0.0,0.0,0
+base,float32,full-v-resume,161,702480384,120,2,0.0,1.000000000139778e-06,0
+base,float32,resume-v-resume,161,702480384,120,1,0.0,1.000000000139778e-06,0
+src,bfloat16,full-v-resume,161,702480384,120,2,0.0,0.0,0
+src,bfloat16,resume-v-resume,161,702480384,120,1,0.0,0.0,0
+src,float32,full-v-resume,161,702480384,120,2,0.0,1.000000000139778e-06,0
+src,float32,resume-v-resume,161,702480384,120,1,0.0,1.000000000139778e-06,0

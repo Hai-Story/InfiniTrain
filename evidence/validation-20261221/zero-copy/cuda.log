@@ -1,0 +1,42 @@
+label,calls,alias,tensor_buffers,dispatcher_calls,materialized_bytes
+fp32|slice,1000,1,0,0,0
+fp32|narrow,1000,1,0,0,0
+fp32|transpose,1000,1,0,0,0
+fp32|permute,1000,1,0,0,0
+fp32|view,1000,1,0,0,0
+fp32|reshape,1000,1,0,0,0
+fp32|expand,1000,1,0,0,0
+fp32|chunk,1000,1,0,0,0
+fp32|split,1000,1,0,0,0
+fp32|squeeze,1000,1,0,0,0
+fp32|unsqueeze,1000,1,0,0,0
+fp32|flatten,1000,1,0,0,0
+fp32|contiguous_identity,1000,1,0,0,0
+fp32|nested,1000,1,0,0,0
+fp32|contiguous_copy,10,0,10,10,20480
+fp32|reshape_copy,10,0,10,10,20480
+fp32|legacy_transpose,10,0,10,10,20480
+bf16|slice,1000,1,0,0,0
+bf16|narrow,1000,1,0,0,0
+bf16|transpose,1000,1,0,0,0
+bf16|permute,1000,1,0,0,0
+bf16|view,1000,1,0,0,0
+bf16|reshape,1000,1,0,0,0
+bf16|expand,1000,1,0,0,0
+bf16|chunk,1000,1,0,0,0
+bf16|split,1000,1,0,0,0
+bf16|squeeze,1000,1,0,0,0
+bf16|unsqueeze,1000,1,0,0,0
+bf16|flatten,1000,1,0,0,0
+bf16|contiguous_identity,1000,1,0,0,0
+bf16|nested,1000,1,0,0,0
+bf16|contiguous_copy,10,0,10,10,10240
+bf16|reshape_copy,10,0,10,10,10240
+bf16|legacy_transpose,10,0,10,10,10240
+Collecting data...
+Generating '/tmp/nsys-report-596f.qdstrm'
+[1/2] [0%                          ] views.nsys-rep[1/2] [0%                          ] views.nsys-rep[1/2] [==19%                       ] views.nsys-rep[1/2] [==========49%               ] views.nsys-rep[1/2] [===================79%      ] views.nsys-rep[1/2] [===================80%      ] views.nsys-rep[1/2] [========================100%] views.nsys-rep[1/2] [========================100%] views.nsys-rep
+[2/2] [0%                          ] views.sqlite[2/2] [1%                          ] views.sqlite[2/2] [2%                          ] views.sqlite[2/2] [3%                          ] views.sqlite[2/2] [4%                          ] views.sqlite[2/2] [5%                          ] views.sqlite[2/2] [6%                          ] views.sqlite[2/2] [7%                          ] views.sqlite[2/2] [8%                          ] views.sqlite[2/2] [9%                          ] views.sqlite[2/2] [10%                         ] views.sqlite[2/2] [11%                         ] views.sqlite[2/2] [12%                         ] views.sqlite[2/2] [13%                         ] views.sqlite[2/2] [14%                         ] views.sqlite[2/2] [=15%                        ] views.sqlite[2/2] [=16%                        ] views.sqlite[2/2] [=17%                        ] views.sqlite[2/2] [==18%                       ] views.sqlite[2/2] [==19%                       ] views.sqlite[2/2] [==20%                       ] views.sqlite[2/2] [==21%                       ] views.sqlite[2/2] [===22%                      ] views.sqlite[2/2] [===23%                      ] views.sqlite[2/2] [===24%                      ] views.sqlite[2/2] [====25%                     ] views.sqlite[2/2] [====26%                     ] views.sqlite[2/2] [====27%                     ] views.sqlite[2/2] [====28%                     ] views.sqlite[2/2] [=====29%                    ] views.sqlite[2/2] [=====30%                    ] views.sqlite[2/2] [=====31%                    ] views.sqlite[2/2] [=====32%                    ] views.sqlite[2/2] [======33%                   ] views.sqlite[2/2] [======34%                   ] views.sqlite[2/2] [======35%                   ] views.sqlite[2/2] [=======36%                  ] views.sqlite[2/2] [=======37%                  ] views.sqlite[2/2] [=======38%                  ] views.sqlite[2/2] [=======39%                  ] views.sqlite[2/2] [========40%                 ] views.sqlite[2/2] [========41%                 ] views.sqlite[2/2] [========42%                 ] views.sqlite[2/2] [=========43%                ] views.sqlite[2/2] [=========44%                ] views.sqlite[2/2] [=========45%                ] views.sqlite[2/2] [=========46%                ] views.sqlite[2/2] [==========47%               ] views.sqlite[2/2] [==========48%               ] views.sqlite[2/2] [==========49%               ] views.sqlite[2/2] [===========50%              ] views.sqlite[2/2] [===========51%              ] views.sqlite[2/2] [===========52%              ] views.sqlite[2/2] [===========53%              ] views.sqlite[2/2] [============54%             ] views.sqlite[2/2] [============55%             ] views.sqlite[2/2] [============56%             ] views.sqlite[2/2] [============57%             ] views.sqlite[2/2] [=============58%            ] views.sqlite[2/2] [=============59%            ] views.sqlite[2/2] [=============60%            ] views.sqlite[2/2] [==============61%           ] views.sqlite[2/2] [==============62%           ] views.sqlite[2/2] [==============63%           ] views.sqlite[2/2] [==============64%           ] views.sqlite[2/2] [===============65%          ] views.sqlite[2/2] [===============66%          ] views.sqlite[2/2] [===============67%          ] views.sqlite[2/2] [================68%         ] views.sqlite[2/2] [================69%         ] views.sqlite[2/2] [================70%         ] views.sqlite[2/2] [================71%         ] views.sqlite[2/2] [=================72%        ] views.sqlite[2/2] [=================73%        ] views.sqlite[2/2] [=================74%        ] views.sqlite[2/2] [==================75%       ] views.sqlite[2/2] [==================76%       ] views.sqlite[2/2] [==================77%       ] views.sqlite[2/2] [==================78%       ] views.sqlite[2/2] [===================79%      ] views.sqlite[2/2] [===================80%      ] views.sqlite[2/2] [===================81%      ] views.sqlite[2/2] [===================82%      ] views.sqlite[2/2] [====================83%     ] views.sqlite[2/2] [====================84%     ] views.sqlite[2/2] [====================85%     ] views.sqlite[2/2] [=====================86%    ] views.sqlite[2/2] [=====================87%    ] views.sqlite[2/2] [=====================88%    ] views.sqlite[2/2] [=====================89%    ] views.sqlite[2/2] [======================90%   ] views.sqlite[2/2] [======================91%   ] views.sqlite[2/2] [======================92%   ] views.sqlite[2/2] [=======================93%  ] views.sqlite[2/2] [=======================94%  ] views.sqlite[2/2] [=======================95%  ] views.sqlite[2/2] [=======================96%  ] views.sqlite[2/2] [========================97% ] views.sqlite[2/2] [========================98% ] views.sqlite[2/2] [========================99% ] views.sqlite[2/2] [========================100%] views.sqlite[2/2] [========================100%] views.sqlite
+Generated:
+	/mnt/data/work/validation-20261221/zero-copy/views.nsys-rep
+	/mnt/data/work/validation-20261221/zero-copy/views.sqlite

@@ -1,0 +1,10 @@
+index,commit,subject,build_test,host_rc,cuda_rc,commit_time
+1,3de122b5e3492b902ac28babfbd825cb482210b4,"feat(core): introduce strided tensor storage, capability dispatch, and differentiable views",OFF,0,0,2026-12-21T16:54:57+08:00
+2,31f84921b3a416fec9a34940228a19aa5141321a,"feat(kernels): support strided copy, indexing, and elementwise operations",OFF,0,0,2026-12-21T16:58:01+08:00
+3,ca1d0e64126c1a6d72365ca42b0a2462bf3eb9a0,"feat(linalg): support strided linear and batched matmul",OFF,0,0,2026-12-21T16:58:31+08:00
+4,48308ccc373ea6b032f41da1bd87564047602dae,"feat(norm): support strided normalization and softmax",OFF,0,0,2026-12-21T16:59:01+08:00
+5,9dbbe113e8ecb42a99b9c15fd315b1f685c75ec0,"feat(parallel): support strided transformer views and contiguous collective boundaries",OFF,0,0,2026-12-21T16:59:32+08:00
+6,e5aa9a5694ee50f5b730bd869546cb01e24f28c0,"perf(training): add configurable mempool threshold and minimal logit lifetime scope",OFF,0,0,2026-12-21T16:59:47+08:00
+7,418b65f2abccec32f70622cd3e886ef9ab1c1a73,"test(layout): validate strided semantics, distributed views, and backend signatures",ON,0,0,2026-12-21T17:01:30+08:00
+8,e4f028dcc5bd5f4df9f9be9b3ba7f9ac3904e485,"docs(layout): add tensor view and stride design specification",ON,0,0,2026-12-21T17:01:31+08:00
+9,24506698c7baca446e11f63269b7d5a2f5d1c349,"docs(contest): add HONOR_CODE.md and REFERENCE.md",ON,0,0,2026-12-21T17:01:33+08:00

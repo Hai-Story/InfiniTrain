@@ -1,0 +1,12 @@
+{
+  "case": "b40",
+  "arm": "pure_view",
+  "round": 2,
+  "tokens": 2560,
+  "ms": 159.9605,
+  "tok_s": 16003.9,
+  "peak_mb": 26345,
+  "reserved_mb": 27936,
+  "loss10": "3.509497",
+  "binary_sha256": "a4ce266b2f582b48"
+}

@@ -1,0 +1,9 @@
+Baseline: /mnt/data/work/runner-out/official/support-baseline/20261221/unknown_unknown/logs
+Test:     /mnt/data/work/runner-out/official/support-candidate/20261221/2026-fall-Hai-Story-T2-1_2450669/logs
+
+==================================================
+Overall Summary:
+  fp32:    1/1 test cases passed (threshold: 1e-05)
+  bfloat16: 3/3 test cases passed (threshold: 1e-02)
+  Total:   4/4 test cases passed
+==================================================

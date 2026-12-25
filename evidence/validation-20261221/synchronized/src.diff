@@ -1,0 +1,30 @@
+--- a/example/llama3/main.cc
++++ b/example/llama3/main.cc
+@@ -606,6 +606,7 @@
+ 
+     const bool last_step = step == FLAGS_num_iteration;
+ 
++    impl->SynchronizeDevice(device);
+     impl->ResetMemPoolHighWatermarks(device);
+ 
+     const auto iter_start = std::chrono::high_resolution_clock::now();
+@@ -719,11 +720,19 @@
+           static_cast<const float *>(lossf_tensor->To(Device()).DataPtr())[0];
+     }
+ 
++    impl->SynchronizeDevice(device);
+     const auto iter_end = std::chrono::high_resolution_clock::now();
+     const double duration_us =
+         std::chrono::duration<double, std::micro>(iter_end - iter_start)
+             .count();
+     const double tps = FLAGS_total_batch_size / (duration_us / 1e6);
++    {
++      const auto [peak, reserved] = impl->GetMemPoolPeakMB(device);
++      LOG(ERROR) << std::format("SYNC_MEASURE {} {} {} {:.5f} {} {}",
++                              step + 1, rank.GlobalRank(), device.index(),
++                              duration_us / 1000., peak, reserved);
++    }
++
+ 
+     if (rank.IsLastRank()) {
+       size_t used_mb = 0, reserved_mb = 0;

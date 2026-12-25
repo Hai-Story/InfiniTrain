@@ -1,0 +1,11 @@
+/mnt/data/work/src/build/cuda/llama3 --input_bin /mnt/data/work/assets/llama3/tiny_shakespeare_train.bin --llmc_filepath /mnt/data/work/assets/llama3/llama3.2_1B_fp32.bin --device cuda --num_iteration=10 --sequence_length=64 --dtype=bfloat16 --batch_size=4 --total_batch_size=256
+E20261221 17:40:17.577448 139860993318912 main.cc:731] step    1/10 | train loss 4.894387 | lr 1.00e-05 | (331.92 ms | 771 tok/s | peak used: 22871 MB | peak reserved: 23392 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:40:17.626652 139860993318912 main.cc:731] step    2/10 | train loss 4.548053 | lr 1.00e-05 | (48.94 ms | 5231 tok/s | peak used: 22871 MB | peak reserved: 24416 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:40:17.674985 139860993318912 main.cc:731] step    3/10 | train loss 4.144577 | lr 1.00e-05 | (48.29 ms | 5301 tok/s | peak used: 22871 MB | peak reserved: 24192 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:40:17.722471 139860993318912 main.cc:731] step    4/10 | train loss 4.320827 | lr 1.00e-05 | (47.45 ms | 5395 tok/s | peak used: 22871 MB | peak reserved: 24128 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:40:17.770677 139860993318912 main.cc:731] step    5/10 | train loss 3.970337 | lr 1.00e-05 | (48.17 ms | 5315 tok/s | peak used: 22871 MB | peak reserved: 24320 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:40:17.820563 139860993318912 main.cc:731] step    6/10 | train loss 3.992175 | lr 1.00e-05 | (49.85 ms | 5135 tok/s | peak used: 22871 MB | peak reserved: 24864 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:40:17.868965 139860993318912 main.cc:731] step    7/10 | train loss 4.029753 | lr 1.00e-05 | (48.37 ms | 5293 tok/s | peak used: 22871 MB | peak reserved: 24416 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:40:17.917281 139860993318912 main.cc:731] step    8/10 | train loss 3.497153 | lr 1.00e-05 | (48.28 ms | 5302 tok/s | peak used: 22871 MB | peak reserved: 24384 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:40:17.965326 139860993318912 main.cc:731] step    9/10 | train loss 3.617839 | lr 1.00e-05 | (48.01 ms | 5332 tok/s | peak used: 22871 MB | peak reserved: 24288 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:40:18.013788 139860993318912 main.cc:731] step   10/10 | train loss 3.711991 | lr 1.00e-05 | (48.43 ms | 5286 tok/s | peak used: 22871 MB | peak reserved: 24320 MB, DP=1, TP=1, SP=1, CP=1, PP=1)

@@ -1,0 +1,4 @@
+cmd: python3 -m black --check scripts infini_train example
+All done! ✨ 🍰 ✨
+11 files would be left unchanged.
+black_rc=0

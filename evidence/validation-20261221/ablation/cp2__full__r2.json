@@ -1,0 +1,12 @@
+{
+  "case": "cp2",
+  "arm": "full",
+  "round": 2,
+  "tokens": 1280,
+  "ms": 2922.6634,
+  "tok_s": 438.0,
+  "peak_mb": 28219,
+  "reserved_mb": 28320,
+  "loss10": "3.710448",
+  "binary_sha256": "a4ce266b2f582b48"
+}

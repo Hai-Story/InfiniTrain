@@ -1,0 +1,17 @@
+case,arm,round,ms,tokens,peak,reserved,log
+b40,baseline,1,206.857225,2560,28047,29920,b40__baseline__01.log
+b40,baseline,2,206.792715,2560,28047,29920,b40__baseline__02.log
+b40,candidate,1,154.57038,2560,24432,27552,b40__candidate__01.log
+b40,candidate,2,154.61894999999998,2560,24432,27552,b40__candidate__02.log
+b80u,baseline,1,449.70187999999996,5120,26607,28384,b80u__baseline__01.log
+b80u,baseline,2,449.65947,5120,26607,28384,b80u__baseline__02.log
+b80u,candidate,1,325.887435,5120,23017,25568,b80u__candidate__01.log
+b80u,candidate,2,325.84862,5120,23017,25568,b80u__candidate__02.log
+cp2,baseline,1,2955.08437,1280,29543,29728,cp2__baseline__01.log
+cp2,baseline,2,2980.301845,1280,29543,29728,cp2__baseline__02.log
+cp2,candidate,1,2953.088465,1280,28219,28320,cp2__candidate__01.log
+cp2,candidate,2,2932.98928,1280,28219,28320,cp2__candidate__02.log
+tp2sp,baseline,1,1630.76276,5120,21658,23232,tp2sp__baseline__01.log
+tp2sp,baseline,2,1633.545345,5120,21658,23264,tp2sp__baseline__02.log
+tp2sp,candidate,1,1513.041575,5120,17811,19296,tp2sp__candidate__01.log
+tp2sp,candidate,2,1512.628165,5120,17811,19296,tp2sp__candidate__02.log

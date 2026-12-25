@@ -1,0 +1,25 @@
+Baseline: /tmp/tmpz5x2j3zo/baseline
+Test:     /tmp/tmpz5x2j3zo/candidate
+
+==================================================
+Large improvements (>20%)
+==================================================
+[PASS] mixtral_1.log
+  average tok/s: 1730.78 vs 2181.33  (+26.0%)
+  effective steps: 9 vs 9 (step > 1)
+
+[PASS] mixtral_1_bfloat16.log
+  average tok/s: 1526.44 vs 1998.00  (+30.9%)
+  effective steps: 9 vs 9 (step > 1)
+
+[PASS] mixtral_2_bfloat16.log
+  average tok/s: 19161.56 vs 26245.00  (+37.0%)
+  effective steps: 9 vs 9 (step > 1)
+
+==================================================
+Summary: 6/6 test cases passed
+failed regressions : 0
+large improvements : 3
+within threshold   : 3
+total cases        : 6
+==================================================

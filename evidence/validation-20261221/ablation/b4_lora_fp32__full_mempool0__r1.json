@@ -1,0 +1,12 @@
+{
+  "case": "b4_lora_fp32",
+  "arm": "full_mempool0",
+  "round": 1,
+  "tokens": 256,
+  "ms": 34.4805,
+  "tok_s": 7424.5,
+  "peak_mb": 6547,
+  "reserved_mb": 6784,
+  "loss10": "4.313704",
+  "binary_sha256": "a4ce266b2f582b48"
+}

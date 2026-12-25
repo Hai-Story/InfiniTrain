@@ -1,0 +1,24 @@
+{
+  "binary_sha256": "ec0728bc2e4e2621ee31f7b65ed290e0a7dd907a04f063e4ef851cc281eb5790",
+  "commands": [
+    [
+      "/mnt/data/work/tmp/view-only/src/llama3",
+      "cpu"
+    ],
+    [
+      "nsys",
+      "profile",
+      "--trace=cuda,nvtx",
+      "--cpuctxsw=none",
+      "--sample=none",
+      "--export=sqlite",
+      "-o",
+      "/mnt/data/work/validation-20261221/zero-copy/views",
+      "/mnt/data/work/tmp/view-only/src/llama3",
+      "cuda"
+    ]
+  ],
+  "gpu": 0,
+  "cpu_exit": 0,
+  "cuda_exit": 0
+}

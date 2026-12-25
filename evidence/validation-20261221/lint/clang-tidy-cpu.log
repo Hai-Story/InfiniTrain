@@ -1,0 +1,6 @@
+Full scan database: 235 compile commands in /mnt/data/work/src/build/lint-cpu/clang-tidy-full
++ /mnt/data/miniconda3/envs/llvm18/bin/run-clang-tidy -p /mnt/data/work/src/build/lint-cpu/clang-tidy-full -config-file /mnt/data/work/src/.clang-tidy -j 12 -quiet -load /mnt/data/work/tmp/clang-tidy-plugin/InfiniTrainTidy.so
+Unique diagnostics: 0; raw diagnostics: 0; duplicates removed: 0.
+Raw log: /mnt/data/work/src/build/lint-cpu/clang-tidy-report/clang-tidy-raw.txt
+Deduplicated report: /mnt/data/work/src/build/lint-cpu/clang-tidy-report/clang-tidy-unique.txt
+clang_tidy_cpu_rc=0

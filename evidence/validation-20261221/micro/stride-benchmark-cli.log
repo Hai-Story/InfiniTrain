@@ -1,0 +1,7 @@
+final_rc=0
+force_rc=0
+pos_force_rc=0
+pos_dashforce_rc=0
+lead_force_rc=0
+dup_force_rc=2
+bogus_rc=2

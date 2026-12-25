@@ -1,0 +1,30 @@
+{
+  "case": "tp2sp",
+  "arm": "candidate",
+  "round": 1,
+  "tokens": 5120,
+  "command": [
+    "/mnt/data/work/tmp/synchronized/src/llama3",
+    "--input_bin",
+    "/mnt/data/work/assets/llama3/tiny_shakespeare_train.bin",
+    "--llmc_filepath",
+    "/mnt/data/work/assets/llama3/llama3.2_1B_fp32.bin",
+    "--device",
+    "cuda",
+    "--num_iteration=10",
+    "--sequence_length=64",
+    "--dtype=bfloat16",
+    "--batch_size=80",
+    "--total_batch_size=5120",
+    "--nthread_per_process=2",
+    "--tensor_parallel=2",
+    "--sequence_parallel=true",
+    "--tp_comm_overlap=true"
+  ],
+  "env": {
+    "OMP_NUM_THREADS": "4",
+    "CUDA_VISIBLE_DEVICES": "0,1"
+  },
+  "binary_sha256": "a4ce266b2f582b48fe55f8cc9680042bc653c75070bb4cd058c13bce6e5b62f7",
+  "returncode": 0
+}

@@ -1,0 +1,45 @@
+date_utc=2026-12-21T09:03:03Z
+src_head=24506698c7baca446e11f63269b7d5a2f5d1c349
+src_tree=4f8b623ebfa76458b156a2d6c9a2d025521a9fc2
+src_dirty=0
+base_head=9df8a0ce764ca5976d24911c77b763a3a8004c87
+base_dirty=0
+--- commits ---
+2450669 docs(contest): add HONOR_CODE.md and REFERENCE.md
+e4f028d docs(layout): add tensor view and stride design specification
+418b65f test(layout): validate strided semantics, distributed views, and backend signatures
+e5aa9a5 perf(training): add configurable mempool threshold and minimal logit lifetime scope
+9dbbe11 feat(parallel): support strided transformer views and contiguous collective boundaries
+48308cc feat(norm): support strided normalization and softmax
+ca1d0e6 feat(linalg): support strided linear and batched matmul
+31f8492 feat(kernels): support strided copy, indexing, and elementwise operations
+3de122b feat(core): introduce strided tensor storage, capability dispatch, and differentiable views
+--- diff --shortstat ---
+ 219 files changed, 34024 insertions(+), 7365 deletions(-)
+--- gpus ---
+index, name, memory.total [MiB], driver_version, compute_cap
+0, NVIDIA GeForce RTX 5090, 32607 MiB, 595.71.05, 12.0
+1, NVIDIA GeForce RTX 5090, 32607 MiB, 595.71.05, 12.0
+--- toolchain ---
+Cuda compilation tools, release 13.2, V13.2.51
+Build cuda_13.2.r13.2/compiler.37434383_0
+g++-13 (Ubuntu 13.4.0-6ubuntu1~22~ppa2) 13.4.0
+cmake version 3.31.10
+clang-format version 16.0.6 (https://github.com/ssciwr/clang-format-wheel 6ec821d5d3ffdd226d5475a0b5e1da6317e4d9a1)
+  LLVM version 18.1.8
+include-what-you-use 0.21 based on clang version 17.0.6 (https://github.com/conda-forge/clangdev-feedstock 8d7a58135ca9bf5ee26df8d4df19e052c3446255)
+python -m black, 26.12.0 (compiled: yes)
+nccl_linked=2.27.3
+torch 2.5.0+cu124 transformers 4.55.4 numpy 2.2.6
+--- assets sha256 ---
+assets/llama3/llama3.2_1B_fp32.bin: OK
+assets/llama3/lora-r8-alpha16.bin: OK
+assets/llama3/tiny_shakespeare_train.bin: OK
+assets/llama3/tiny_shakespeare_val.bin: OK
+assets/gpt2/gpt2_124M.bin: OK
+assets/gpt2/gpt2_tokenizer.bin: OK
+assets/gpt2/lora-r8-alpha16.bin: OK
+assets/gpt2/tiny_shakespeare_train.bin: OK
+assets/gpt2/tiny_shakespeare_val.bin: OK
+assets/mixtral/tiny_seed20261216.bin: OK
+assets/mixtral/mixtral_megatron_export.bin: OK

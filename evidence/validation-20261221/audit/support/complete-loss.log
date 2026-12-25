@@ -1,0 +1,9 @@
+Baseline: /tmp/tmpc40fa0qt/baseline
+Test:     /tmp/tmpc40fa0qt/candidate
+
+==================================================
+Overall Summary:
+  fp32:    0/0 test cases passed (threshold: 1e-05)
+  bfloat16: 3/3 test cases passed (threshold: 1e-02)
+  Total:   3/3 test cases passed
+==================================================

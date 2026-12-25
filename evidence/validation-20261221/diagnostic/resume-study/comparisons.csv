@@ -1,0 +1,13 @@
+arm,dtype,kind,a,b,initial_delta,max_delta,mae,first_difference,over
+base,bfloat16,full-v-resume,full,repeat-1,0.0,0.0,0.0,,0
+base,bfloat16,full-v-resume,full,repeat-2,0.0,0.0,0.0,,0
+base,bfloat16,resume-v-resume,repeat-1,repeat-2,0.0,0.0,0.0,,0
+base,float32,full-v-resume,full,repeat-1,0.0,1.000000000139778e-06,3.000000000419334e-07,37,0
+base,float32,full-v-resume,full,repeat-2,0.0,1.000000000139778e-06,4.5000000006290006e-07,37,0
+base,float32,resume-v-resume,repeat-1,repeat-2,0.0,1.000000000139778e-06,2.500000000349445e-07,42,0
+src,bfloat16,full-v-resume,full,repeat-1,0.0,0.0,0.0,,0
+src,bfloat16,full-v-resume,full,repeat-2,0.0,0.0,0.0,,0
+src,bfloat16,resume-v-resume,repeat-1,repeat-2,0.0,0.0,0.0,,0
+src,float32,full-v-resume,full,repeat-1,0.0,1.000000000139778e-06,5.00000000069889e-08,46,0
+src,float32,full-v-resume,full,repeat-2,0.0,0.0,0.0,,0
+src,float32,resume-v-resume,repeat-1,repeat-2,0.0,1.000000000139778e-06,5.00000000069889e-08,46,0

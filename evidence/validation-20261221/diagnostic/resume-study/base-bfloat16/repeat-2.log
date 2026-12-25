@@ -1,0 +1,24 @@
+[COMMAND] /mnt/data/work/base/build/cuda/gpt2 --input_bin /mnt/data/work/assets/gpt2/tiny_shakespeare_train.bin --llmc_filepath /mnt/data/work/assets/gpt2/gpt2_124M.bin --device cuda --dtype=bfloat16 --num_iteration=50 --save_interval=10 --load=/mnt/data/work/tmp/gpt2-resume-9sddebug/full/iter_0000030 --save=/mnt/data/work/tmp/gpt2-resume-9sddebug/tmp6r6pdcbv/continued
+E20261221 20:54:58.999069 140077547393024 main.cc:754] step   31/50 | train loss 4.751771 | lr 1.00e-04 | (128.51 ms | 1992 tok/s | peak used:  1397 MB | peak reserved:  1536 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:54:59.015405 140077547393024 main.cc:754] step   32/50 | train loss 4.749708 | lr 1.00e-04 | (15.94 ms | 16060 tok/s | peak used:  1397 MB | peak reserved:  1696 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:54:59.031301 140077547393024 main.cc:754] step   33/50 | train loss 4.524783 | lr 1.00e-04 | (15.86 ms | 16141 tok/s | peak used:  1397 MB | peak reserved:  1856 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:54:59.047138 140077547393024 main.cc:754] step   34/50 | train loss 4.938132 | lr 1.00e-04 | (15.80 ms | 16198 tok/s | peak used:  1397 MB | peak reserved:  1952 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:54:59.063044 140077547393024 main.cc:754] step   35/50 | train loss 5.005218 | lr 1.00e-04 | (15.87 ms | 16129 tok/s | peak used:  1397 MB | peak reserved:  2048 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:54:59.079020 140077547393024 main.cc:754] step   36/50 | train loss 5.060095 | lr 1.00e-04 | (15.94 ms | 16056 tok/s | peak used:  1397 MB | peak reserved:  2144 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:54:59.094877 140077547393024 main.cc:754] step   37/50 | train loss 4.974315 | lr 1.00e-04 | (15.82 ms | 16177 tok/s | peak used:  1397 MB | peak reserved:  2176 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:54:59.110725 140077547393024 main.cc:754] step   38/50 | train loss 4.530041 | lr 1.00e-04 | (15.82 ms | 16185 tok/s | peak used:  1397 MB | peak reserved:  2304 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:54:59.126496 140077547393024 main.cc:754] step   39/50 | train loss 4.821765 | lr 1.00e-04 | (15.74 ms | 16265 tok/s | peak used:  1397 MB | peak reserved:  2336 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:54:59.142370 140077547393024 main.cc:754] step   40/50 | train loss 4.725269 | lr 1.00e-04 | (15.84 ms | 16159 tok/s | peak used:  1397 MB | peak reserved:  2336 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:55:00.276768 140077547393024 checkpoint.cc:679] [CKPT] SaveLocalShard done: dir="/mnt/data/work/tmp/gpt2-resume-9sddebug/tmp6r6pdcbv/continued/iter_0000040/rank_000000"
+E20261221 20:55:00.295538 140077547393024 main.cc:754] step   41/50 | train loss 4.759470 | lr 1.00e-04 | (16.55 ms | 15471 tok/s | peak used:  1397 MB | peak reserved:  2368 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:55:00.311305 140077547393024 main.cc:754] step   42/50 | train loss 4.739792 | lr 1.00e-04 | (15.73 ms | 16277 tok/s | peak used:  1397 MB | peak reserved:  2368 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:55:00.327222 140077547393024 main.cc:754] step   43/50 | train loss 4.417700 | lr 1.00e-04 | (15.88 ms | 16118 tok/s | peak used:  1397 MB | peak reserved:  2368 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:55:00.343126 140077547393024 main.cc:754] step   44/50 | train loss 4.299581 | lr 1.00e-04 | (15.87 ms | 16130 tok/s | peak used:  1397 MB | peak reserved:  2400 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:55:00.358805 140077547393024 main.cc:754] step   45/50 | train loss 4.458914 | lr 1.00e-04 | (15.64 ms | 16369 tok/s | peak used:  1397 MB | peak reserved:  2400 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:55:00.374694 140077547393024 main.cc:754] step   46/50 | train loss 4.354692 | lr 1.00e-04 | (15.86 ms | 16146 tok/s | peak used:  1397 MB | peak reserved:  2464 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:55:00.390466 140077547393024 main.cc:754] step   47/50 | train loss 4.604184 | lr 1.00e-04 | (15.74 ms | 16263 tok/s | peak used:  1397 MB | peak reserved:  2464 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:55:00.406342 140077547393024 main.cc:754] step   48/50 | train loss 4.518109 | lr 1.00e-04 | (15.82 ms | 16177 tok/s | peak used:  1397 MB | peak reserved:  2464 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:55:00.422161 140077547393024 main.cc:754] step   49/50 | train loss 4.755912 | lr 1.00e-04 | (15.77 ms | 16238 tok/s | peak used:  1397 MB | peak reserved:  2464 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:55:00.438090 140077547393024 main.cc:754] step   50/50 | train loss 4.651604 | lr 1.00e-04 | (15.90 ms | 16104 tok/s | peak used:  1397 MB | peak reserved:  2464 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 20:55:01.547634 140077547393024 checkpoint.cc:679] [CKPT] SaveLocalShard done: dir="/mnt/data/work/tmp/gpt2-resume-9sddebug/tmp6r6pdcbv/continued/iter_0000050/rank_000000"
+[EXIT_CODE] 0

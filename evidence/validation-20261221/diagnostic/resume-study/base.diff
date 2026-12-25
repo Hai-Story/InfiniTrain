@@ -1,0 +1,13 @@
+--- a/example/gpt2/main.cc
++++ b/example/gpt2/main.cc
+@@ -621,6 +621,10 @@
+     });
+   };
+ 
++  CHECK_EQ(start_step, 30);
++  save_checkpoint(std::filesystem::path(FLAGS_save) / "checkpoint_step_000030",
++                  start_step);
++  return;
+   LOG(INFO) << "start training";
+ 
+   for (int step = start_step; step < FLAGS_num_iteration + 1; ++step) {

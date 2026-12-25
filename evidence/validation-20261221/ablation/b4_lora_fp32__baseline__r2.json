@@ -1,0 +1,12 @@
+{
+  "case": "b4_lora_fp32",
+  "arm": "baseline",
+  "round": 2,
+  "tokens": 256,
+  "ms": 42.9138,
+  "tok_s": 5965.4,
+  "peak_mb": 6749,
+  "reserved_mb": 7008,
+  "loss10": "4.313704",
+  "binary_sha256": "4c6c2e9770b7f7ce"
+}

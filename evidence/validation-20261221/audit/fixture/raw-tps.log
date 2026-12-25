@@ -1,0 +1,36 @@
+Baseline: /mnt/data/work/runner-out/official/fixture-baseline/20261221/unknown_unknown/logs
+Test:     /mnt/data/work/runner-out/official/fixture-candidate/20261221/2026-fall-Hai-Story-T2-1_2450669/logs
+
+==================================================
+Large improvements (>20%)
+==================================================
+[PASS] mixtral_1.log
+  average tok/s: 1901.11 vs 2392.11  (+25.8%)
+  effective steps: 9 vs 9 (step > 1)
+
+[PASS] mixtral_1_bfloat16.log
+  average tok/s: 1684.44 vs 2260.78  (+34.2%)
+  effective steps: 9 vs 9 (step > 1)
+
+[PASS] mixtral_2.log
+  average tok/s: 15199.00 vs 18248.78  (+20.1%)
+  effective steps: 9 vs 9 (step > 1)
+
+[PASS] mixtral_2_bfloat16.log
+  average tok/s: 19982.00 vs 26743.44  (+33.8%)
+  effective steps: 9 vs 9 (step > 1)
+
+==================================================
+FAILED regressions (>20%)
+==================================================
+[FAIL] test_summary.log
+  average tok/s: 0.00 vs 0.00  (+0.0%)
+  effective steps: 0 vs 0 (step > 1)
+
+==================================================
+Summary: 6/7 test cases passed
+failed regressions : 1
+large improvements : 4
+within threshold   : 2
+total cases        : 7
+==================================================

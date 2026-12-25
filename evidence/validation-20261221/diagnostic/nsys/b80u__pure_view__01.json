@@ -1,0 +1,8 @@
+{
+  "case": "b80u",
+  "arm": "pure_view",
+  "index": 1,
+  "profile": true,
+  "exit_code": 0,
+  "tokens_per_step": 5120
+}

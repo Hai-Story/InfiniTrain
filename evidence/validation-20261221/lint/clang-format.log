@@ -1,0 +1,2 @@
+cmd: python3 scripts/clang_format_diff.py --all --check --clang-format clang-format-16
+clang_format_rc=0

@@ -1,0 +1,31 @@
+=== host: test_privateuse1_backend (incl. OfficialMaca 103-kernel check) ===
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261221 17:12:42.569682 139865485390592 param_and_grad_buffer.cc:732] ParamAndGradBuffer: numel_unpadded=256, numel (padded)=256
+I20261221 17:12:42.569811 139865485390592 param_and_grad_buffer.cc:732] ParamAndGradBuffer: numel_unpadded=6, numel (padded)=128
+[==========] 36 tests from 1 test suite ran. (4 ms total)
+[  PASSED  ] 36 tests.
+=== cuda: test_strided_linear_matmul ===
+=== cuda: ctest distributed views & collectives ===
+Internal ctest changing into directory: /mnt/data/work/src/build/cuda
+Test project /mnt/data/work/src/build/cuda
+    Start 660: StrideCollectiveCUDA
+1/6 Test #660: StrideCollectiveCUDA ......................   Passed    1.08 sec
+    Start 661: StrideCollectiveMultiGPU
+2/6 Test #661: StrideCollectiveMultiGPU ..................   Passed    1.23 sec
+    Start 662: TensorParallelOverlap
+3/6 Test #662: TensorParallelOverlap .....................   Passed    1.48 sec
+    Start 663: DistributedView.ReducerStridedGradient
+4/6 Test #663: DistributedView.ReducerStridedGradient ....   Passed    1.15 sec
+    Start 664: DistributedView.ZeROBucketShards
+5/6 Test #664: DistributedView.ZeROBucketShards ..........   Passed    1.11 sec
+    Start 665: DistributedView.PipelineOffsetRoundTrip
+6/6 Test #665: DistributedView.PipelineOffsetRoundTrip ...   Passed    1.05 sec
+
+100% tests passed, 0 tests failed out of 6
+
+Label Time Summary:
+accelerator    =   7.10 sec*proc (6 tests)
+cuda           =   7.10 sec*proc (6 tests)
+hardware       =   6.02 sec*proc (5 tests)
+
+Total Test time (real) =   7.12 sec

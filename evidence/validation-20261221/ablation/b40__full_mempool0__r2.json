@@ -1,0 +1,12 @@
+{
+  "case": "b40",
+  "arm": "full_mempool0",
+  "round": 2,
+  "tokens": 2560,
+  "ms": 154.7226,
+  "tok_s": 16545.7,
+  "peak_mb": 24432,
+  "reserved_mb": 27552,
+  "loss10": "3.510064",
+  "binary_sha256": "a4ce266b2f582b48"
+}

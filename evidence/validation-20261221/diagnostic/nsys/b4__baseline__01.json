@@ -1,0 +1,36 @@
+{
+  "case": "b4",
+  "arm": "baseline",
+  "index": 1,
+  "profile": true,
+  "env": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "OMP_NUM_THREADS": "4"
+  },
+  "args": [
+    "nsys",
+    "profile",
+    "--trace=cuda",
+    "--sample=none",
+    "--cpuctxsw=none",
+    "--export=sqlite",
+    "-o",
+    "/mnt/data/work/validation-20261221/diagnostic/nsys/b4__baseline__01",
+    "/mnt/data/work/base/build/cuda/llama3",
+    "--input_bin",
+    "/mnt/data/work/assets/llama3/tiny_shakespeare_train.bin",
+    "--llmc_filepath",
+    "/mnt/data/work/assets/llama3/llama3.2_1B_fp32.bin",
+    "--device",
+    "cuda",
+    "--num_iteration=10",
+    "--sequence_length=64",
+    "--dtype=bfloat16",
+    "--batch_size=4",
+    "--total_batch_size=256"
+  ],
+  "binary_sha256": "abd71d63a88f5d0966cd92516150abcca0f42ace2c3504b7c379aa1b458d88d4",
+  "tokens_per_step": 256,
+  "exit_code": 0,
+  "elapsed_s": 16.487
+}

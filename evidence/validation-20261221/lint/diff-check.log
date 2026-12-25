@@ -1,0 +1,2 @@
+cmd: git diff --check 9df8a0ce764ca5976d24911c77b763a3a8004c87..HEAD
+diff_check_rc=0

@@ -1,0 +1,17 @@
+/mnt/data/work/base/build/cuda/llama3 --input_bin /mnt/data/work/assets/llama3/tiny_shakespeare_train.bin --llmc_filepath /mnt/data/work/assets/llama3/llama3.2_1B_fp32.bin --device cuda --num_iteration=10 --sequence_length=64 --dtype=bfloat16 --batch_size=80 --total_batch_size=5120
+F20261221 17:41:40.449210 140340997836800 cuda_guard_impl.cc:289] CUDA Error: out of memory at /mnt/data/work/base/infini_train/src/core/runtime/cuda/cuda_guard_impl.cc:289
+    @     0x7fa3af6701d0  google::LogMessage::Fail()
+    @     0x7fa3af670b27  google::LogMessageFatal::~LogMessageFatal()
+    @     0x5571e871a6a7  infini_train::core::cuda::CudaGuardImpl::MallocAsync(void**, unsigned long, infini_train::core::Stream*)
+    @     0x5571e88347ae  infini_train::TensorBuffer::TensorBuffer(infini_train::Device, unsigned long)
+    @     0x5571e8836a69  infini_train::Tensor::Tensor(std::vector<long, std::allocator<long> > const&, infini_train::DataType, infini_train::Device, bool)
+    @     0x5571e88d528f  infini_train::kernels::cuda::Cast(std::shared_ptr<infini_train::Tensor>, infini_train::DataType)
+    @     0x5571e883b449  infini_train::Tensor::To(infini_train::DataType)
+    @     0x5571e86b266a  infini_train::autograd::Function::Apply(std::vector<std::shared_ptr<infini_train::Tensor>, std::allocator<std::shared_ptr<infini_train::Tensor> > > const&)
+    @     0x5571e8760deb  infini_train::nn::CrossEntropyLoss::Forward(std::vector<std::shared_ptr<infini_train::Tensor>, std::allocator<std::shared_ptr<infini_train::Tensor> > > const&)
+    @     0x5571e8763958  infini_train::nn::Module::operator()(std::vector<std::shared_ptr<infini_train::Tensor>, std::allocator<std::shared_ptr<infini_train::Tensor> > > const&)
+    @     0x5571e867b6a1  Train(infini_train::nn::parallel::Rank const&)
+    @     0x5571e8631dbe  main
+    @     0x7fa38d029d90  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x29d8f)
+    @     0x7fa38d029e40  __libc_start_main
+    @     0x5571e8674c45  _start

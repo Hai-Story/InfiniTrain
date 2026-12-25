@@ -1,0 +1,12 @@
+{
+  "case": "tp2sp",
+  "arm": "full_mempool0",
+  "round": 2,
+  "tokens": 5120,
+  "ms": 1511.7576,
+  "tok_s": 3386.8,
+  "peak_mb": 17811,
+  "reserved_mb": 19296,
+  "loss10": "3.409847",
+  "binary_sha256": "a4ce266b2f582b48"
+}

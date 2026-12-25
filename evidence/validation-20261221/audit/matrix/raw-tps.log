@@ -1,0 +1,52 @@
+Baseline: /mnt/data/work/runner-out/official/baseline/20261221/unknown_unknown/logs
+Test:     /mnt/data/work/runner-out/official/candidate/20261221/2026-fall-Hai-Story-T2-1_2450669/logs
+
+==================================================
+Large improvements (>20%)
+==================================================
+[PASS] llama3_1_bfloat16.log
+  average tok/s: 4310.11 vs 5285.33  (+22.6%)
+  effective steps: 9 vs 9 (step > 1)
+
+[PASS] llama3_2_b40_bfloat16.log
+  average tok/s: 13646.67 vs 16691.00  (+22.3%)
+  effective steps: 9 vs 9 (step > 1)
+
+[PASS] llama3_2_lora_bfloat16.log
+  average tok/s: 16740.89 vs 20182.56  (+20.6%)
+  effective steps: 9 vs 9 (step > 1)
+
+[PASS] llama3_ckpt_bfloat16.log
+  average tok/s: 4583.00 vs 5786.31  (+26.3%)
+  effective steps: 49 vs 49 (step > 1)
+
+[PASS] llama3_ckpt_bfloat16_resume.log
+  average tok/s: 4335.35 vs 5328.65  (+22.9%)
+  effective steps: 20 vs 20 (step > 1)
+
+==================================================
+FAILED regressions (>20%)
+==================================================
+[FAIL] llama3_2.log
+  average tok/s: 0.00 vs 0.00  (+0.0%)
+  effective steps: 0 vs 0 (step > 1)
+
+[FAIL] llama3_2_bfloat16.log
+  average tok/s: 0.00 vs 0.00  (+0.0%)
+  effective steps: 0 vs 0 (step > 1)
+
+[FAIL] llama3_2_recompute_block2_bfloat16.log
+  average tok/s: 0.00 vs 0.00  (+0.0%)
+  effective steps: 0 vs 0 (step > 1)
+
+[FAIL] test_summary.log
+  average tok/s: 0.00 vs 0.00  (+0.0%)
+  effective steps: 0 vs 0 (step > 1)
+
+==================================================
+Summary: 75/79 test cases passed
+failed regressions : 4
+large improvements : 5
+within threshold   : 70
+total cases        : 79
+==================================================

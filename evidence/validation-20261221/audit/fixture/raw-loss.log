@@ -1,0 +1,32 @@
+Baseline: /mnt/data/work/runner-out/official/fixture-baseline/20261221/unknown_unknown/logs
+Test:     /mnt/data/work/runner-out/official/fixture-candidate/20261221/2026-fall-Hai-Story-T2-1_2450669/logs
+
+Comparing mixtral_1_bfloat16.log (bfloat16, threshold: 1e-02):
+  Step 8: 10.980750 vs 10.967341 ✗ (diff: 1.34e-02, 0.1221%)
+  Step 9: 11.110312 vs 11.148007 ✗ (diff: 3.77e-02, 0.3381%)
+  Step 10: 11.299564 vs 11.315508 ✗ (diff: 1.59e-02, 0.1409%)
+  Summary: 7/10 steps matched
+
+Comparing mixtral_2.log (fp32, threshold: 1e-05):
+  Step 6: 10.844782 vs 10.844712 ✗ (diff: 7.00e-05, 0.0006%)
+  Step 7: 10.752691 vs 10.752860 ✗ (diff: 1.69e-04, 0.0016%)
+  Step 8: 10.761748 vs 10.761691 ✗ (diff: 5.70e-05, 0.0005%)
+  Step 9: 10.748916 vs 10.748818 ✗ (diff: 9.80e-05, 0.0009%)
+  Step 10: 10.626065 vs 10.626035 ✗ (diff: 3.00e-05, 0.0003%)
+  Summary: 5/10 steps matched
+
+Comparing mixtral_ep2_fp32.log (fp32, threshold: 1e-05):
+  Step 4: 11.078498 vs 11.078560 ✗ (diff: 6.20e-05, 0.0006%)
+  Step 5: 10.953133 vs 10.953089 ✗ (diff: 4.40e-05, 0.0004%)
+  Step 6: 10.844658 vs 10.844616 ✗ (diff: 4.20e-05, 0.0004%)
+  Step 7: 10.752626 vs 10.752739 ✗ (diff: 1.13e-04, 0.0011%)
+  Step 9: 10.748707 vs 10.748739 ✗ (diff: 3.20e-05, 0.0003%)
+  Step 10: 10.625986 vs 10.626001 ✗ (diff: 1.50e-05, 0.0001%)
+  Summary: 4/10 steps matched
+
+==================================================
+Overall Summary:
+  fp32:    2/4 test cases passed (threshold: 1e-05)
+  bfloat16: 2/3 test cases passed (threshold: 1e-02)
+  Total:   4/7 test cases passed
+==================================================

@@ -1,0 +1,12 @@
+{
+  "compile": null,
+  "run": [
+    "/mnt/data/work/src/build/cuda/tests/benchmarks/stride_benchmark",
+    "cuda",
+    "float32"
+  ],
+  "source": "/mnt/data/work/src",
+  "build": null,
+  "legacy": false,
+  "timing": "device stream events"
+}

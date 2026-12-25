@@ -1,0 +1,344 @@
+commit 24506698c7baca446e11f63269b7d5a2f5d1c349
+Author:     Hai-Story <Hai-Story@users.noreply.github.com>
+AuthorDate: Mon Dec 21 17:01:33 2026 +0800
+Commit:     Hai-Story <Hai-Story@users.noreply.github.com>
+CommitDate: Mon Dec 21 17:01:33 2026 +0800
+
+    docs(contest): add HONOR_CODE.md and REFERENCE.md
+    
+    - Keep competition compliance attachments isolated in the final commit so upstream maintainers can drop this commit cleanly when merging
+
+ HONOR_CODE.md | 59 +++++++++++++++++++++++++++++++++++++++
+ REFERENCE.md  | 89 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 148 insertions(+)
+
+commit e4f028dcc5bd5f4df9f9be9b3ba7f9ac3904e485
+Author:     Hai-Story <Hai-Story@users.noreply.github.com>
+AuthorDate: Mon Dec 21 17:01:31 2026 +0800
+Commit:     Hai-Story <Hai-Story@users.noreply.github.com>
+CommitDate: Mon Dec 21 17:01:31 2026 +0800
+
+    docs(layout): add tensor view and stride design specification
+    
+    - Document storage/stride metadata, ForkVersionDomain, Dispatcher capability contracts, L0/L1/L2 PrivateUse1 boundaries, INFINITRAIN_GRID_CONSTANT, GemmParams ABI compatibility, and ablation env flags
+
+ docs/tensor_view_stride_design.md | 312 ++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 312 insertions(+)
+
+commit 418b65f2abccec32f70622cd3e886ef9ab1c1a73
+Author:     Hai-Story <Hai-Story@users.noreply.github.com>
+AuthorDate: Mon Dec 21 17:01:30 2026 +0800
+Commit:     Hai-Story <Hai-Story@users.noreply.github.com>
+CommitDate: Mon Dec 21 17:01:30 2026 +0800
+
+    test(layout): validate strided semantics, distributed views, and backend signatures
+    
+    - Add unit, property, PyTorch parity, distributed view, collective overlap, and FakePrivateUse1 L0/L1/L2 backend suites
+    - Add OfficialMacaBackendSignaturesMatchCoreDispatch verifying 103 official InfiniTrain-Backends MACA kernel signatures against core dispatch via standalone KernelFunction checks
+    - Add explicit GemmParams::{A, B, C} assertions in test_strided_linear_matmul.cc and remove tiled cross-entropy-only tests
+
+ scripts/generate_stride_reference.py               |  460 ++++++
+ scripts/run_stride_benchmark.py                    |  184 +++
+ tests/CMakeLists.txt                               |    4 +
+ tests/autograd/test_activation_checkpoint.cc       |  196 ++-
+ tests/autograd/test_autograd.cc                    |  809 +++++++++-
+ .../autograd/test_autograd_elementwise_backward.cc |   88 +-
+ tests/autograd/test_autograd_linear_forward.cc     |   42 +-
+ tests/autograd/test_autograd_loss.cc               |  339 +++-
+ tests/autograd/test_autograd_matmul_backward.cc    |   65 +-
+ tests/autograd/test_autograd_matmul_forward.cc     |   29 +-
+ .../test_autograd_normalization_forward.cc         |   68 +-
+ tests/autograd/test_autograd_transform_backward.cc |  186 ++-
+ tests/autograd/test_autograd_transform_forward.cc  |   85 +-
+ tests/backend/CMakeLists.txt                       |    2 +-
+ tests/backend/fake_privateuse1_runtime.cc          |  187 +++
+ tests/backend/fake_privateuse1_runtime.h           |  123 ++
+ tests/backend/test_privateuse1_backend.cc          | 1622 ++++++++++++++++++--
+ .../backend/test_privateuse1_backend_validation.cc |   30 +
+ tests/backend/test_stream_guard.cc                 |   65 +
+ tests/benchmarks/CMakeLists.txt                    |    4 +
+ tests/benchmarks/stride_benchmark.cc               |  429 ++++++
+ tests/checkpoint/test_checkpoint_serialization.cc  |   97 +-
+ tests/common/layout_test_support.h                 |  110 ++
+ tests/common/test_utils.cc                         |   18 +
+ tests/common/test_utils.h                          |   31 +-
+ tests/dataloader/test_dataloader.cc                |   24 +-
+ tests/distributed/CMakeLists.txt                   |    1 +
+ tests/hook/test_hook.cc                            |    5 +-
+ tests/lora/test_lora.cc                            |    4 +-
+ tests/optimizer/test_lr_scheduler.cc               |   26 +-
+ tests/optimizer/test_optimizer_bucket_padding.cc   |  103 +-
+ tests/parallel/CMakeLists.txt                      |   49 +-
+ tests/parallel/test_context_parallel.cc            |  359 ++++-
+ tests/parallel/test_context_parallel_main.cc       |    4 +
+ tests/parallel/test_sequence_chunk.cc              |   85 +
+ tests/parallel/test_stride_collective.cc           |  705 +++++++++
+ tests/tensor/CMakeLists.txt                        |   14 +-
+ tests/tensor/cpu_only/layout_test_utils.h          |   50 +
+ tests/tensor/cpu_only/test_layout_operators.cc     |  617 ++++++++
+ tests/tensor/cpu_only/test_stride_feedback.cc      |  682 ++++++++
+ tests/tensor/cpu_only/test_tensor_copy.cc          |   33 +-
+ tests/tensor/cpu_only/test_tensor_layout.cc        |  974 ++++++++++++
+ tests/tensor/cpu_only/test_view_geometry.cc        |   84 +
+ tests/tensor/parity/CMakeLists.txt                 |    4 +
+ tests/tensor/parity/parity_test_utils.h            |   33 +
+ tests/tensor/parity/stride_pytorch_reference.inc   | 1204 +++++++++++++++
+ tests/tensor/parity/tensor_reference.h             |   77 +
+ tests/tensor/parity/test_layout_chains.cc          |  861 +++++++++++
+ tests/tensor/parity/test_tensor_pytorch.cc         |  853 ++++++++++
+ tests/tensor/parity/test_tensor_training.cc        |  259 ++++
+ tests/tensor/strided_ops_test_common.h             |  102 ++
+ tests/tensor/tensor_test_utils.h                   |   82 +
+ tests/tensor/test_embedding_accumulate.cc          |  410 +++++
+ tests/tensor/test_strided_dispatch.cc              | 1071 +++++++++++++
+ tests/tensor/test_strided_elementwise.cc           | 1100 +++++++++++++
+ tests/tensor/test_strided_indexing.cc              |  360 +++++
+ tests/tensor/test_strided_layernorm.cc             |  232 +++
+ tests/tensor/test_strided_linear_matmul.cc         | 1037 +++++++++++++
+ tests/tensor/test_strided_mutation.cc              |  110 ++
+ tests/tensor/test_strided_reduction.cc             |  291 ++++
+ tests/tensor/test_strided_rmsnorm.cc               |  147 ++
+ tests/tensor/test_tensor_accelerator_copy.cc       |  142 +-
+ tests/tensor/test_tensor_copy.cc                   |    4 +-
+ tests/transformer/test_qwen3_architecture.cc       |    5 +-
+ tests/transformer/test_transformer_architecture.cc |  757 ++++++++-
+ 65 files changed, 17982 insertions(+), 251 deletions(-)
+
+commit e5aa9a5694ee50f5b730bd869546cb01e24f28c0
+Author:     Hai-Story <Hai-Story@users.noreply.github.com>
+AuthorDate: Mon Dec 21 16:59:47 2026 +0800
+Commit:     Hai-Story <Hai-Story@users.noreply.github.com>
+CommitDate: Mon Dec 21 16:59:47 2026 +0800
+
+    perf(training): add configurable mempool threshold and minimal logit lifetime scope
+    
+    - Configure CUDA default mempool release threshold via INFINITRAIN_CUDA_MEMPOOL_RELEASE_THRESHOLD_MB (default 512 MiB; 0 under PURE_LAYOUT_ABLATION) with non-fatal error handling on unsupported runtimes
+    - Clear non-success errors in CudaGuardImpl::StagesHostCopy
+    - Keep example/llama3/main.cc minimal with only a scoped logits lifetime block (removing out-of-scope tiled cross-entropy flags and ForwardFeatures)
+
+ .gitignore                                         |  1 +
+ example/llama3/main.cc                             | 14 +++++----
+ .../src/core/runtime/cuda/cuda_guard_impl.cc       | 35 ++++++++++++++++++++++
+ 3 files changed, 44 insertions(+), 6 deletions(-)
+
+commit 9dbbe113e8ecb42a99b9c15fd315b1f685c75ec0
+Author:     Hai-Story <Hai-Story@users.noreply.github.com>
+AuthorDate: Mon Dec 21 16:59:32 2026 +0800
+Commit:     Hai-Story <Hai-Story@users.noreply.github.com>
+CommitDate: Mon Dec 21 16:59:32 2026 +0800
+
+    feat(parallel): support strided transformer views and contiguous collective boundaries
+    
+    - Enable zero-copy ViewRotary, 5D GQA KV broadcast views, strided QK-Norm, and view-based MoE expert splitting across Transformer modules
+    - Move comm helpers to device-independent kernels/common/comm.cc and co-commit autograd/comm with ScatterWithSizes in process_group.h
+    - Snapshot overlapping ProcessGroup::Scatter, AlltoAll (including same-address aliasing), and BatchSendRecv send buffers via force_pack
+    - Keep sequence-major reduction order for pure FP32 RowParallelLinear wgrad while retaining BF16/mixed-precision zero-D2D fast paths
+
+ infini_train/include/autograd/comm.h               |  13 +-
+ .../include/nn/modules/transformer/transformer.h   |  17 +
+ .../include/nn/modules/transformer/utils.h         |  14 +-
+ infini_train/include/nn/parallel/process_group.h   |  12 +-
+ infini_train/include/nn/parallel/tensor_parallel.h |   8 +-
+ infini_train/include/nn/parallel/work.h            |  24 +-
+ infini_train/src/autograd/comm.cc                  |  76 +-
+ infini_train/src/kernels/common/comm.cc            | 175 +++++
+ infini_train/src/kernels/cuda/comm.cu              | 102 ---
+ infini_train/src/nn/lora/lora_utils.cc             |  10 +-
+ .../modules/transformer/causal_self_attention.cc   |  97 ++-
+ .../src/nn/modules/transformer/moe/experts.cc      |  50 +-
+ .../src/nn/modules/transformer/moe/moe_utils.cc    |  60 +-
+ .../nn/modules/transformer/moe/token_dispatcher.cc |   5 +-
+ .../src/nn/modules/transformer/transformer.cc      |  93 ++-
+ infini_train/src/nn/modules/transformer/utils.cc   | 158 +++-
+ .../src/nn/parallel/cp/context_parallel.cc         |  37 +-
+ infini_train/src/nn/parallel/cp/cp_common.cc       | 304 +++++---
+ .../src/nn/parallel/ddp/param_and_grad_buffer.cc   |  28 +-
+ infini_train/src/nn/parallel/ddp/reducer.cc        |  45 +-
+ infini_train/src/nn/parallel/process_group.cc      | 805 ++++++++++++++++-----
+ infini_train/src/nn/parallel/tensor_parallel.cc    | 422 ++++++-----
+ infini_train/src/nn/parallel/work.cc               | 102 ++-
+ infini_train/src/utils/checkpoint.cc               | 116 ++-
+ 24 files changed, 1965 insertions(+), 808 deletions(-)
+
+commit 48308ccc373ea6b032f41da1bd87564047602dae
+Author:     Hai-Story <Hai-Story@users.noreply.github.com>
+AuthorDate: Mon Dec 21 16:59:01 2026 +0800
+Commit:     Hai-Story <Hai-Story@users.noreply.github.com>
+CommitDate: Mon Dec 21 16:59:01 2026 +0800
+
+    feat(norm): support strided normalization and softmax
+    
+    - Add strided row-descriptor normalization helpers and fused CUDA RMSNorm kernels with lossless ND view adaptation (Llama-3/Mixtral BF16 Autocast residual streams already hit the FP32 fused kernel)
+    - Unify strided and dense LayerNorm variance numerics and floating-dtype capability masks
+    - Preserve upstream BF16 Softmax rounding semantics and restrict CUDA Softmax to FP32/BF16
+
+ infini_train/include/autograd/normalization.h |  18 ++
+ infini_train/src/autograd/normalization.cc    |  46 ++-
+ infini_train/src/kernels/cpu/layernorm.cc     | 223 +++++++--------
+ infini_train/src/kernels/cpu/softmax.cc       | 140 ++++-----
+ infini_train/src/kernels/cuda/layernorm.cu    | 319 ++++++++++++++-------
+ infini_train/src/kernels/cuda/rmsnorm.cu      | 206 +++++++++++++
+ infini_train/src/kernels/cuda/softmax.cu      | 398 +++++++++++---------------
+ infini_train/src/nn/modules/normalization.cc  |  46 ++-
+ 8 files changed, 859 insertions(+), 537 deletions(-)
+
+commit ca1d0e64126c1a6d72365ca42b0a2462bf3eb9a0
+Author:     Hai-Story <Hai-Story@users.noreply.github.com>
+AuthorDate: Mon Dec 21 16:58:31 2026 +0800
+Commit:     Hai-Story <Hai-Story@users.noreply.github.com>
+CommitDate: Mon Dec 21 16:58:31 2026 +0800
+
+    feat(linalg): support strided linear and batched matmul
+    
+    - Preserve upstream GemmParams::{A, B, C} fields and device.h include for full InfiniTrain-Backends source compatibility
+    - Add shared linear_validation and matrix_layout descriptors, strided cuBLAS GemmEx/GemmStridedBatchedEx/GroupedGemm paths, and UseGroupedGemmHostLoop thresholding
+    - Add CPU Eigen Map strided linear/matmul/outer paths and FP32/BF16/FP16 dtype capability masks alongside autograd/linear and autograd/matmul
+
+ infini_train/include/autograd/linear.h             |  10 +
+ infini_train/src/autograd/linear.cc                | 144 ++++-
+ infini_train/src/autograd/matmul.cc                |  29 +-
+ .../src/kernels/common/linear_validation.cc        |  79 +++
+ .../src/kernels/common/linear_validation.h         |  31 +
+ infini_train/src/kernels/cpu/linear.cc             | 251 ++++++---
+ infini_train/src/kernels/cpu/matmul.cc             | 210 +++----
+ infini_train/src/kernels/cpu/matrix_product.cc     | 110 ++++
+ infini_train/src/kernels/cpu/matrix_product.h      |  31 +
+ infini_train/src/kernels/cpu/outer.cc              |  19 +-
+ infini_train/src/kernels/cuda/common/gemm.cu       | 189 ++++++-
+ infini_train/src/kernels/cuda/common/gemm.cuh      |  20 +-
+ infini_train/src/kernels/cuda/linear.cu            | 621 +++++++++++++--------
+ infini_train/src/kernels/cuda/matmul.cu            | 223 +++++---
+ infini_train/src/kernels/cuda/outer.cu             |  15 +-
+ 15 files changed, 1423 insertions(+), 559 deletions(-)
+
+commit 31f84921b3a416fec9a34940228a19aa5141321a
+Author:     Hai-Story <Hai-Story@users.noreply.github.com>
+AuthorDate: Mon Dec 21 16:58:01 2026 +0800
+Commit:     Hai-Story <Hai-Story@users.noreply.github.com>
+CommitDate: Mon Dec 21 16:58:01 2026 +0800
+
+    feat(kernels): support strided copy, indexing, and elementwise operations
+    
+    - Split CUDA elementwise kernels into elementwise_common.cuh, elementwise_unary.cu, and elementwise_binary.cu with zero-host-allocation layout descriptors and 64-bit index guards
+    - Add CPU and CUDA StridedCopy, ExpandBackward, concat overflow protection, CastContiguousVec4Kernel, and deterministic EmbeddingBackwardAccumulate with FP64 accumulation support
+    - Guard CUDA __grid_constant__ via INFINITRAIN_GRID_CONSTANT across 14 .cu files and guard Ampere BF16 pair intrinsics for non-NVCC/HPCC/MACA compilers
+
+ infini_train/include/common/cuda/common_cuda.h     |    8 +
+ infini_train/include/common/cuda/kernel_helper.cuh |   23 +-
+ infini_train/src/kernels/cpu/accumulate_grad.cc    |   93 +-
+ infini_train/src/kernels/cpu/cast.cc               |   24 +-
+ infini_train/src/kernels/cpu/concat.cc             |   74 +-
+ infini_train/src/kernels/cpu/cross_entropy.cc      |  104 +-
+ infini_train/src/kernels/cpu/elementwise.cc        |  279 ++--
+ infini_train/src/kernels/cpu/embedding.cc          |  140 +-
+ infini_train/src/kernels/cpu/fill.cc               |   38 +-
+ infini_train/src/kernels/cpu/gather.cc             |  274 +---
+ infini_train/src/kernels/cpu/layout_ops.cc         |  134 ++
+ infini_train/src/kernels/cpu/layout_traversal.h    |   32 +
+ infini_train/src/kernels/cpu/no_op.cc              |   43 +-
+ infini_train/src/kernels/cpu/reduction.cc          |  110 +-
+ infini_train/src/kernels/cpu/scatter.cc            |   11 +-
+ infini_train/src/kernels/cpu/sigmoid.cc            |   50 +-
+ infini_train/src/kernels/cpu/slice.cc              |  180 +--
+ infini_train/src/kernels/cpu/split.cc              |  105 +-
+ infini_train/src/kernels/cpu/stack.cc              |   81 +-
+ infini_train/src/kernels/cpu/swiglu.cc             |   45 +-
+ infini_train/src/kernels/cpu/topk.cc               |   11 +-
+ infini_train/src/kernels/cpu/transform.cc          |  335 ++---
+ infini_train/src/kernels/cuda/accumulate_grad.cu   |  239 ++-
+ infini_train/src/kernels/cuda/cast.cu              |  334 ++++-
+ .../src/kernels/cuda/common/elementwise_common.cuh |   70 +
+ .../src/kernels/cuda/common/index_math.cuh         |   63 +
+ .../src/kernels/cuda/common/layout_cuda.cuh        |  236 +++
+ .../src/kernels/cuda/common/matrix_layout.cuh      |   94 ++
+ .../src/kernels/cuda/common/normalization_rows.cuh |   25 +
+ infini_train/src/kernels/cuda/concat.cu            |  217 ++-
+ infini_train/src/kernels/cuda/cross_entropy.cu     |  386 +++--
+ infini_train/src/kernels/cuda/elementwise.cu       | 1573 --------------------
+ .../src/kernels/cuda/elementwise_binary.cu         | 1080 ++++++++++++++
+ infini_train/src/kernels/cuda/elementwise_unary.cu |  527 +++++++
+ infini_train/src/kernels/cuda/embedding.cu         |  355 +++--
+ infini_train/src/kernels/cuda/fill.cu              |  105 +-
+ infini_train/src/kernels/cuda/gather.cu            |  321 ++--
+ infini_train/src/kernels/cuda/layout_ops.cu        |  515 +++++++
+ infini_train/src/kernels/cuda/no_op.cu             |   41 +-
+ infini_train/src/kernels/cuda/reduction.cu         |  253 +++-
+ infini_train/src/kernels/cuda/scatter.cu           |   40 +-
+ infini_train/src/kernels/cuda/slice.cu             |  186 +--
+ infini_train/src/kernels/cuda/split.cu             |  215 +--
+ infini_train/src/kernels/cuda/stack.cu             |    7 +-
+ infini_train/src/kernels/cuda/swiglu.cu            |  373 +++--
+ infini_train/src/kernels/cuda/topk.cu              |   29 +-
+ infini_train/src/kernels/cuda/transform.cu         |  560 +++----
+ .../kernels/cuda/vocab_parallel_cross_entropy.cu   |  139 +-
+ 48 files changed, 6043 insertions(+), 4134 deletions(-)
+
+commit 3de122b5e3492b902ac28babfbd825cb482210b4
+Author:     Hai-Story <Hai-Story@users.noreply.github.com>
+AuthorDate: Mon Dec 21 16:54:57 2026 +0800
+Commit:     Hai-Story <Hai-Story@users.noreply.github.com>
+CommitDate: Mon Dec 21 16:54:57 2026 +0800
+
+    feat(core): introduce strided tensor storage, capability dispatch, and differentiable views
+    
+    - Decouple TensorBuffer storage from sizes, strides, storage offset, and contiguous-only ForkVersionDomain counters with four strongly typed offset wrappers
+    - Add compile-time KernelCapabilities (MutatedArgs, ContiguousArgs, AllowedDtypes, CrossDeviceCapabilities), zero-allocation contiguous fast-path dispatch, and multi-process StrideFeedback
+    - Add LayoutConfig ablation switches (INFINITRAIN_PURE_LAYOUT_ABLATION and per-feature overrides) while keeping default behavior unchanged
+    - Implement differentiable LayoutView and LayoutSplit primitives, owner-weak HookHandleImpl, accumulator cycle breaking with ResetAccumulator(expected), per-output SetData rebind checks, and nested backward isolation
+    - Keep CMakeLists.txt paired with cmake/FindNCCL.cmake for clean builds
+
+ CMakeLists.txt                                     |   6 +-
+ cmake/FindNCCL.cmake                               |   8 +
+ cmake/test_macros.cmake                            |  28 +-
+ infini_train/include/autograd/accumulate.h         |   4 +-
+ infini_train/include/autograd/function.h           |  73 +-
+ infini_train/include/autograd/loss.h               |   7 +-
+ infini_train/include/autograd/transform.h          |   3 +
+ infini_train/include/common/hook.h                 |  17 +-
+ infini_train/include/core/runtime/device_guard.h   |  10 +-
+ infini_train/include/datatype.h                    |  24 +-
+ infini_train/include/dispatcher.h                  | 564 ++++++++++++-
+ infini_train/include/layout.h                      |  33 +
+ infini_train/include/layout_config.h               |  66 ++
+ infini_train/include/profiler.h                    |  15 +-
+ infini_train/include/stride_feedback.h             |  87 ++
+ infini_train/include/tensor.h                      | 265 ++++---
+ infini_train/src/autograd/accumulate.cc            |  73 +-
+ infini_train/src/autograd/activations.cc           |  52 +-
+ infini_train/src/autograd/function.cc              | 686 +++++++++++++---
+ infini_train/src/autograd/gradient_accumulation.h  |  26 +
+ infini_train/src/autograd/layout_view.cc           | 332 ++++++++
+ infini_train/src/autograd/layout_view.h            |  31 +
+ infini_train/src/autograd/loss.cc                  |  49 +-
+ infini_train/src/autograd/sparse.cc                |  40 +-
+ infini_train/src/autograd/transform.cc             |  61 +-
+ infini_train/src/checkpoint/checkpoint.cc          |   7 +-
+ .../src/core/runtime/cuda/cuda_guard_impl.cc       |  16 +
+ .../src/core/runtime/cuda/cuda_guard_impl.h        |   4 +
+ infini_train/src/core/runtime/device_guard.cc      |   4 +
+ infini_train/src/dataloader.cc                     |   8 +-
+ infini_train/src/datatype.cc                       |  17 -
+ infini_train/src/dispatcher.cc                     | 214 ++++-
+ infini_train/src/kernels/common/broadcast_match.h  | 145 ++++
+ .../src/kernels/common/embedding_validation.h      |  39 +
+ infini_train/src/kernels/common/gradient_update.cc |  73 ++
+ infini_train/src/kernels/common/gradient_update.h  |  20 +
+ .../src/kernels/common/transform_common.cc         |  53 ++
+ infini_train/src/kernels/common/transform_common.h |  20 +
+ infini_train/src/layout.cc                         | 182 +++++
+ infini_train/src/layout_config.cc                  | 125 +++
+ infini_train/src/layout_internal.h                 |  12 +
+ infini_train/src/nn/init.cc                        |  99 +--
+ infini_train/src/optimizer.cc                      |  13 +-
+ infini_train/src/profiler.cc                       |  19 +-
+ infini_train/src/stride_feedback.cc                | 531 +++++++++++++
+ infini_train/src/stride_feedback_internal.h        |  26 +
+ infini_train/src/tensor.cc                         | 880 ++++++---------------
+ infini_train/src/tensor_access.h                   |  32 +
+ infini_train/src/tensor_copy.cc                    | 297 +++++++
+ infini_train/src/tensor_format.cc                  | 289 +++++++
+ infini_train/src/tensor_internal.h                 |  22 +
+ infini_train/src/tensor_layout.cc                  | 537 +++++++++++++
+ infini_train/src/utils/precision_checker.cc        |   6 +-
+ infini_train/src/view_geometry.h                   |  68 ++
+ 54 files changed, 5248 insertions(+), 1070 deletions(-)

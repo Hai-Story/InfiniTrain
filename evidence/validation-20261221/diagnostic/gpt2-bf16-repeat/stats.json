@@ -1,0 +1,6 @@
+{
+  "steps": 10,
+  "max_baseline_intra_spread": 0.0,
+  "max_candidate_intra_spread": 0.0,
+  "max_baseline_vs_candidate_diff": 0.033037000000000205
+}

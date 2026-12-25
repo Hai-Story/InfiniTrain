@@ -1,0 +1,12 @@
+{
+  "case": "cp2",
+  "arm": "baseline",
+  "round": 1,
+  "tokens": 1280,
+  "ms": 2962.7453,
+  "tok_s": 432.0,
+  "peak_mb": 29543,
+  "reserved_mb": 29728,
+  "loss10": "3.709393",
+  "binary_sha256": "4c6c2e9770b7f7ce"
+}

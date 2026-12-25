@@ -1,0 +1,9 @@
+Baseline: /mnt/data/work/validation-20261221/diagnostic/fp32-tp2sp/base_logs
+Test:     /mnt/data/work/validation-20261221/diagnostic/fp32-tp2sp/cand_logs
+
+==================================================
+Overall Summary:
+  fp32:    1/1 test cases passed (threshold: 1e-05)
+  bfloat16: 0/0 test cases passed (threshold: 1e-02)
+  Total:   1/1 test cases passed
+==================================================

@@ -1,0 +1,9 @@
+Baseline: /tmp/tmpz5x2j3zo/baseline
+Test:     /tmp/tmpz5x2j3zo/candidate
+
+==================================================
+Overall Summary:
+  fp32:    3/3 test cases passed (threshold: 1e-05)
+  bfloat16: 3/3 test cases passed (threshold: 1e-02)
+  Total:   6/6 test cases passed
+==================================================

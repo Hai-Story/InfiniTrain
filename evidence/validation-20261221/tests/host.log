@@ -1,0 +1,1357 @@
+Internal ctest changing into directory: /mnt/data/work/src/build/host
+Test project /mnt/data/work/src/build/host
+        Start   1: CPU/ModuleNamedParametersTest.SupportsPrefixAndNonRecursiveLookup/1-byte object <00>
+  1/644 Test   #1: CPU/ModuleNamedParametersTest.SupportsPrefixAndNonRecursiveLookup/1-byte object <00> ....................................   Passed    0.00 sec
+        Start   2: CPU/ModuleNamedParametersTest.SupportsRecursionAndSharedParameterDeduplication/1-byte object <00>
+  2/644 Test   #2: CPU/ModuleNamedParametersTest.SupportsRecursionAndSharedParameterDeduplication/1-byte object <00> .......................   Passed    0.00 sec
+        Start   3: CPU/ModuleNamedParametersTest.ReturnsNestedParametersInStableNameOrder/1-byte object <00>
+  3/644 Test   #3: CPU/ModuleNamedParametersTest.ReturnsNestedParametersInStableNameOrder/1-byte object <00> ...............................   Passed    0.00 sec
+        Start   4: CPU/ModuleNamedParametersTest.SkipsNullSubmodules/1-byte object <00>
+  4/644 Test   #4: CPU/ModuleNamedParametersTest.SkipsNullSubmodules/1-byte object <00> ....................................................   Passed    0.00 sec
+        Start   5: SplitIndex.LargeOutputsKeepHighAddressBits
+  5/644 Test   #5: SplitIndex.LargeOutputsKeepHighAddressBits ..............................................................................   Passed    0.00 sec
+        Start   6: GroupedGemm.HostLoopLaunchAndWorkThresholds
+  6/644 Test   #6: GroupedGemm.HostLoopLaunchAndWorkThresholds .............................................................................   Passed    0.00 sec
+        Start   7: CPU/StridedOpsTest.EmbeddingReusesExistingGradAndRunsPostHookOnce/1-byte object <00>
+  7/644 Test   #7: CPU/StridedOpsTest.EmbeddingReusesExistingGradAndRunsPostHookOnce/1-byte object <00> ....................................   Passed    0.00 sec
+        Start   8: CPU/StridedOpsTest.TiedLinearEmbeddingReusesPendingGradForBothZeroModes/1-byte object <00>
+  8/644 Test   #8: CPU/StridedOpsTest.TiedLinearEmbeddingReusesPendingGradForBothZeroModes/1-byte object <00> ..............................   Passed    0.00 sec
+        Start   9: CPU/StridedOpsTest.EmbeddingAccumulationStableRunsAndInvalidIds/1-byte object <00>
+  9/644 Test   #9: CPU/StridedOpsTest.EmbeddingAccumulationStableRunsAndInvalidIds/1-byte object <00> ......................................   Passed    0.00 sec
+        Start  10: CPU/StridedOpsTest.EmbeddingAccumulationPreservesFP64/1-byte object <00>
+ 10/644 Test  #10: CPU/StridedOpsTest.EmbeddingAccumulationPreservesFP64/1-byte object <00> ................................................   Passed    0.00 sec
+        Start  11: CPU/StridedOpsTest.EmbeddingAccumulationRejectsAliasesAndSkipsEmptyInput/1-byte object <00>
+ 11/644 Test  #11: CPU/StridedOpsTest.EmbeddingAccumulationRejectsAliasesAndSkipsEmptyInput/1-byte object <00> .............................   Passed    0.00 sec
+        Start  12: CPU/StridedOpsTest.EmbeddingFallsBackForHooksOverwriteLayoutsAndAliasing/1-byte object <00>
+ 12/644 Test  #12: CPU/StridedOpsTest.EmbeddingFallsBackForHooksOverwriteLayoutsAndAliasing/1-byte object <00> .............................   Passed    0.00 sec
+        Start  13: CPU/StridedOpsTest.EmbeddingStandaloneBackwardLeavesLeafUntouched/1-byte object <00>
+ 13/644 Test  #13: CPU/StridedOpsTest.EmbeddingStandaloneBackwardLeavesLeafUntouched/1-byte object <00> ....................................   Passed    0.00 sec
+        Start  14: CPU/StridedOpsTest.EmbeddingExplicitBackwardInPreHookDoesNotAccumulate/1-byte object <00>
+ 14/644 Test  #14: CPU/StridedOpsTest.EmbeddingExplicitBackwardInPreHookDoesNotAccumulate/1-byte object <00> ...............................   Passed    0.00 sec
+        Start  15: CPU/StridedOpsTest.EmbeddingDoesNotMutateSharedPendingGrad/1-byte object <00>
+ 15/644 Test  #15: CPU/StridedOpsTest.EmbeddingDoesNotMutateSharedPendingGrad/1-byte object <00> ...........................................   Passed    0.00 sec
+        Start  16: CPU/StridedOpsTest.ExplicitLeafSelfAccumulationStillAdds/1-byte object <00>
+ 16/644 Test  #16: CPU/StridedOpsTest.ExplicitLeafSelfAccumulationStillAdds/1-byte object <00> .............................................   Passed    0.00 sec
+        Start  17: CPU/StridedOpsTest.EmbeddingWaitsForLastLeafDependency/1-byte object <00>
+ 17/644 Test  #17: CPU/StridedOpsTest.EmbeddingWaitsForLastLeafDependency/1-byte object <00> ...............................................   Passed    0.00 sec
+        Start  18: CPU/StridedOpsTest.EmbeddingFailedBackwardDiscardsPendingHeadGrad/1-byte object <00>
+ 18/644 Test  #18: CPU/StridedOpsTest.EmbeddingFailedBackwardDiscardsPendingHeadGrad/1-byte object <00> ....................................   Passed    0.00 sec
+        Start  19: CPU/StridedOpsTest.DispatcherLooksUpBorrowedNames/1-byte object <00>
+ 19/644 Test  #19: CPU/StridedOpsTest.DispatcherLooksUpBorrowedNames/1-byte object <00> ....................................................   Passed    0.00 sec
+        Start  20: CPU/StridedOpsTest.DirectDispatchBorrowsTensorsAndLists/1-byte object <00>
+ 20/644 Test  #20: CPU/StridedOpsTest.DirectDispatchBorrowsTensorsAndLists/1-byte object <00> ..............................................   Passed    0.00 sec
+        Start  21: CPU/StridedOpsTest.MaterializationPreservesCallerArguments/1-byte object <00>
+ 21/644 Test  #21: CPU/StridedOpsTest.MaterializationPreservesCallerArguments/1-byte object <00> ...........................................   Passed    0.00 sec
+        Start  22: CPU/StridedOpsTest.DispatchValidatesInputsBeforeContiguousFastPath/1-byte object <00>
+ 22/644 Test  #22: CPU/StridedOpsTest.DispatchValidatesInputsBeforeContiguousFastPath/1-byte object <00> ...................................   Passed    0.00 sec
+        Start  23: CPU/StridedOpsTest.ContiguousDestinationAllowsStridedSource/1-byte object <00>
+ 23/644 Test  #23: CPU/StridedOpsTest.ContiguousDestinationAllowsStridedSource/1-byte object <00> ..........................................   Passed    0.00 sec
+        Start  24: CPU/StridedOpsTest.ContiguousListUsesItsTopLevelArgumentIndex/1-byte object <00>
+ 24/644 Test  #24: CPU/StridedOpsTest.ContiguousListUsesItsTopLevelArgumentIndex/1-byte object <00> ........................................   Passed    0.00 sec
+        Start  25: CPU/StridedOpsTest.DispatchRecordsFallbackBeforeNestedCopy/1-byte object <00>
+ 25/644 Test  #25: CPU/StridedOpsTest.DispatchRecordsFallbackBeforeNestedCopy/1-byte object <00> ...........................................   Passed    0.00 sec
+        Start  26: CPU/StridedOpsTest.GradModeRejectsInPlaceFillAndCopyFromOnNonLeafView/1-byte object <00>
+ 26/644 Test  #26: CPU/StridedOpsTest.GradModeRejectsInPlaceFillAndCopyFromOnNonLeafView/1-byte object <00> ................................   Passed    0.00 sec
+        Start  27: CPU/StridedOpsTest.NoGradLeafInitAndOptimizerRemainAllowed/1-byte object <00>
+ 27/644 Test  #27: CPU/StridedOpsTest.NoGradLeafInitAndOptimizerRemainAllowed/1-byte object <00> ...........................................   Passed    0.00 sec
+        Start  28: CPU/StridedOpsTest.ViewsShareStorageAndExpandBackwardSumsGradients/1-byte object <00>
+ 28/644 Test  #28: CPU/StridedOpsTest.ViewsShareStorageAndExpandBackwardSumsGradients/1-byte object <00> ...................................   Passed    0.00 sec
+        Start  29: CPU/StridedOpsTest.GqaUnsqueezeBackwardAliasesUpstreamAndExpandSumsHeads/1-byte object <00>
+ 29/644 Test  #29: CPU/StridedOpsTest.GqaUnsqueezeBackwardAliasesUpstreamAndExpandSumsHeads/1-byte object <00> .............................   Passed    0.00 sec
+        Start  30: CPU/StridedOpsTest.LegacyTransposeAcceptsHighRankWithSingletonAxes/1-byte object <00>
+ 30/644 Test  #30: CPU/StridedOpsTest.LegacyTransposeAcceptsHighRankWithSingletonAxes/1-byte object <00> ...................................   Passed    0.00 sec
+        Start  31: CPU/StridedOpsTest.TopKAndScatterSkipEmptyRows/1-byte object <00>
+ 31/644 Test  #31: CPU/StridedOpsTest.TopKAndScatterSkipEmptyRows/1-byte object <00> .......................................................   Passed    0.00 sec
+        Start  32: CPU/StridedOpsTest.LegacySplitChecksTailAndNoOpChecksShapeOverflow/1-byte object <00>
+ 32/644 Test  #32: CPU/StridedOpsTest.LegacySplitChecksTailAndNoOpChecksShapeOverflow/1-byte object <00> ...................................   Passed    0.00 sec
+        Start  33: CPU/StridedOpsTest.SplitBackwardZerosUnusedRegionsAndCombinesBranches/1-byte object <00>
+ 33/644 Test  #33: CPU/StridedOpsTest.SplitBackwardZerosUnusedRegionsAndCombinesBranches/1-byte object <00> ................................   Passed    0.00 sec
+        Start  34: CPU/StridedOpsTest.LayoutSplitBackwardSurvivesLegacyToggleDirectToLegacy/1-byte object <00>
+ 34/644 Test  #34: CPU/StridedOpsTest.LayoutSplitBackwardSurvivesLegacyToggleDirectToLegacy/1-byte object <00> .............................   Passed    0.00 sec
+        Start  35: CPU/StridedOpsTest.LayoutSplitBackwardSurvivesLegacyToggleLegacyToDirect/1-byte object <00>
+ 35/644 Test  #35: CPU/StridedOpsTest.LayoutSplitBackwardSurvivesLegacyToggleLegacyToDirect/1-byte object <00> .............................   Passed    0.00 sec
+        Start  36: CPU/StridedOpsTest.LayoutSplitBackwardOnCurrentDevice/1-byte object <00>
+ 36/644 Test  #36: CPU/StridedOpsTest.LayoutSplitBackwardOnCurrentDevice/1-byte object <00> ................................................   Passed    0.00 sec
+        Start  37: CPU/StridedOpsTest.LayoutSplitBackwardUsesCorrectDeviceGuard/1-byte object <00>
+ 37/644 Test  #37: CPU/StridedOpsTest.LayoutSplitBackwardUsesCorrectDeviceGuard/1-byte object <00> .........................................***Skipped   0.00 sec
+        Start  38: CPU/StridedOpsTest.EmptySplitAndChunkConsistentAcrossModesAndDevices/1-byte object <00>
+ 38/644 Test  #38: CPU/StridedOpsTest.EmptySplitAndChunkConsistentAcrossModesAndDevices/1-byte object <00> .................................   Passed    0.00 sec
+        Start  39: CPU/StridedOpsTest.LegacyExpandEmptyTensorDoesNotLaunchZeroGrid/1-byte object <00>
+ 39/644 Test  #39: CPU/StridedOpsTest.LegacyExpandEmptyTensorDoesNotLaunchZeroGrid/1-byte object <00> ......................................   Passed    0.00 sec
+        Start  40: CPU/StridedOpsTest.LegacyExpandBackwardBF16HighRepeatMatchesFP32Sum/1-byte object <00>
+ 40/644 Test  #40: CPU/StridedOpsTest.LegacyExpandBackwardBF16HighRepeatMatchesFP32Sum/1-byte object <00> ..................................***Skipped   0.00 sec
+        Start  41: CPU/StridedOpsTest.LegacyExpandBackwardBF16MixedSignAndStridedUpstream/1-byte object <00>
+ 41/644 Test  #41: CPU/StridedOpsTest.LegacyExpandBackwardBF16MixedSignAndStridedUpstream/1-byte object <00> ...............................***Skipped   0.00 sec
+        Start  42: CPU/StridedOpsTest.ReversedThirteenAxesMaterializeLogicalOrder/1-byte object <00>
+ 42/644 Test  #42: CPU/StridedOpsTest.ReversedThirteenAxesMaterializeLogicalOrder/1-byte object <00> .......................................   Passed    0.00 sec
+        Start  43: CPU/StridedOpsTest.Bf16SquareRoundsMidpointsToEven/1-byte object <00>
+ 43/644 Test  #43: CPU/StridedOpsTest.Bf16SquareRoundsMidpointsToEven/1-byte object <00> ...................................................***Skipped   0.00 sec
+        Start  44: CPU/StridedOpsTest.Bf16ScalarMulKeepsFp32ScaleUntilWriteback/1-byte object <00>
+ 44/644 Test  #44: CPU/StridedOpsTest.Bf16ScalarMulKeepsFp32ScaleUntilWriteback/1-byte object <00> .........................................***Skipped   0.00 sec
+        Start  45: CPU/StridedOpsTest.Fp16UnaryForwardAndBackwardSupportContiguousAndStridedViews/1-byte object <00>
+ 45/644 Test  #45: CPU/StridedOpsTest.Fp16UnaryForwardAndBackwardSupportContiguousAndStridedViews/1-byte object <00> .......................***Skipped   0.00 sec
+        Start  46: CPU/StridedOpsTest.MaskReadsLeadingTrailingAndExpandedSingletons/1-byte object <00>
+ 46/644 Test  #46: CPU/StridedOpsTest.MaskReadsLeadingTrailingAndExpandedSingletons/1-byte object <00> .....................................   Passed    0.00 sec
+        Start  47: CPU/StridedOpsTest.BroadcastMatchClassifiesRowColumnPairAndGeneralFallbacks/1-byte object <00>
+ 47/644 Test  #47: CPU/StridedOpsTest.BroadcastMatchClassifiesRowColumnPairAndGeneralFallbacks/1-byte object <00> ..........................   Passed    0.00 sec
+        Start  48: CPU/StridedOpsTest.IntermediateAndMultiAxisBroadcastBackwardMatchesReference/1-byte object <00>
+ 48/644 Test  #48: CPU/StridedOpsTest.IntermediateAndMultiAxisBroadcastBackwardMatchesReference/1-byte object <00> .........................   Passed    0.00 sec
+        Start  49: CPU/StridedOpsTest.BroadcastSubAndDivPreserveOperandOrder/1-byte object <00>
+ 49/644 Test  #49: CPU/StridedOpsTest.BroadcastSubAndDivPreserveOperandOrder/1-byte object <00> ............................................   Passed    0.00 sec
+        Start  50: CPU/StridedOpsTest.TwoLanePairBroadcastMatchesDenseOperands/1-byte object <00>
+ 50/644 Test  #50: CPU/StridedOpsTest.TwoLanePairBroadcastMatchesDenseOperands/1-byte object <00> ..........................................   Passed    0.01 sec
+        Start  51: CPU/StridedOpsTest.BinaryBackwardReadsRowStridesAndReducesBroadcastAxes/1-byte object <00>
+ 51/644 Test  #51: CPU/StridedOpsTest.BinaryBackwardReadsRowStridesAndReducesBroadcastAxes/1-byte object <00> ..............................   Passed    0.00 sec
+        Start  52: CPU/StridedOpsTest.BroadcastBackwardUsesIndependentBatchAndSequenceStrides/1-byte object <00>
+ 52/644 Test  #52: CPU/StridedOpsTest.BroadcastBackwardUsesIndependentBatchAndSequenceStrides/1-byte object <00> ...........................   Passed    0.00 sec
+        Start  53: CPU/StridedOpsTest.ColumnPartialsPreserveDoublePrecision/1-byte object <00>
+ 53/644 Test  #53: CPU/StridedOpsTest.ColumnPartialsPreserveDoublePrecision/1-byte object <00> .............................................***Skipped   0.00 sec
+        Start  54: CPU/StridedOpsTest.ColumnBroadcastBackwardMatchesExactGradients/1-byte object <00>
+ 54/644 Test  #54: CPU/StridedOpsTest.ColumnBroadcastBackwardMatchesExactGradients/1-byte object <00> ......................................   Passed    0.05 sec
+        Start  55: CPU/StridedOpsTest.BinaryBackwardReadsOneSharedThreeDimensionalLayout/1-byte object <00>
+ 55/644 Test  #55: CPU/StridedOpsTest.BinaryBackwardReadsOneSharedThreeDimensionalLayout/1-byte object <00> ................................   Passed    0.00 sec
+        Start  56: CPU/StridedOpsTest.BinaryBackwardTransposesBothGradientsAcrossTileEdges/1-byte object <00>
+ 56/644 Test  #56: CPU/StridedOpsTest.BinaryBackwardTransposesBothGradientsAcrossTileEdges/1-byte object <00> ..............................   Passed    0.00 sec
+        Start  57: CPU/StridedOpsTest.AccumulateGradSnapshotsOnlyDifferentSharedMappings/1-byte object <00>
+ 57/644 Test  #57: CPU/StridedOpsTest.AccumulateGradSnapshotsOnlyDifferentSharedMappings/1-byte object <00> ................................   Passed    0.00 sec
+        Start  58: CPU/StridedOpsTest.SharedViewAccumulatesMixedPrecisionBranches/1-byte object <00>
+ 58/644 Test  #58: CPU/StridedOpsTest.SharedViewAccumulatesMixedPrecisionBranches/1-byte object <00> .......................................***Skipped   0.00 sec
+        Start  59: CPU/StridedOpsTest.DenseBinarySupportsUnalignedViewsAndVectorTails/1-byte object <00>
+ 59/644 Test  #59: CPU/StridedOpsTest.DenseBinarySupportsUnalignedViewsAndVectorTails/1-byte object <00> ...................................   Passed    0.00 sec
+        Start  60: CPU/StridedOpsTest.CastPreservesRoundedBitsAcrossTailsAndStrides/1-byte object <00>
+ 60/644 Test  #60: CPU/StridedOpsTest.CastPreservesRoundedBitsAcrossTailsAndStrides/1-byte object <00> .....................................   Passed    0.00 sec
+        Start  61: CPU/StridedOpsTest.Bf16ToFp32CoversVec4TailAndOddOffset/1-byte object <00>
+ 61/644 Test  #61: CPU/StridedOpsTest.Bf16ToFp32CoversVec4TailAndOddOffset/1-byte object <00> ..............................................***Skipped   0.00 sec
+        Start  62: CPU/StridedOpsTest.ContiguousCastCoversLargeGridsAndLastPartialBlock/1-byte object <00>
+ 62/644 Test  #62: CPU/StridedOpsTest.ContiguousCastCoversLargeGridsAndLastPartialBlock/1-byte object <00> .................................   Passed    0.23 sec
+        Start  63: CPU/StridedOpsTest.PackedCastSpecialValuesMatchScalarDeviceConversion/1-byte object <00>
+ 63/644 Test  #63: CPU/StridedOpsTest.PackedCastSpecialValuesMatchScalarDeviceConversion/1-byte object <00> ................................***Skipped   0.00 sec
+        Start  64: CPU/StridedOpsTest.FillPreservesSignedZeroAndOddVectorTail/1-byte object <00>
+ 64/644 Test  #64: CPU/StridedOpsTest.FillPreservesSignedZeroAndOddVectorTail/1-byte object <00> ...........................................   Passed    0.00 sec
+        Start  65: CPU/StridedOpsTest.SwiGLUStridesAndMixedGradientMatchScalarDenseKernel/1-byte object <00>
+ 65/644 Test  #65: CPU/StridedOpsTest.SwiGLUStridesAndMixedGradientMatchScalarDenseKernel/1-byte object <00> ...............................***Skipped   0.00 sec
+        Start  66: CPU/StridedOpsTest.SwiGLUBackwardInPlaceRejectsInvalidDestinations/1-byte object <00>
+ 66/644 Test  #66: CPU/StridedOpsTest.SwiGLUBackwardInPlaceRejectsInvalidDestinations/1-byte object <00> ...................................***Skipped   0.00 sec
+        Start  67: CPU/StridedOpsTest.CpuActivationsAndConcatReadStridedViews/1-byte object <00>
+ 67/644 Test  #67: CPU/StridedOpsTest.CpuActivationsAndConcatReadStridedViews/1-byte object <00> ...........................................   Passed    0.00 sec
+        Start  68: CPU/StridedOpsTest.EmbeddingHandlesRankThreeStridesAndInvalidIds/1-byte object <00>
+ 68/644 Test  #68: CPU/StridedOpsTest.EmbeddingHandlesRankThreeStridesAndInvalidIds/1-byte object <00> .....................................   Passed    0.00 sec
+        Start  69: CPU/StridedOpsTest.EmbeddingAndGatherHandleEmptyDimensions/1-byte object <00>
+ 69/644 Test  #69: CPU/StridedOpsTest.EmbeddingAndGatherHandleEmptyDimensions/1-byte object <00> ...........................................   Passed    0.00 sec
+        Start  70: CPU/StridedOpsTest.GatherAndScatterAddShareBroadcastIndex/1-byte object <00>
+ 70/644 Test  #70: CPU/StridedOpsTest.GatherAndScatterAddShareBroadcastIndex/1-byte object <00> ............................................   Passed    0.00 sec
+        Start  71: CPU/StridedOpsTest.LargeTensorIndexArithmeticAndExpandedLayoutOffsets64Bit/1-byte object <00>
+ 71/644 Test  #71: CPU/StridedOpsTest.LargeTensorIndexArithmeticAndExpandedLayoutOffsets64Bit/1-byte object <00> ...........................   Passed    0.00 sec
+        Start  72: CPU/StridedOpsTest.CudaLargeTensorRejectsInt32OverflowBeforeAllocAndCopiesBias64Bit/1-byte object <00>
+ 72/644 Test  #72: CPU/StridedOpsTest.CudaLargeTensorRejectsInt32OverflowBeforeAllocAndCopiesBias64Bit/1-byte object <00> ..................***Skipped   0.00 sec
+        Start  73: CPU/StridedOpsTest.LayerNormStridedInputPreservesVarianceWithLargeCommonOffset/1-byte object <00>
+ 73/644 Test  #73: CPU/StridedOpsTest.LayerNormStridedInputPreservesVarianceWithLargeCommonOffset/1-byte object <00> .......................   Passed    0.00 sec
+        Start  74: CPU/StridedOpsTest.LayerNormStridedMatchesContiguousAndForcedMaterialization/1-byte object <00>
+ 74/644 Test  #74: CPU/StridedOpsTest.LayerNormStridedMatchesContiguousAndForcedMaterialization/1-byte object <00> .........................   Passed    0.00 sec
+        Start  75: CPU/StridedOpsTest.GroupedMatmulHandlesEmptyAxes/1-byte object <00>
+ 75/644 Test  #75: CPU/StridedOpsTest.GroupedMatmulHandlesEmptyAxes/1-byte object <00> .....................................................   Passed    0.00 sec
+        Start  76: CPU/StridedOpsTest.NonAffineHeadBatchesUseCorrectMatrixAddressesAndGradients/1-byte object <00>
+ 76/644 Test  #76: CPU/StridedOpsTest.NonAffineHeadBatchesUseCorrectMatrixAddressesAndGradients/1-byte object <00> .........................   Passed    0.00 sec
+        Start  77: CPU/StridedOpsTest.GroupedMatmulAllocatesOnlyItsOutput/1-byte object <00>
+ 77/644 Test  #77: CPU/StridedOpsTest.GroupedMatmulAllocatesOnlyItsOutput/1-byte object <00> ...............................................   Passed    0.00 sec
+        Start  78: CPU/StridedOpsTest.GroupedMatmulReadsPermutedHeadsAndExpandedGqaWeights/1-byte object <00>
+ 78/644 Test  #78: CPU/StridedOpsTest.GroupedMatmulReadsPermutedHeadsAndExpandedGqaWeights/1-byte object <00> ..............................   Passed    0.00 sec
+        Start  79: CPU/StridedOpsTest.MixedLinearBackwardReusesGemmGradientAndPreservesBias/1-byte object <00>
+ 79/644 Test  #79: CPU/StridedOpsTest.MixedLinearBackwardReusesGemmGradientAndPreservesBias/1-byte object <00> .............................***Skipped   0.00 sec
+        Start  80: CPU/StridedOpsTest.MatmulNonAffineRightOperandReportsAccurateSummaryAndArgIndex/1-byte object <00>
+ 80/644 Test  #80: CPU/StridedOpsTest.MatmulNonAffineRightOperandReportsAccurateSummaryAndArgIndex/1-byte object <00> ......................   Passed    0.00 sec
+        Start  81: CPU/StridedOpsTest.LinearOutOpsReportTrueOpNameAndArgIndexOnNonAffinePack/1-byte object <00>
+ 81/644 Test  #81: CPU/StridedOpsTest.LinearOutOpsReportTrueOpNameAndArgIndexOnNonAffinePack/1-byte object <00> ............................   Passed    0.00 sec
+        Start  82: CPU/StridedOpsTest.LinearBatched3DNonContiguousExecutesDirectlyWithoutPacking/1-byte object <00>
+ 82/644 Test  #82: CPU/StridedOpsTest.LinearBatched3DNonContiguousExecutesDirectlyWithoutPacking/1-byte object <00> ........................***Skipped   0.00 sec
+        Start  83: CPU/StridedOpsTest.LinearBiasHandlesEmptyRowsAndFeatures/1-byte object <00>
+ 83/644 Test  #83: CPU/StridedOpsTest.LinearBiasHandlesEmptyRowsAndFeatures/1-byte object <00> .............................................   Passed    0.00 sec
+        Start  84: CPU/StridedOpsTest.LinearBiasReadsNonAffineAndBroadcastRows/1-byte object <00>
+ 84/644 Test  #84: CPU/StridedOpsTest.LinearBiasReadsNonAffineAndBroadcastRows/1-byte object <00> ..........................................***Skipped   0.00 sec
+        Start  85: CPU/StridedOpsTest.LinearWritesExactResultsIntoDenseOutputsAndShards/1-byte object <00>
+ 85/644 Test  #85: CPU/StridedOpsTest.LinearWritesExactResultsIntoDenseOutputsAndShards/1-byte object <00> .................................   Passed    0.00 sec
+        Start  86: CPU/StridedOpsTest.BatchedLinearBiasPreservesTheUnroundedProduct/1-byte object <00>
+ 86/644 Test  #86: CPU/StridedOpsTest.BatchedLinearBiasPreservesTheUnroundedProduct/1-byte object <00> .....................................***Skipped   0.00 sec
+        Start  87: CPU/StridedOpsTest.LinearRejectsInvalidDestinationsAndOperandShapes/1-byte object <00>
+ 87/644 Test  #87: CPU/StridedOpsTest.LinearRejectsInvalidDestinationsAndOperandShapes/1-byte object <00> ..................................   Passed    0.00 sec
+        Start  88: CPU/StridedOpsTest.LinearAllowsDisjointShardsAndRejectsIntersectingSlices/1-byte object <00>
+ 88/644 Test  #88: CPU/StridedOpsTest.LinearAllowsDisjointShardsAndRejectsIntersectingSlices/1-byte object <00> ............................   Passed    0.00 sec
+        Start  89: CPU/StridedOpsTest.MissingLinearOutKernelsUseAllocatingBackend/1-byte object <00>
+ 89/644 Test  #89: CPU/StridedOpsTest.MissingLinearOutKernelsUseAllocatingBackend/1-byte object <00> .......................................   Passed    0.00 sec
+        Start  90: CPU/StridedOpsTest.LinearZeroFeatureWritesIncrementDestinationVersionOnce/1-byte object <00>
+ 90/644 Test  #90: CPU/StridedOpsTest.LinearZeroFeatureWritesIncrementDestinationVersionOnce/1-byte object <00> ............................   Passed    0.00 sec
+        Start  91: CPU/StridedOpsTest.UniqueStorageTracksDetachedAndSlicedViews/1-byte object <00>
+ 91/644 Test  #91: CPU/StridedOpsTest.UniqueStorageTracksDetachedAndSlicedViews/1-byte object <00> .........................................   Passed    0.00 sec
+        Start  92: CPU/StridedOpsTest.LinearWeightGradientPairsBatchAndSequenceRows/1-byte object <00>
+ 92/644 Test  #92: CPU/StridedOpsTest.LinearWeightGradientPairsBatchAndSequenceRows/1-byte object <00> .....................................   Passed    0.00 sec
+        Start  93: CPU/StridedOpsTest.Bf16ScaledGradientRoundsAfterAccumulation/1-byte object <00>
+ 93/644 Test  #93: CPU/StridedOpsTest.Bf16ScaledGradientRoundsAfterAccumulation/1-byte object <00> .........................................***Skipped   0.00 sec
+        Start  94: CPU/StridedOpsTest.SharedStorageSnapshotsOnlyPotentiallyOverlappingRanges/1-byte object <00>
+ 94/644 Test  #94: CPU/StridedOpsTest.SharedStorageSnapshotsOnlyPotentiallyOverlappingRanges/1-byte object <00> ............................   Passed    0.00 sec
+        Start  95: CPU/StridedOpsTest.AdamChecksDestinationsBeforeUpdatingVersions/1-byte object <00>
+ 95/644 Test  #95: CPU/StridedOpsTest.AdamChecksDestinationsBeforeUpdatingVersions/1-byte object <00> ......................................   Passed    0.00 sec
+        Start  96: CPU/StridedOpsTest.Bf16SoftmaxRoundsOnceAndPreservesSmallGradients/1-byte object <00>
+ 96/644 Test  #96: CPU/StridedOpsTest.Bf16SoftmaxRoundsOnceAndPreservesSmallGradients/1-byte object <00> ...................................***Skipped   0.00 sec
+        Start  97: CPU/StridedOpsTest.ScalarReductionsPreserveRankAndGradients/1-byte object <00>
+ 97/644 Test  #97: CPU/StridedOpsTest.ScalarReductionsPreserveRankAndGradients/1-byte object <00> ..........................................   Passed    0.00 sec
+        Start  98: CPU/StridedOpsTest.ExpandBackwardBoundsColumnReductionWorkspace/1-byte object <00>
+ 98/644 Test  #98: CPU/StridedOpsTest.ExpandBackwardBoundsColumnReductionWorkspace/1-byte object <00> ......................................***Skipped   0.00 sec
+        Start  99: CPU/StridedOpsTest.LowPrecisionReductionsRoundOnlyTheFinalResult/1-byte object <00>
+ 99/644 Test  #99: CPU/StridedOpsTest.LowPrecisionReductionsRoundOnlyTheFinalResult/1-byte object <00> .....................................***Skipped   0.00 sec
+        Start 100: CPU/StridedOpsTest.SoftmaxReadsStridedRowsAndAxes/1-byte object <00>
+100/644 Test #100: CPU/StridedOpsTest.SoftmaxReadsStridedRowsAndAxes/1-byte object <00> ....................................................   Passed    0.00 sec
+        Start 101: CPU/StridedOpsTest.SoftmaxGridCoversLargeAndEmptyInnerDimension/1-byte object <00>
+101/644 Test #101: CPU/StridedOpsTest.SoftmaxGridCoversLargeAndEmptyInnerDimension/1-byte object <00> ......................................   Passed    0.01 sec
+        Start 102: CPU/StridedOpsTest.ReductionBackwardReadsStridedGradAndSavedOperands/1-byte object <00>
+102/644 Test #102: CPU/StridedOpsTest.ReductionBackwardReadsStridedGradAndSavedOperands/1-byte object <00> .................................   Passed    0.00 sec
+        Start 103: CPU/StridedOpsTest.ReductionBackwardHandlesScalarReducedLayout/1-byte object <00>
+103/644 Test #103: CPU/StridedOpsTest.ReductionBackwardHandlesScalarReducedLayout/1-byte object <00> .......................................   Passed    0.00 sec
+        Start 104: CPU/StridedOpsTest.ExtremeReductionReadsBf16ValuesWithFp32Gradients/1-byte object <00>
+104/644 Test #104: CPU/StridedOpsTest.ExtremeReductionReadsBf16ValuesWithFp32Gradients/1-byte object <00> ..................................***Skipped   0.00 sec
+        Start 105: CPU/StridedOpsTest.RmsNormSplitQKMatchesFlattenedRows/1-byte object <00>
+105/644 Test #105: CPU/StridedOpsTest.RmsNormSplitQKMatchesFlattenedRows/1-byte object <00> ................................................   Passed    0.00 sec
+        Start 106: CPU/StridedOpsTest.RmsNormRetainsOnlyOneStatisticPerRow/1-byte object <00>
+106/644 Test #106: CPU/StridedOpsTest.RmsNormRetainsOnlyOneStatisticPerRow/1-byte object <00> ..............................................***Skipped   0.00 sec
+        Start 107: CPU/StridedOpsTest.RmsNormReadsStridedRowsAndUpstreamGradients/1-byte object <00>
+107/644 Test #107: CPU/StridedOpsTest.RmsNormReadsStridedRowsAndUpstreamGradients/1-byte object <00> .......................................***Skipped   0.00 sec
+        Start 108: CPU/TensorOpTest.MatmulAllocatesOutputs/1-byte object <00>
+108/644 Test #108: CPU/TensorOpTest.MatmulAllocatesOutputs/1-byte object <00> ..............................................................   Passed    0.00 sec
+        Start 109: CPU/TensorOpTest.Detach/1-byte object <00>
+109/644 Test #109: CPU/TensorOpTest.Detach/1-byte object <00> ..............................................................................   Passed    0.00 sec
+        Start 110: CPU/TensorAcceleratorCopyTest.CopiesCPUToAccelerator/1-byte object <00>
+110/644 Test #110: CPU/TensorAcceleratorCopyTest.CopiesCPUToAccelerator/1-byte object <00> .................................................***Skipped   0.00 sec
+        Start 111: CPU/TensorAcceleratorCopyTest.CopiesAcceleratorToCPU/1-byte object <00>
+111/644 Test #111: CPU/TensorAcceleratorCopyTest.CopiesAcceleratorToCPU/1-byte object <00> .................................................***Skipped   0.00 sec
+        Start 112: CPU/TensorAcceleratorCopyTest.CopiesWithinAccelerator/1-byte object <00>
+112/644 Test #112: CPU/TensorAcceleratorCopyTest.CopiesWithinAccelerator/1-byte object <00> ................................................***Skipped   0.00 sec
+        Start 113: CPU/TensorAcceleratorCopyTest.CopiesAcrossAcceleratorDevices/1-byte object <00>
+113/644 Test #113: CPU/TensorAcceleratorCopyTest.CopiesAcrossAcceleratorDevices/1-byte object <00> .........................................***Skipped   0.00 sec
+        Start 114: CPU/TensorAcceleratorCopyTest.CopiesContiguousRowsAndTransposedTiles/1-byte object <00>
+114/644 Test #114: CPU/TensorAcceleratorCopyTest.CopiesContiguousRowsAndTransposedTiles/1-byte object <00> .................................   Passed    0.00 sec
+        Start 115: CPU/TensorAcceleratorCopyTest.ReducesGroupedQueryHeadsAndOuterRows/1-byte object <00>
+115/644 Test #115: CPU/TensorAcceleratorCopyTest.ReducesGroupedQueryHeadsAndOuterRows/1-byte object <00> ...................................   Passed    0.00 sec
+        Start 116: CPU/TensorAcceleratorCopyTest.ReducesBf16GroupedQueryHeadsAndOuterRows/1-byte object <00>
+116/644 Test #116: CPU/TensorAcceleratorCopyTest.ReducesBf16GroupedQueryHeadsAndOuterRows/1-byte object <00> ...............................   Passed    0.00 sec
+        Start 117: CPU/TensorAcceleratorCopyTest.ConcatenatesPaddedInnerSlices/1-byte object <00>
+117/644 Test #117: CPU/TensorAcceleratorCopyTest.ConcatenatesPaddedInnerSlices/1-byte object <00> ..........................................   Passed    0.00 sec
+        Start 118: CPU/TensorCopyTest.CopiesBetweenSameShape/1-byte object <00>
+118/644 Test #118: CPU/TensorCopyTest.CopiesBetweenSameShape/1-byte object <00> ............................................................   Passed    0.00 sec
+        Start 119: CPU/TensorCopyTest.CopiesPreservesDataType/1-byte object <00>
+119/644 Test #119: CPU/TensorCopyTest.CopiesPreservesDataType/1-byte object <00> ...........................................................   Passed    0.00 sec
+        Start 120: CPU/TensorCopyTest.NoOpConversionsPreserveParameterMetadataAndViews/1-byte object <00>
+120/644 Test #120: CPU/TensorCopyTest.NoOpConversionsPreserveParameterMetadataAndViews/1-byte object <00> ..................................   Passed    0.00 sec
+        Start 121: CPU/TensorCopyTest.NoOpConversionsPreserveFrozenTensorMetadata/1-byte object <00>
+121/644 Test #121: CPU/TensorCopyTest.NoOpConversionsPreserveFrozenTensorMetadata/1-byte object <00> .......................................   Passed    0.00 sec
+        Start 122: CPU/TensorCreateTest.CreatesTensorWithShapeAndType/1-byte object <00>
+122/644 Test #122: CPU/TensorCreateTest.CreatesTensorWithShapeAndType/1-byte object <00> ...................................................   Passed    0.00 sec
+        Start 123: CPU/TensorCreateTest.TracksRequiresGrad/1-byte object <00>
+123/644 Test #123: CPU/TensorCreateTest.TracksRequiresGrad/1-byte object <00> ..............................................................   Passed    0.00 sec
+        Start 124: CPU/TensorCreateTest.ProvidesDataPointer/1-byte object <00>
+124/644 Test #124: CPU/TensorCreateTest.ProvidesDataPointer/1-byte object <00> .............................................................   Passed    0.00 sec
+        Start 125: CPU/TensorCreateTest.SupportsMultipleShapes/1-byte object <00>
+125/644 Test #125: CPU/TensorCreateTest.SupportsMultipleShapes/1-byte object <00> ..........................................................   Passed    0.00 sec
+        Start 126: CPU/TensorCreateTest.SupportsMultipleDtypes/1-byte object <00>
+126/644 Test #126: CPU/TensorCreateTest.SupportsMultipleDtypes/1-byte object <00> ..........................................................   Passed    0.00 sec
+        Start 127: CPU/TensorDeleteTest.ReleasesResourcesOnReset/1-byte object <00>
+127/644 Test #127: CPU/TensorDeleteTest.ReleasesResourcesOnReset/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 128: CPU/TensorDeleteTest.MoveTransferKeepsData/1-byte object <00>
+128/644 Test #128: CPU/TensorDeleteTest.MoveTransferKeepsData/1-byte object <00> ...........................................................   Passed    0.00 sec
+        Start 129: CPU/TensorDeleteTest.NullifiesPointerOnMove/1-byte object <00>
+129/644 Test #129: CPU/TensorDeleteTest.NullifiesPointerOnMove/1-byte object <00> ..........................................................   Passed    0.00 sec
+        Start 130: CPU/TensorDeleteTest.SharedPtrRefCountOnCopy/1-byte object <00>
+130/644 Test #130: CPU/TensorDeleteTest.SharedPtrRefCountOnCopy/1-byte object <00> .........................................................   Passed    0.00 sec
+        Start 131: CPU/TensorDeleteTest.TensorDestroyedAfterScope/1-byte object <00>
+131/644 Test #131: CPU/TensorDeleteTest.TensorDestroyedAfterScope/1-byte object <00> .......................................................   Passed    0.00 sec
+        Start 132: CPU/TensorPyTorch.SeededLayoutChainsAndGradients/1-byte object <00>
+132/644 Test #132: CPU/TensorPyTorch.SeededLayoutChainsAndGradients/1-byte object <00> .....................................................   Passed    0.01 sec
+        Start 133: CPU/TensorPyTorch.EightStepAttentionNormRopeTraining/1-byte object <00>
+133/644 Test #133: CPU/TensorPyTorch.EightStepAttentionNormRopeTraining/1-byte object <00> .................................................   Passed    0.00 sec
+        Start 134: CPU/TensorPyTorch.SeededForwardAndBackward/1-byte object <00>
+134/644 Test #134: CPU/TensorPyTorch.SeededForwardAndBackward/1-byte object <00> ...........................................................   Passed    0.00 sec
+        Start 135: CPU/TensorPyTorch.StridedCastParityWithPyTorch/1-byte object <00>
+135/644 Test #135: CPU/TensorPyTorch.StridedCastParityWithPyTorch/1-byte object <00> .......................................................   Passed    0.00 sec
+        Start 136: CPU/TensorPyTorch.StridedFillParityWithPyTorch/1-byte object <00>
+136/644 Test #136: CPU/TensorPyTorch.StridedFillParityWithPyTorch/1-byte object <00> .......................................................   Passed    0.00 sec
+        Start 137: CPU/TensorPyTorch.ProductionRmsNormModuleParityWithPyTorch/1-byte object <00>
+137/644 Test #137: CPU/TensorPyTorch.ProductionRmsNormModuleParityWithPyTorch/1-byte object <00> ...........................................   Passed    0.00 sec
+        Start 138: CPU/TensorPyTorch.AdamStridedParametersAndStateRestore/1-byte object <00>
+138/644 Test #138: CPU/TensorPyTorch.AdamStridedParametersAndStateRestore/1-byte object <00> ...............................................   Passed    0.01 sec
+        Start 139: CPU/TensorPyTorch.StridedUpstreamGradients/1-byte object <00>
+139/644 Test #139: CPU/TensorPyTorch.StridedUpstreamGradients/1-byte object <00> ...........................................................   Passed    0.00 sec
+        Start 140: CPU/TensorTraining.RepositoryLlamaGqaRopeAdam/1-byte object <00>
+140/644 Test #140: CPU/TensorTraining.RepositoryLlamaGqaRopeAdam/1-byte object <00> ........................................................   Passed    0.01 sec
+        Start 141: CPU/TensorTraining.RepositoryQkNormGqaInterleavedRopeAdam/1-byte object <00>
+141/644 Test #141: CPU/TensorTraining.RepositoryQkNormGqaInterleavedRopeAdam/1-byte object <00> ............................................   Passed    0.01 sec
+        Start 142: CPU/LRSchedulerTest.BaseSchedulerStateRoundTripAndResume/1-byte object <00>
+142/644 Test #142: CPU/LRSchedulerTest.BaseSchedulerStateRoundTripAndResume/1-byte object <00> .............................................   Passed    0.00 sec
+        Start 143: CPU/LRSchedulerTest.ConstantLRMatchesExpectedSchedule/1-byte object <00>
+143/644 Test #143: CPU/LRSchedulerTest.ConstantLRMatchesExpectedSchedule/1-byte object <00> ................................................   Passed    0.00 sec
+        Start 144: CPU/LRSchedulerTest.LinearLRMatchesExpectedScheduleAndClosedForm/1-byte object <00>
+144/644 Test #144: CPU/LRSchedulerTest.LinearLRMatchesExpectedScheduleAndClosedForm/1-byte object <00> .....................................   Passed    0.00 sec
+        Start 145: CPU/LRSchedulerTest.StepLRMatchesExpectedScheduleAndClosedForm/1-byte object <00>
+145/644 Test #145: CPU/LRSchedulerTest.StepLRMatchesExpectedScheduleAndClosedForm/1-byte object <00> .......................................   Passed    0.00 sec
+        Start 146: CPU/LRSchedulerTest.LambdaLRMatchesExpectedScheduleAndRestoresState/1-byte object <00>
+146/644 Test #146: CPU/LRSchedulerTest.LambdaLRMatchesExpectedScheduleAndRestoresState/1-byte object <00> ..................................   Passed    0.00 sec
+        Start 147: CPU/LRSchedulerTest.SequentialLRSwitchesAtMilestonesAndRestoresState/1-byte object <00>
+147/644 Test #147: CPU/LRSchedulerTest.SequentialLRSwitchesAtMilestonesAndRestoresState/1-byte object <00> .................................   Passed    0.00 sec
+        Start 148: CPU/LRSchedulerTest.ChainedSchedulerComposesChildrenAndRestoresState/1-byte object <00>
+148/644 Test #148: CPU/LRSchedulerTest.ChainedSchedulerComposesChildrenAndRestoresState/1-byte object <00> .................................   Passed    0.00 sec
+        Start 149: CPU/LRSchedulerTest.TrainingSchedulerFactoryBuildsCommonDecayStyles/1-byte object <00>
+149/644 Test #149: CPU/LRSchedulerTest.TrainingSchedulerFactoryBuildsCommonDecayStyles/1-byte object <00> ..................................   Passed    0.00 sec
+        Start 150: CPU/LRSchedulerTest.TrainingSchedulerFactoryReturnsNullForNoneStyle/1-byte object <00>
+150/644 Test #150: CPU/LRSchedulerTest.TrainingSchedulerFactoryReturnsNullForNoneStyle/1-byte object <00> ..................................   Passed    0.00 sec
+        Start 151: CPU/LRSchedulerTest.RejectsInvalidSchedulerConfigurations/1-byte object <00>
+151/644 Test #151: CPU/LRSchedulerTest.RejectsInvalidSchedulerConfigurations/1-byte object <00> ............................................   Passed    0.01 sec
+        Start 152: CPU/OptimizerBucketPaddingTest.ParameterRangesRetainAlignmentForBothZeROStages/1-byte object <00>
+152/644 Test #152: CPU/OptimizerBucketPaddingTest.ParameterRangesRetainAlignmentForBothZeROStages/1-byte object <00> .......................   Passed    0.00 sec
+        Start 153: CPU/OptimizerBucketPaddingTest.TwoOptimizerShardsUpdateOnlyTheirActualParameters/1-byte object <00>
+153/644 Test #153: CPU/OptimizerBucketPaddingTest.TwoOptimizerShardsUpdateOnlyTheirActualParameters/1-byte object <00> .....................   Passed    0.00 sec
+        Start 154: CPU/OptimizerBucketPaddingTest.SecondBucketParameterRangesAreRelativeAndAligned/1-byte object <00>
+154/644 Test #154: CPU/OptimizerBucketPaddingTest.SecondBucketParameterRangesAreRelativeAndAligned/1-byte object <00> ......................   Passed    0.00 sec
+        Start 155: CPU/OptimizerBucketPaddingTest.BucketWritesInvalidateLocalAndRootAliases/1-byte object <00>
+155/644 Test #155: CPU/OptimizerBucketPaddingTest.BucketWritesInvalidateLocalAndRootAliases/1-byte object <00> .............................   Passed    0.00 sec
+        Start 156: CPU/OptimizerBucketPaddingTest.ZeRO2AccumulatesTwoStridedMicrobatches/1-byte object <00>
+156/644 Test #156: CPU/OptimizerBucketPaddingTest.ZeRO2AccumulatesTwoStridedMicrobatches/1-byte object <00> ................................   Passed    0.00 sec
+        Start 157: CPU/OptimizerBucketPaddingTest.ZeRO2AccumulatesGradientsAndUpdatesAlignedParameters/1-byte object <00>
+157/644 Test #157: CPU/OptimizerBucketPaddingTest.ZeRO2AccumulatesGradientsAndUpdatesAlignedParameters/1-byte object <00> ..................   Passed    0.00 sec
+        Start 158: CPU/OptimizerCreationTest.SGDCreation/1-byte object <00>
+158/644 Test #158: CPU/OptimizerCreationTest.SGDCreation/1-byte object <00> ................................................................   Passed    0.00 sec
+        Start 159: CPU/OptimizerCreationTest.AdamCreation/1-byte object <00>
+159/644 Test #159: CPU/OptimizerCreationTest.AdamCreation/1-byte object <00> ...............................................................   Passed    0.00 sec
+        Start 160: CPU/OptimizerCreationTest.SGDMultiParams/1-byte object <00>
+160/644 Test #160: CPU/OptimizerCreationTest.SGDMultiParams/1-byte object <00> .............................................................   Passed    0.00 sec
+        Start 161: CPU/OptimizerCreationTest.AdamMultiParams/1-byte object <00>
+161/644 Test #161: CPU/OptimizerCreationTest.AdamMultiParams/1-byte object <00> ............................................................   Passed    0.00 sec
+        Start 162: CPU/OptimizerParameterNamesTest.AdamStateDictUsesStableParameterNames/1-byte object <00>
+162/644 Test #162: CPU/OptimizerParameterNamesTest.AdamStateDictUsesStableParameterNames/1-byte object <00> ................................   Passed    0.00 sec
+        Start 163: CPU/OptimizerParameterNamesTest.ConstructorMatchesNamesToOptimizerParameterOrder/1-byte object <00>
+163/644 Test #163: CPU/OptimizerParameterNamesTest.ConstructorMatchesNamesToOptimizerParameterOrder/1-byte object <00> .....................   Passed    0.00 sec
+        Start 164: CPU/OptimizerParameterNamesTest.PreservesNumericKeysWhenNamesAreNotSet/1-byte object <00>
+164/644 Test #164: CPU/OptimizerParameterNamesTest.PreservesNumericKeysWhenNamesAreNotSet/1-byte object <00> ...............................   Passed    0.00 sec
+        Start 165: CPU/OptimizerStepTest.SGDStep/1-byte object <00>
+165/644 Test #165: CPU/OptimizerStepTest.SGDStep/1-byte object <00> ........................................................................   Passed    0.00 sec
+        Start 166: CPU/OptimizerStepTest.AdamStep/1-byte object <00>
+166/644 Test #166: CPU/OptimizerStepTest.AdamStep/1-byte object <00> .......................................................................   Passed    0.00 sec
+        Start 167: CPU/OptimizerStepTest.ZeroGrad/1-byte object <00>
+167/644 Test #167: CPU/OptimizerStepTest.ZeroGrad/1-byte object <00> .......................................................................   Passed    0.00 sec
+        Start 168: CPU/OptimizerStepTest.ZeroGradWithNone/1-byte object <00>
+168/644 Test #168: CPU/OptimizerStepTest.ZeroGradWithNone/1-byte object <00> ...............................................................   Passed    0.00 sec
+        Start 169: CPU/OptimizerStepTest.SGDMultiParams/1-byte object <00>
+169/644 Test #169: CPU/OptimizerStepTest.SGDMultiParams/1-byte object <00> .................................................................   Passed    0.00 sec
+        Start 170: ActivationCheckpointGuardTest.RestoresPropagationAfterException
+170/644 Test #170: ActivationCheckpointGuardTest.RestoresPropagationAfterException .........................................................   Passed    0.00 sec
+        Start 171: AutogradTensorTest.DefaultTensorHasNoStorage
+171/644 Test #171: AutogradTensorTest.DefaultTensorHasNoStorage ............................................................................   Passed    0.00 sec
+        Start 172: CPU/ActivationCheckpointTest.ActivationCheckpointWorksAndDetectsInputMutationWithoutPinningBuffers/1-byte object <00>
+172/644 Test #172: CPU/ActivationCheckpointTest.ActivationCheckpointWorksAndDetectsInputMutationWithoutPinningBuffers/1-byte object <00> ...   Passed    0.00 sec
+        Start 173: CPU/ActivationCheckpointTest.ReentrantCheckpointPreservesOuterLeafGrads/1-byte object <00>
+173/644 Test #173: CPU/ActivationCheckpointTest.ReentrantCheckpointPreservesOuterLeafGrads/1-byte object <00> ..............................   Passed    0.00 sec
+        Start 174: CPU/ActivationCheckpointTest.ReentrantCheckpointUsesOnlyMiddleShard/1-byte object <00>
+174/644 Test #174: CPU/ActivationCheckpointTest.ReentrantCheckpointUsesOnlyMiddleShard/1-byte object <00> ..................................   Passed    0.00 sec
+        Start 175: CPU/ActivationCheckpointTest.ReentrantCheckpointSkipsAllNullSplitGrads/1-byte object <00>
+175/644 Test #175: CPU/ActivationCheckpointTest.ReentrantCheckpointSkipsAllNullSplitGrads/1-byte object <00> ...............................   Passed    0.00 sec
+        Start 176: CPU/ActivationCheckpointTest.ChecksOriginalInputsBeforeRecomputing/1-byte object <00>
+176/644 Test #176: CPU/ActivationCheckpointTest.ChecksOriginalInputsBeforeRecomputing/1-byte object <00> ...................................   Passed    0.00 sec
+        Start 177: CPU/ActivationCheckpointTest.NestedFunctionsPreserveSavedTensorsAndGradients/1-byte object <00>
+177/644 Test #177: CPU/ActivationCheckpointTest.NestedFunctionsPreserveSavedTensorsAndGradients/1-byte object <00> .........................   Passed    0.00 sec
+        Start 178: CPU/ActivationCheckpointTest.ScalarAndNullSavedEntriesRemainDistinct/1-byte object <00>
+178/644 Test #178: CPU/ActivationCheckpointTest.ScalarAndNullSavedEntriesRemainDistinct/1-byte object <00> .................................   Passed    0.00 sec
+        Start 179: CPU/ActivationCheckpointTest.PropagationDoesNotLeakIntoNestedFunctions/1-byte object <00>
+179/644 Test #179: CPU/ActivationCheckpointTest.PropagationDoesNotLeakIntoNestedFunctions/1-byte object <00> ...............................   Passed    0.00 sec
+        Start 180: CPU/AutogradForwardTest.SavedOutputIsPackedWithoutAutogradMeta/1-byte object <00>
+180/644 Test #180: CPU/AutogradForwardTest.SavedOutputIsPackedWithoutAutogradMeta/1-byte object <00> .......................................   Passed    0.00 sec
+        Start 181: CPU/AutogradForwardTest.EmptyViewsAvoidUnrepresentableOffsetsAndStrides/1-byte object <00>
+181/644 Test #181: CPU/AutogradForwardTest.EmptyViewsAvoidUnrepresentableOffsetsAndStrides/1-byte object <00> ..............................   Passed    0.00 sec
+        Start 182: CPU/AutogradForwardTest.FunctionCtxNeedsInputGradAndSaveForBackward/1-byte object <00>
+182/644 Test #182: CPU/AutogradForwardTest.FunctionCtxNeedsInputGradAndSaveForBackward/1-byte object <00> ..................................   Passed    0.00 sec
+        Start 183: CPU/AutogradForwardTest.MarkNonDifferentiableOutput/1-byte object <00>
+183/644 Test #183: CPU/AutogradForwardTest.MarkNonDifferentiableOutput/1-byte object <00> ..................................................   Passed    0.00 sec
+        Start 184: CPU/AutogradForwardTest.FunctionCtxSavedTensorHooksPackAndUnpack/1-byte object <00>
+184/644 Test #184: CPU/AutogradForwardTest.FunctionCtxSavedTensorHooksPackAndUnpack/1-byte object <00> .....................................   Passed    0.00 sec
+        Start 185: CPU/AutogradForwardTest.FunctionCtxRecordsForwardAutocastContext/1-byte object <00>
+185/644 Test #185: CPU/AutogradForwardTest.FunctionCtxRecordsForwardAutocastContext/1-byte object <00> .....................................   Passed    0.00 sec
+        Start 186: CPU/AutogradForwardTest.FunctionCtxRestoresForwardAutocastContextForRecompute/1-byte object <00>
+186/644 Test #186: CPU/AutogradForwardTest.FunctionCtxRestoresForwardAutocastContextForRecompute/1-byte object <00> ........................   Passed    0.00 sec
+        Start 187: CPU/AutogradForwardTest.AutocastGuardRestoresCallerContextAfterForwardAutocastContext/1-byte object <00>
+187/644 Test #187: CPU/AutogradForwardTest.AutocastGuardRestoresCallerContextAfterForwardAutocastContext/1-byte object <00> ................   Passed    0.00 sec
+        Start 188: CPU/AutogradForwardTest.AddForward/1-byte object <00>
+188/644 Test #188: CPU/AutogradForwardTest.AddForward/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 189: CPU/AutogradForwardTest.SubForward/1-byte object <00>
+189/644 Test #189: CPU/AutogradForwardTest.SubForward/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 190: CPU/AutogradForwardTest.MulForward/1-byte object <00>
+190/644 Test #190: CPU/AutogradForwardTest.MulForward/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 191: CPU/AutogradForwardTest.DivForward/1-byte object <00>
+191/644 Test #191: CPU/AutogradForwardTest.DivForward/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 192: CPU/AutogradForwardTest.NegForward/1-byte object <00>
+192/644 Test #192: CPU/AutogradForwardTest.NegForward/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 193: CPU/AutogradForwardTest.SinForward/1-byte object <00>
+193/644 Test #193: CPU/AutogradForwardTest.SinForward/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 194: CPU/AutogradForwardTest.CosForward/1-byte object <00>
+194/644 Test #194: CPU/AutogradForwardTest.CosForward/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 195: CPU/AutogradForwardTest.TanhForward/1-byte object <00>
+195/644 Test #195: CPU/AutogradForwardTest.TanhForward/1-byte object <00> ..................................................................   Passed    0.00 sec
+        Start 196: CPU/AutogradForwardTest.ExpForward/1-byte object <00>
+196/644 Test #196: CPU/AutogradForwardTest.ExpForward/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 197: CPU/AutogradForwardTest.LogForward/1-byte object <00>
+197/644 Test #197: CPU/AutogradForwardTest.LogForward/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 198: CPU/AutogradForwardTest.ReciprocalForward/1-byte object <00>
+198/644 Test #198: CPU/AutogradForwardTest.ReciprocalForward/1-byte object <00> ............................................................   Passed    0.00 sec
+        Start 199: CPU/AutogradForwardTest.PowForward/1-byte object <00>
+199/644 Test #199: CPU/AutogradForwardTest.PowForward/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 200: CPU/AutogradForwardTest.RsqrtForward/1-byte object <00>
+200/644 Test #200: CPU/AutogradForwardTest.RsqrtForward/1-byte object <00> .................................................................   Passed    0.00 sec
+        Start 201: CPU/AutogradForwardTest.SigmoidForward/1-byte object <00>
+201/644 Test #201: CPU/AutogradForwardTest.SigmoidForward/1-byte object <00> ...............................................................   Passed    0.00 sec
+        Start 202: CPU/AutogradForwardTest.MatmulForward/1-byte object <00>
+202/644 Test #202: CPU/AutogradForwardTest.MatmulForward/1-byte object <00> ................................................................   Passed    0.00 sec
+        Start 203: CPU/AutogradForwardTest.SumForward/1-byte object <00>
+203/644 Test #203: CPU/AutogradForwardTest.SumForward/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 204: CPU/AutogradForwardTest.MeanForward/1-byte object <00>
+204/644 Test #204: CPU/AutogradForwardTest.MeanForward/1-byte object <00> ..................................................................   Passed    0.00 sec
+        Start 205: CPU/AutogradForwardTest.MaxForward/1-byte object <00>
+205/644 Test #205: CPU/AutogradForwardTest.MaxForward/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 206: CPU/AutogradForwardTest.MinForward/1-byte object <00>
+206/644 Test #206: CPU/AutogradForwardTest.MinForward/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 207: CPU/AutogradForwardTest.SoftmaxForward/1-byte object <00>
+207/644 Test #207: CPU/AutogradForwardTest.SoftmaxForward/1-byte object <00> ...............................................................   Passed    0.00 sec
+        Start 208: CPU/AutogradForwardTest.LayerNormForward/1-byte object <00>
+208/644 Test #208: CPU/AutogradForwardTest.LayerNormForward/1-byte object <00> .............................................................   Passed    0.00 sec
+        Start 209: CPU/AutogradForwardTest.LinearForward/1-byte object <00>
+209/644 Test #209: CPU/AutogradForwardTest.LinearForward/1-byte object <00> ................................................................   Passed    0.00 sec
+        Start 210: CPU/AutogradForwardTest.TransposeForward/1-byte object <00>
+210/644 Test #210: CPU/AutogradForwardTest.TransposeForward/1-byte object <00> .............................................................   Passed    0.00 sec
+        Start 211: CPU/AutogradForwardTest.SliceForward/1-byte object <00>
+211/644 Test #211: CPU/AutogradForwardTest.SliceForward/1-byte object <00> .................................................................   Passed    0.00 sec
+        Start 212: CPU/AutogradForwardTest.SplitForward/1-byte object <00>
+212/644 Test #212: CPU/AutogradForwardTest.SplitForward/1-byte object <00> .................................................................   Passed    0.00 sec
+        Start 213: CPU/AutogradForwardTest.ConcatForward/1-byte object <00>
+213/644 Test #213: CPU/AutogradForwardTest.ConcatForward/1-byte object <00> ................................................................   Passed    0.00 sec
+        Start 214: CPU/AutogradForwardTest.StackForward/1-byte object <00>
+214/644 Test #214: CPU/AutogradForwardTest.StackForward/1-byte object <00> .................................................................   Passed    0.00 sec
+        Start 215: CPU/AutogradForwardTest.TrilForward/1-byte object <00>
+215/644 Test #215: CPU/AutogradForwardTest.TrilForward/1-byte object <00> ..................................................................   Passed    0.00 sec
+        Start 216: CPU/AutogradForwardTest.TriuForward/1-byte object <00>
+216/644 Test #216: CPU/AutogradForwardTest.TriuForward/1-byte object <00> ..................................................................   Passed    0.00 sec
+        Start 217: CPU/AutogradForwardTest.OuterForward/1-byte object <00>
+217/644 Test #217: CPU/AutogradForwardTest.OuterForward/1-byte object <00> .................................................................   Passed    0.00 sec
+        Start 218: CPU/AutogradForwardTest.AddScalarForward/1-byte object <00>
+218/644 Test #218: CPU/AutogradForwardTest.AddScalarForward/1-byte object <00> .............................................................   Passed    0.00 sec
+        Start 219: CPU/AutogradForwardTest.MulScalarForward/1-byte object <00>
+219/644 Test #219: CPU/AutogradForwardTest.MulScalarForward/1-byte object <00> .............................................................   Passed    0.00 sec
+        Start 220: CPU/AutogradForwardTest.LtForward/1-byte object <00>
+220/644 Test #220: CPU/AutogradForwardTest.LtForward/1-byte object <00> ....................................................................   Passed    0.00 sec
+        Start 221: CPU/AutogradForwardTest.LeForward/1-byte object <00>
+221/644 Test #221: CPU/AutogradForwardTest.LeForward/1-byte object <00> ....................................................................   Passed    0.00 sec
+        Start 222: CPU/AutogradForwardTest.GtForward/1-byte object <00>
+222/644 Test #222: CPU/AutogradForwardTest.GtForward/1-byte object <00> ....................................................................   Passed    0.00 sec
+        Start 223: CPU/AutogradForwardTest.GeForward/1-byte object <00>
+223/644 Test #223: CPU/AutogradForwardTest.GeForward/1-byte object <00> ....................................................................   Passed    0.00 sec
+        Start 224: CPU/AutogradForwardTest.EqualsForward/1-byte object <00>
+224/644 Test #224: CPU/AutogradForwardTest.EqualsForward/1-byte object <00> ................................................................   Passed    0.00 sec
+        Start 225: CPU/AutogradForwardTest.AndForward/1-byte object <00>
+225/644 Test #225: CPU/AutogradForwardTest.AndForward/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 226: CPU/AutogradForwardTest.OrForward/1-byte object <00>
+226/644 Test #226: CPU/AutogradForwardTest.OrForward/1-byte object <00> ....................................................................   Passed    0.00 sec
+        Start 227: CPU/AutogradForwardTest.NoOpForward/1-byte object <00>
+227/644 Test #227: CPU/AutogradForwardTest.NoOpForward/1-byte object <00> ..................................................................   Passed    0.00 sec
+        Start 228: CPU/AutogradBackwardTest.GradAccumulatorHookLifetimeAndCycleFree/1-byte object <00>
+228/644 Test #228: CPU/AutogradBackwardTest.GradAccumulatorHookLifetimeAndCycleFree/1-byte object <00> .....................................   Passed    0.00 sec
+        Start 229: CPU/AutogradBackwardTest.OlderGraphPreservesNewAccumulatorHook/1-byte object <00>
+229/644 Test #229: CPU/AutogradBackwardTest.OlderGraphPreservesNewAccumulatorHook/1-byte object <00> .......................................   Passed    0.00 sec
+        Start 230: CPU/AutogradBackwardTest.AbandonedIdentityCheckpointReleasesStorage/1-byte object <00>
+230/644 Test #230: CPU/AutogradBackwardTest.AbandonedIdentityCheckpointReleasesStorage/1-byte object <00> ..................................   Passed    0.00 sec
+        Start 231: CPU/AutogradBackwardTest.AbandonedMultiInputIdentityCheckpointReleasesStorage/1-byte object <00>
+231/644 Test #231: CPU/AutogradBackwardTest.AbandonedMultiInputIdentityCheckpointReleasesStorage/1-byte object <00> ........................   Passed    0.00 sec
+        Start 232: CPU/AutogradBackwardTest.FailedBackwardDiscardsPartialLeafGradient/1-byte object <00>
+232/644 Test #232: CPU/AutogradBackwardTest.FailedBackwardDiscardsPartialLeafGradient/1-byte object <00> ...................................   Passed    0.00 sec
+        Start 233: CPU/AutogradBackwardTest.DirectBackwardPartialClearsFailedSibling/1-byte object <00>
+233/644 Test #233: CPU/AutogradBackwardTest.DirectBackwardPartialClearsFailedSibling/1-byte object <00> ....................................   Passed    0.00 sec
+        Start 234: CPU/AutogradBackwardTest.DirectBackwardPartialDropsSiblingBeforeArrival/1-byte object <00>
+234/644 Test #234: CPU/AutogradBackwardTest.DirectBackwardPartialDropsSiblingBeforeArrival/1-byte object <00> ..............................   Passed    0.00 sec
+        Start 235: CPU/AutogradBackwardTest.PrepreparedInnerDroppedInOuterDirectBackward/1-byte object <00>
+235/644 Test #235: CPU/AutogradBackwardTest.PrepreparedInnerDroppedInOuterDirectBackward/1-byte object <00> ................................   Passed    0.00 sec
+        Start 236: CPU/AutogradBackwardTest.DirectBackwardPartialDrainsAfterSiblingDrop/1-byte object <00>
+236/644 Test #236: CPU/AutogradBackwardTest.DirectBackwardPartialDrainsAfterSiblingDrop/1-byte object <00> .................................   Passed    0.00 sec
+        Start 237: CPU/AutogradBackwardTest.DirectBackwardPartialPinsWaitingLeafForExternalGrad/1-byte object <00>
+237/644 Test #237: CPU/AutogradBackwardTest.DirectBackwardPartialPinsWaitingLeafForExternalGrad/1-byte object <00> .........................   Passed    0.00 sec
+        Start 238: CPU/AutogradBackwardTest.NestedFailureRestoresPendingOuterLeafGradient/1-byte object <00>
+238/644 Test #238: CPU/AutogradBackwardTest.NestedFailureRestoresPendingOuterLeafGradient/1-byte object <00> ...............................   Passed    0.00 sec
+        Start 239: CPU/AutogradBackwardTest.NestedBackwardConsumingIndependentLeafRestoresRemainingCount/1-byte object <00>
+239/644 Test #239: CPU/AutogradBackwardTest.NestedBackwardConsumingIndependentLeafRestoresRemainingCount/1-byte object <00> ................   Passed    0.00 sec
+        Start 240: CPU/AutogradBackwardTest.PrebuiltNestedBackwardRestoresOuterDependencies/1-byte object <00>
+240/644 Test #240: CPU/AutogradBackwardTest.PrebuiltNestedBackwardRestoresOuterDependencies/1-byte object <00> .............................   Passed    0.00 sec
+        Start 241: CPU/AutogradBackwardTest.PrepreparedInnerRestoresPendingOuterLeafGradient/1-byte object <00>
+241/644 Test #241: CPU/AutogradBackwardTest.PrepreparedInnerRestoresPendingOuterLeafGradient/1-byte object <00> ............................   Passed    0.00 sec
+        Start 242: CPU/AutogradBackwardTest.NestedBackwardRejectsActiveSharedNonLeaf/1-byte object <00>
+242/644 Test #242: CPU/AutogradBackwardTest.NestedBackwardRejectsActiveSharedNonLeaf/1-byte object <00> ....................................   Passed    0.00 sec
+        Start 243: CPU/AutogradBackwardTest.BackwardPartialRejectsInvalidOutputIndices/1-byte object <00>
+243/644 Test #243: CPU/AutogradBackwardTest.BackwardPartialRejectsInvalidOutputIndices/1-byte object <00> ..................................   Passed    0.18 sec
+        Start 244: CPU/AutogradBackwardTest.SetDataPreservesSourceGraph/1-byte object <00>
+244/644 Test #244: CPU/AutogradBackwardTest.SetDataPreservesSourceGraph/1-byte object <00> .................................................   Passed    0.00 sec
+        Start 245: CPU/AutogradBackwardTest.SavedTensorDetectsReboundOffset/1-byte object <00>
+245/644 Test #245: CPU/AutogradBackwardTest.SavedTensorDetectsReboundOffset/1-byte object <00> .............................................   Passed    0.00 sec
+        Start 246: CPU/AutogradBackwardTest.ViewsRejectReboundParentBeforeAccumulating/1-byte object <00>
+246/644 Test #246: CPU/AutogradBackwardTest.ViewsRejectReboundParentBeforeAccumulating/1-byte object <00> ..................................   Passed    0.00 sec
+        Start 247: CPU/AutogradBackwardTest.ReboundViewFailsBeforeUpdatingLeaves/1-byte object <00>
+247/644 Test #247: CPU/AutogradBackwardTest.ReboundViewFailsBeforeUpdatingLeaves/1-byte object <00> ........................................   Passed    0.00 sec
+        Start 248: CPU/AutogradBackwardTest.SplitRejectsOnlyTheReboundOutput/1-byte object <00>
+248/644 Test #248: CPU/AutogradBackwardTest.SplitRejectsOnlyTheReboundOutput/1-byte object <00> ............................................   Passed    0.00 sec
+        Start 249: CPU/AutogradBackwardTest.ViewRejectsChangedParentVersionDomain/1-byte object <00>
+249/644 Test #249: CPU/AutogradBackwardTest.ViewRejectsChangedParentVersionDomain/1-byte object <00> .......................................   Passed    0.00 sec
+        Start 250: CPU/AutogradBackwardTest.ReusingReleasedViewFailsBeforeUpdatingLeaves/1-byte object <00>
+250/644 Test #250: CPU/AutogradBackwardTest.ReusingReleasedViewFailsBeforeUpdatingLeaves/1-byte object <00> ................................   Passed    0.00 sec
+        Start 251: CPU/AutogradBackwardTest.ChecksSavedBindingBeforeAndAfterUnpack/1-byte object <00>
+251/644 Test #251: CPU/AutogradBackwardTest.ChecksSavedBindingBeforeAndAfterUnpack/1-byte object <00> ......................................   Passed    0.00 sec
+        Start 252: CPU/AutogradBackwardTest.LaterUnpackCannotChangeEarlierSavedTensor/1-byte object <00>
+252/644 Test #252: CPU/AutogradBackwardTest.LaterUnpackCannotChangeEarlierSavedTensor/1-byte object <00> ...................................   Passed    0.00 sec
+        Start 253: CPU/AutogradBackwardTest.SavedOutputDetectsStorageRebind/1-byte object <00>
+253/644 Test #253: CPU/AutogradBackwardTest.SavedOutputDetectsStorageRebind/1-byte object <00> .............................................   Passed    0.00 sec
+        Start 254: CPU/AutogradBackwardTest.SavedTensorHooksDetectInPlaceMutationOnBackward/1-byte object <00>
+254/644 Test #254: CPU/AutogradBackwardTest.SavedTensorHooksDetectInPlaceMutationOnBackward/1-byte object <00> .............................   Passed    0.00 sec
+        Start 255: CPU/AutogradBackwardTest.AddBackward/1-byte object <00>
+255/644 Test #255: CPU/AutogradBackwardTest.AddBackward/1-byte object <00> .................................................................   Passed    0.00 sec
+        Start 256: CPU/AutogradBackwardTest.MulBackward/1-byte object <00>
+256/644 Test #256: CPU/AutogradBackwardTest.MulBackward/1-byte object <00> .................................................................   Passed    0.00 sec
+        Start 257: CPU/AutogradElementwiseBackwardTest.SwiGLUForwardBackward/1-byte object <00>
+257/644 Test #257: CPU/AutogradElementwiseBackwardTest.SwiGLUForwardBackward/1-byte object <00> ............................................   Passed    0.00 sec
+        Start 258: CPU/AutogradElementwiseBackwardTest.SwiGLURejectsInvalidShapes/1-byte object <00>
+258/644 Test #258: CPU/AutogradElementwiseBackwardTest.SwiGLURejectsInvalidShapes/1-byte object <00> .......................................   Passed    0.00 sec
+        Start 259: CPU/AutogradElementwiseBackwardTest.SwiGLUReusesOnlyPrivateSavedInputs/1-byte object <00>
+259/644 Test #259: CPU/AutogradElementwiseBackwardTest.SwiGLUReusesOnlyPrivateSavedInputs/1-byte object <00> ...............................***Skipped   0.00 sec
+        Start 260: CPU/AutogradElementwiseBackwardTest.SwiGLUAutocastBackward/1-byte object <00>
+260/644 Test #260: CPU/AutogradElementwiseBackwardTest.SwiGLUAutocastBackward/1-byte object <00> ...........................................***Skipped   0.00 sec
+        Start 261: CPU/AutogradElementwiseBackwardTest.AddBackward/1-byte object <00>
+261/644 Test #261: CPU/AutogradElementwiseBackwardTest.AddBackward/1-byte object <00> ......................................................   Passed    0.00 sec
+        Start 262: CPU/AutogradElementwiseBackwardTest.SubBackward/1-byte object <00>
+262/644 Test #262: CPU/AutogradElementwiseBackwardTest.SubBackward/1-byte object <00> ......................................................   Passed    0.00 sec
+        Start 263: CPU/AutogradElementwiseBackwardTest.MulBackward/1-byte object <00>
+263/644 Test #263: CPU/AutogradElementwiseBackwardTest.MulBackward/1-byte object <00> ......................................................   Passed    0.00 sec
+        Start 264: CPU/AutogradElementwiseBackwardTest.Float32MulBroadcastBackwardAcrossLogicalWarps/1-byte object <00>
+264/644 Test #264: CPU/AutogradElementwiseBackwardTest.Float32MulBroadcastBackwardAcrossLogicalWarps/1-byte object <00> ....................   Passed    0.00 sec
+        Start 265: CPU/AutogradElementwiseBackwardTest.Float32MulBroadcastBackwardPartialLogicalWarps/1-byte object <00>
+265/644 Test #265: CPU/AutogradElementwiseBackwardTest.Float32MulBroadcastBackwardPartialLogicalWarps/1-byte object <00> ...................   Passed    0.00 sec
+        Start 266: CPU/AutogradElementwiseBackwardTest.BFloat16MulBroadcastBackwardLargeBlock/1-byte object <00>
+266/644 Test #266: CPU/AutogradElementwiseBackwardTest.BFloat16MulBroadcastBackwardLargeBlock/1-byte object <00> ...........................***Skipped   0.00 sec
+        Start 267: CPU/AutogradElementwiseBackwardTest.DivBackward/1-byte object <00>
+267/644 Test #267: CPU/AutogradElementwiseBackwardTest.DivBackward/1-byte object <00> ......................................................   Passed    0.00 sec
+        Start 268: CPU/AutogradElementwiseBackwardTest.NegBackward/1-byte object <00>
+268/644 Test #268: CPU/AutogradElementwiseBackwardTest.NegBackward/1-byte object <00> ......................................................   Passed    0.00 sec
+        Start 269: CPU/AutogradElementwiseBackwardTest.SinBackward/1-byte object <00>
+269/644 Test #269: CPU/AutogradElementwiseBackwardTest.SinBackward/1-byte object <00> ......................................................   Passed    0.00 sec
+        Start 270: CPU/AutogradElementwiseBackwardTest.CosBackward/1-byte object <00>
+270/644 Test #270: CPU/AutogradElementwiseBackwardTest.CosBackward/1-byte object <00> ......................................................   Passed    0.00 sec
+        Start 271: CPU/AutogradElementwiseBackwardTest.TanhBackward/1-byte object <00>
+271/644 Test #271: CPU/AutogradElementwiseBackwardTest.TanhBackward/1-byte object <00> .....................................................   Passed    0.00 sec
+        Start 272: CPU/AutogradElementwiseBackwardTest.ExpBackward/1-byte object <00>
+272/644 Test #272: CPU/AutogradElementwiseBackwardTest.ExpBackward/1-byte object <00> ......................................................   Passed    0.00 sec
+        Start 273: CPU/AutogradElementwiseBackwardTest.ExpBackwardAccumulatesIntoLeaf/1-byte object <00>
+273/644 Test #273: CPU/AutogradElementwiseBackwardTest.ExpBackwardAccumulatesIntoLeaf/1-byte object <00> ...................................   Passed    0.00 sec
+        Start 274: CPU/AutogradElementwiseBackwardTest.LogBackward/1-byte object <00>
+274/644 Test #274: CPU/AutogradElementwiseBackwardTest.LogBackward/1-byte object <00> ......................................................   Passed    0.00 sec
+        Start 275: CPU/AutogradElementwiseBackwardTest.ReciprocalBackward/1-byte object <00>
+275/644 Test #275: CPU/AutogradElementwiseBackwardTest.ReciprocalBackward/1-byte object <00> ...............................................   Passed    0.00 sec
+        Start 276: CPU/AutogradElementwiseBackwardTest.PowBackward/1-byte object <00>
+276/644 Test #276: CPU/AutogradElementwiseBackwardTest.PowBackward/1-byte object <00> ......................................................   Passed    0.00 sec
+        Start 277: CPU/AutogradElementwiseBackwardTest.RsqrtBackward/1-byte object <00>
+277/644 Test #277: CPU/AutogradElementwiseBackwardTest.RsqrtBackward/1-byte object <00> ....................................................   Passed    0.00 sec
+        Start 278: CPU/AutogradElementwiseForwardTest.AddForward/1-byte object <00>
+278/644 Test #278: CPU/AutogradElementwiseForwardTest.AddForward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 279: CPU/AutogradElementwiseForwardTest.SubForward/1-byte object <00>
+279/644 Test #279: CPU/AutogradElementwiseForwardTest.SubForward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 280: CPU/AutogradElementwiseForwardTest.MulForward/1-byte object <00>
+280/644 Test #280: CPU/AutogradElementwiseForwardTest.MulForward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 281: CPU/AutogradElementwiseForwardTest.DivForward/1-byte object <00>
+281/644 Test #281: CPU/AutogradElementwiseForwardTest.DivForward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 282: CPU/AutogradElementwiseForwardTest.NegForward/1-byte object <00>
+282/644 Test #282: CPU/AutogradElementwiseForwardTest.NegForward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 283: CPU/AutogradElementwiseForwardTest.SinForward/1-byte object <00>
+283/644 Test #283: CPU/AutogradElementwiseForwardTest.SinForward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 284: CPU/AutogradElementwiseForwardTest.CosForward/1-byte object <00>
+284/644 Test #284: CPU/AutogradElementwiseForwardTest.CosForward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 285: CPU/AutogradElementwiseForwardTest.TanhForward/1-byte object <00>
+285/644 Test #285: CPU/AutogradElementwiseForwardTest.TanhForward/1-byte object <00> .......................................................   Passed    0.00 sec
+        Start 286: CPU/AutogradElementwiseForwardTest.ExpForward/1-byte object <00>
+286/644 Test #286: CPU/AutogradElementwiseForwardTest.ExpForward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 287: CPU/AutogradElementwiseForwardTest.LogForward/1-byte object <00>
+287/644 Test #287: CPU/AutogradElementwiseForwardTest.LogForward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 288: CPU/AutogradElementwiseForwardTest.ReciprocalForward/1-byte object <00>
+288/644 Test #288: CPU/AutogradElementwiseForwardTest.ReciprocalForward/1-byte object <00> .................................................   Passed    0.00 sec
+        Start 289: CPU/AutogradElementwiseForwardTest.PowForward/1-byte object <00>
+289/644 Test #289: CPU/AutogradElementwiseForwardTest.PowForward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 290: CPU/AutogradElementwiseForwardTest.RsqrtForward/1-byte object <00>
+290/644 Test #290: CPU/AutogradElementwiseForwardTest.RsqrtForward/1-byte object <00> ......................................................   Passed    0.00 sec
+        Start 291: CPU/AutogradElementwiseForwardTest.SigmoidForward/1-byte object <00>
+291/644 Test #291: CPU/AutogradElementwiseForwardTest.SigmoidForward/1-byte object <00> ....................................................   Passed    0.00 sec
+        Start 292: CPU/AutogradElementwiseForwardTest.AddScalarForward/1-byte object <00>
+292/644 Test #292: CPU/AutogradElementwiseForwardTest.AddScalarForward/1-byte object <00> ..................................................   Passed    0.00 sec
+        Start 293: CPU/AutogradElementwiseForwardTest.MulScalarForward/1-byte object <00>
+293/644 Test #293: CPU/AutogradElementwiseForwardTest.MulScalarForward/1-byte object <00> ..................................................   Passed    0.00 sec
+        Start 294: CPU/AutogradElementwiseForwardTest.LtForward/1-byte object <00>
+294/644 Test #294: CPU/AutogradElementwiseForwardTest.LtForward/1-byte object <00> .........................................................   Passed    0.00 sec
+        Start 295: CPU/AutogradElementwiseForwardTest.LeForward/1-byte object <00>
+295/644 Test #295: CPU/AutogradElementwiseForwardTest.LeForward/1-byte object <00> .........................................................   Passed    0.00 sec
+        Start 296: CPU/AutogradElementwiseForwardTest.GtForward/1-byte object <00>
+296/644 Test #296: CPU/AutogradElementwiseForwardTest.GtForward/1-byte object <00> .........................................................   Passed    0.00 sec
+        Start 297: CPU/AutogradElementwiseForwardTest.GeForward/1-byte object <00>
+297/644 Test #297: CPU/AutogradElementwiseForwardTest.GeForward/1-byte object <00> .........................................................   Passed    0.00 sec
+        Start 298: CPU/AutogradElementwiseForwardTest.EqualsForward/1-byte object <00>
+298/644 Test #298: CPU/AutogradElementwiseForwardTest.EqualsForward/1-byte object <00> .....................................................   Passed    0.00 sec
+        Start 299: CPU/AutogradElementwiseForwardTest.AndForward/1-byte object <00>
+299/644 Test #299: CPU/AutogradElementwiseForwardTest.AndForward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 300: CPU/AutogradElementwiseForwardTest.OrForward/1-byte object <00>
+300/644 Test #300: CPU/AutogradElementwiseForwardTest.OrForward/1-byte object <00> .........................................................   Passed    0.00 sec
+        Start 301: CPU/AutogradLinearBackwardTest.LinearBackward/1-byte object <00>
+301/644 Test #301: CPU/AutogradLinearBackwardTest.LinearBackward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 302: CPU/AutogradLinearBackwardTest.LinearBackwardNoBias/1-byte object <00>
+302/644 Test #302: CPU/AutogradLinearBackwardTest.LinearBackwardNoBias/1-byte object <00> ..................................................   Passed    0.00 sec
+        Start 303: CPU/AutogradLinearBackwardTest.RawLinearSupportsBothWeightLayouts/1-byte object <00>
+303/644 Test #303: CPU/AutogradLinearBackwardTest.RawLinearSupportsBothWeightLayouts/1-byte object <00> ....................................   Passed    0.00 sec
+        Start 304: CPU/AutogradLinearForwardTest.LinearForward/1-byte object <00>
+304/644 Test #304: CPU/AutogradLinearForwardTest.LinearForward/1-byte object <00> ..........................................................   Passed    0.00 sec
+        Start 305: CPU/AutogradLinearForwardTest.LinearNoBias/1-byte object <00>
+305/644 Test #305: CPU/AutogradLinearForwardTest.LinearNoBias/1-byte object <00> ...........................................................   Passed    0.00 sec
+        Start 306: CPU/AutogradLinearForwardTest.LinearBatch/1-byte object <00>
+306/644 Test #306: CPU/AutogradLinearForwardTest.LinearBatch/1-byte object <00> ............................................................   Passed    0.00 sec
+        Start 307: CPU/AutogradLinearForwardTest.BatchedBF16BiasRounding/1-byte object <00>
+307/644 Test #307: CPU/AutogradLinearForwardTest.BatchedBF16BiasRounding/1-byte object <00> ................................................***Skipped   0.00 sec
+        Start 308: CPU/AutogradLossTest.CrossEntropyForwardAndBackwardValues/1-byte object <00>
+308/644 Test #308: CPU/AutogradLossTest.CrossEntropyForwardAndBackwardValues/1-byte object <00> ............................................   Passed    0.00 sec
+        Start 309: CPU/AutogradLossTest.CudaCrossEntropyRejectsInvalidLabelsWithNaN/1-byte object <00>
+309/644 Test #309: CPU/AutogradLossTest.CudaCrossEntropyRejectsInvalidLabelsWithNaN/1-byte object <00> .....................................***Skipped   0.00 sec
+        Start 310: CPU/AutogradLossTest.CudaCrossEntropyForwardReducesInDouble/1-byte object <00>
+310/644 Test #310: CPU/AutogradLossTest.CudaCrossEntropyForwardReducesInDouble/1-byte object <00> ..........................................***Skipped   0.00 sec
+        Start 311: CPU/AutogradLossTest.CudaBF16CrossEntropyRoundsEachSampleBeforeMean/1-byte object <00>
+311/644 Test #311: CPU/AutogradLossTest.CudaBF16CrossEntropyRoundsEachSampleBeforeMean/1-byte object <00> ..................................***Skipped   0.00 sec
+        Start 312: CPU/AutogradLossTest.CudaCrossEntropyBackwardAllocatesOnlyGradient/1-byte object <00>
+312/644 Test #312: CPU/AutogradLossTest.CudaCrossEntropyBackwardAllocatesOnlyGradient/1-byte object <00> ...................................***Skipped   0.00 sec
+        Start 313: CPU/AutogradLossTest.CudaCrossEntropyEmptyBatch/1-byte object <00>
+313/644 Test #313: CPU/AutogradLossTest.CudaCrossEntropyEmptyBatch/1-byte object <00> ......................................................***Skipped   0.00 sec
+        Start 314: CPU/AutogradLossTest.BF16AutocastKeepsCompactSnapshotAndFp32Loss/1-byte object <00>
+314/644 Test #314: CPU/AutogradLossTest.BF16AutocastKeepsCompactSnapshotAndFp32Loss/1-byte object <00> .....................................***Skipped   0.00 sec
+        Start 315: CPU/AutogradLossTest.BF16AutocastHonorsLayoutConfig/1-byte object <00>
+315/644 Test #315: CPU/AutogradLossTest.BF16AutocastHonorsLayoutConfig/1-byte object <00> ..................................................   Passed    0.00 sec
+        Start 316: CPU/AutogradLossTest.BF16AutocastRetainsStridedLogitsAcrossMutation/1-byte object <00>
+316/644 Test #316: CPU/AutogradLossTest.BF16AutocastRetainsStridedLogitsAcrossMutation/1-byte object <00> ..................................***Skipped   0.00 sec
+        Start 317: CPU/AutogradMatmulBackwardTest.MatmulBackward/1-byte object <00>
+317/644 Test #317: CPU/AutogradMatmulBackwardTest.MatmulBackward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 318: CPU/AutogradMatmulBackwardTest.MatmulBackwardSquare/1-byte object <00>
+318/644 Test #318: CPU/AutogradMatmulBackwardTest.MatmulBackwardSquare/1-byte object <00> ..................................................   Passed    0.00 sec
+        Start 319: CPU/AutogradMatmulBackwardTest.MatmulBackwardDifferentShapes/1-byte object <00>
+319/644 Test #319: CPU/AutogradMatmulBackwardTest.MatmulBackwardDifferentShapes/1-byte object <00> .........................................   Passed    0.00 sec
+        Start 320: CPU/AutogradMatmulBackwardTest.BothGradientsShareUpstreamCastOnCuda/1-byte object <00>
+320/644 Test #320: CPU/AutogradMatmulBackwardTest.BothGradientsShareUpstreamCastOnCuda/1-byte object <00> ..................................   Passed    0.00 sec
+        Start 321: CPU/AutogradMatmulForwardTest.MatmulForward/1-byte object <00>
+321/644 Test #321: CPU/AutogradMatmulForwardTest.MatmulForward/1-byte object <00> ..........................................................   Passed    0.00 sec
+        Start 322: CPU/AutogradMatmulForwardTest.MatmulDifferentShapes/1-byte object <00>
+322/644 Test #322: CPU/AutogradMatmulForwardTest.MatmulDifferentShapes/1-byte object <00> ..................................................   Passed    0.00 sec
+        Start 323: CPU/AutogradMatmulForwardTest.MatmulBatch/1-byte object <00>
+323/644 Test #323: CPU/AutogradMatmulForwardTest.MatmulBatch/1-byte object <00> ............................................................   Passed    0.00 sec
+        Start 324: CPU/AutogradMatmulForwardTest.MatmulSquare/1-byte object <00>
+324/644 Test #324: CPU/AutogradMatmulForwardTest.MatmulSquare/1-byte object <00> ...........................................................   Passed    0.00 sec
+        Start 325: CPU/AutogradMatmulForwardTest.SingletonRowAllowsLargeUnusedStride/1-byte object <00>
+325/644 Test #325: CPU/AutogradMatmulForwardTest.SingletonRowAllowsLargeUnusedStride/1-byte object <00> ....................................   Passed    0.00 sec
+        Start 326: CPU/AutogradNormalizationBackwardTest.LayerNormBackward/1-byte object <00>
+326/644 Test #326: CPU/AutogradNormalizationBackwardTest.LayerNormBackward/1-byte object <00> ..............................................   Passed    0.00 sec
+        Start 327: CPU/AutogradNormalizationBackwardTest.LayerNormBackwardZeroBias/1-byte object <00>
+327/644 Test #327: CPU/AutogradNormalizationBackwardTest.LayerNormBackwardZeroBias/1-byte object <00> ......................................   Passed    0.00 sec
+        Start 328: CPU/AutogradNormalizationForwardTest.LayerNormForward/1-byte object <00>
+328/644 Test #328: CPU/AutogradNormalizationForwardTest.LayerNormForward/1-byte object <00> ................................................   Passed    0.00 sec
+        Start 329: CPU/AutogradNormalizationForwardTest.LayerNormEmptyChannelsHasNaNStats/1-byte object <00>
+329/644 Test #329: CPU/AutogradNormalizationForwardTest.LayerNormEmptyChannelsHasNaNStats/1-byte object <00> ...............................   Passed    0.00 sec
+        Start 330: CPU/AutogradNormalizationForwardTest.LayerNormAutocastPromotesInputsToFp32/1-byte object <00>
+330/644 Test #330: CPU/AutogradNormalizationForwardTest.LayerNormAutocastPromotesInputsToFp32/1-byte object <00> ...........................   Passed    0.00 sec
+        Start 331: CPU/AutogradNormalizationForwardTest.LayerNormZeroBias/1-byte object <00>
+331/644 Test #331: CPU/AutogradNormalizationForwardTest.LayerNormZeroBias/1-byte object <00> ...............................................   Passed    0.00 sec
+        Start 332: CPU/AutogradNormalizationForwardTest.LayerNormThreeDim/1-byte object <00>
+332/644 Test #332: CPU/AutogradNormalizationForwardTest.LayerNormThreeDim/1-byte object <00> ...............................................   Passed    0.00 sec
+        Start 333: CPU/AutogradNormalizationForwardTest.StridedBiasPreservesDenseVariance/1-byte object <00>
+333/644 Test #333: CPU/AutogradNormalizationForwardTest.StridedBiasPreservesDenseVariance/1-byte object <00> ...............................   Passed    0.00 sec
+        Start 334: CPU/AutogradReductionBackwardTest.SumBackward/1-byte object <00>
+334/644 Test #334: CPU/AutogradReductionBackwardTest.SumBackward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 335: CPU/AutogradReductionBackwardTest.MeanBackward/1-byte object <00>
+335/644 Test #335: CPU/AutogradReductionBackwardTest.MeanBackward/1-byte object <00> .......................................................   Passed    0.00 sec
+        Start 336: CPU/AutogradReductionBackwardTest.MaxBackward/1-byte object <00>
+336/644 Test #336: CPU/AutogradReductionBackwardTest.MaxBackward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 337: CPU/AutogradReductionBackwardTest.MinBackward/1-byte object <00>
+337/644 Test #337: CPU/AutogradReductionBackwardTest.MinBackward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 338: CPU/AutogradReductionBackwardTest.SumBackwardKeepDim/1-byte object <00>
+338/644 Test #338: CPU/AutogradReductionBackwardTest.SumBackwardKeepDim/1-byte object <00> .................................................   Passed    0.00 sec
+        Start 339: CPU/AutogradReductionBackwardTest.MeanBackwardKeepDim/1-byte object <00>
+339/644 Test #339: CPU/AutogradReductionBackwardTest.MeanBackwardKeepDim/1-byte object <00> ................................................   Passed    0.00 sec
+        Start 340: CPU/AutogradReductionForwardTest.SumForward/1-byte object <00>
+340/644 Test #340: CPU/AutogradReductionForwardTest.SumForward/1-byte object <00> ..........................................................   Passed    0.00 sec
+        Start 341: CPU/AutogradReductionForwardTest.MeanForward/1-byte object <00>
+341/644 Test #341: CPU/AutogradReductionForwardTest.MeanForward/1-byte object <00> .........................................................   Passed    0.00 sec
+        Start 342: CPU/AutogradReductionForwardTest.MaxForward/1-byte object <00>
+342/644 Test #342: CPU/AutogradReductionForwardTest.MaxForward/1-byte object <00> ..........................................................   Passed    0.00 sec
+        Start 343: CPU/AutogradReductionForwardTest.MinForward/1-byte object <00>
+343/644 Test #343: CPU/AutogradReductionForwardTest.MinForward/1-byte object <00> ..........................................................   Passed    0.00 sec
+        Start 344: CPU/AutogradReductionForwardTest.SumKeepDim/1-byte object <00>
+344/644 Test #344: CPU/AutogradReductionForwardTest.SumKeepDim/1-byte object <00> ..........................................................   Passed    0.00 sec
+        Start 345: CPU/AutogradReductionForwardTest.MeanKeepDim/1-byte object <00>
+345/644 Test #345: CPU/AutogradReductionForwardTest.MeanKeepDim/1-byte object <00> .........................................................   Passed    0.00 sec
+        Start 346: CPU/AutogradSoftmaxBackwardTest.SoftmaxBackward/1-byte object <00>
+346/644 Test #346: CPU/AutogradSoftmaxBackwardTest.SoftmaxBackward/1-byte object <00> ......................................................   Passed    0.00 sec
+        Start 347: CPU/AutogradSoftmaxBackwardTest.SoftmaxBackwardDim0/1-byte object <00>
+347/644 Test #347: CPU/AutogradSoftmaxBackwardTest.SoftmaxBackwardDim0/1-byte object <00> ..................................................   Passed    0.00 sec
+        Start 348: CPU/AutogradSoftmaxForwardTest.SoftmaxForward/1-byte object <00>
+348/644 Test #348: CPU/AutogradSoftmaxForwardTest.SoftmaxForward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 349: CPU/AutogradSoftmaxForwardTest.SoftmaxDim0/1-byte object <00>
+349/644 Test #349: CPU/AutogradSoftmaxForwardTest.SoftmaxDim0/1-byte object <00> ...........................................................   Passed    0.00 sec
+        Start 350: CPU/AutogradSoftmaxForwardTest.SoftmaxLastDim/1-byte object <00>
+350/644 Test #350: CPU/AutogradSoftmaxForwardTest.SoftmaxLastDim/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 351: CPU/AutogradTransformBackwardTest.TransposeBackward/1-byte object <00>
+351/644 Test #351: CPU/AutogradTransformBackwardTest.TransposeBackward/1-byte object <00> ..................................................   Passed    0.00 sec
+        Start 352: CPU/AutogradTransformBackwardTest.TriangularGradientsOverwriteBothHalves/1-byte object <00>
+352/644 Test #352: CPU/AutogradTransformBackwardTest.TriangularGradientsOverwriteBothHalves/1-byte object <00> .............................   Passed    0.00 sec
+        Start 353: CPU/AutogradTransformBackwardTest.EmptyTriangularForwardAndBackward/1-byte object <00>
+353/644 Test #353: CPU/AutogradTransformBackwardTest.EmptyTriangularForwardAndBackward/1-byte object <00> ..................................   Passed    0.00 sec
+        Start 354: CPU/AutogradTransformBackwardTest.MaskBackwardOverwritesBroadcastGradient/1-byte object <00>
+354/644 Test #354: CPU/AutogradTransformBackwardTest.MaskBackwardOverwritesBroadcastGradient/1-byte object <00> ............................   Passed    0.00 sec
+        Start 355: CPU/AutogradTransformBackwardTest.EmptyMaskBackward/1-byte object <00>
+355/644 Test #355: CPU/AutogradTransformBackwardTest.EmptyMaskBackward/1-byte object <00> ..................................................   Passed    0.00 sec
+        Start 356: CPU/AutogradTransformBackwardTest.RepeatInterleaveBackwardOverwritesInput/1-byte object <00>
+356/644 Test #356: CPU/AutogradTransformBackwardTest.RepeatInterleaveBackwardOverwritesInput/1-byte object <00> ............................   Passed    0.00 sec
+        Start 357: CPU/AutogradTransformBackwardTest.SplitBackwardValues/1-byte object <00>
+357/644 Test #357: CPU/AutogradTransformBackwardTest.SplitBackwardValues/1-byte object <00> ................................................   Passed    0.00 sec
+        Start 358: CPU/AutogradTransformBackwardTest.StackBackwardValues/1-byte object <00>
+358/644 Test #358: CPU/AutogradTransformBackwardTest.StackBackwardValues/1-byte object <00> ................................................   Passed    0.00 sec
+        Start 359: CPU/AutogradTransformBackwardTest.ConcatBackwardValues/1-byte object <00>
+359/644 Test #359: CPU/AutogradTransformBackwardTest.ConcatBackwardValues/1-byte object <00> ...............................................   Passed    0.00 sec
+        Start 360: CPU/AutogradTransformBackwardTest.MaskedFillDetectsMaskAliasMutation/1-byte object <00>
+360/644 Test #360: CPU/AutogradTransformBackwardTest.MaskedFillDetectsMaskAliasMutation/1-byte object <00> .................................   Passed    0.00 sec
+        Start 361: CPU/AutogradTransformBackwardTest.MaskedFillReleasesHookSavedMask/1-byte object <00>
+361/644 Test #361: CPU/AutogradTransformBackwardTest.MaskedFillReleasesHookSavedMask/1-byte object <00> ....................................   Passed    0.00 sec
+        Start 362: CPU/AutogradTransformForwardTest.TransposeForward/1-byte object <00>
+362/644 Test #362: CPU/AutogradTransformForwardTest.TransposeForward/1-byte object <00> ....................................................   Passed    0.00 sec
+        Start 363: CPU/AutogradTransformForwardTest.LegacyTransposeHandlesEdgeCases/1-byte object <00>
+363/644 Test #363: CPU/AutogradTransformForwardTest.LegacyTransposeHandlesEdgeCases/1-byte object <00> .....................................   Passed    0.00 sec
+        Start 364: CPU/AutogradTransformForwardTest.SliceForward/1-byte object <00>
+364/644 Test #364: CPU/AutogradTransformForwardTest.SliceForward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 365: CPU/AutogradTransformForwardTest.LegacySliceHandlesEmptyAndLogicalGradients/1-byte object <00>
+365/644 Test #365: CPU/AutogradTransformForwardTest.LegacySliceHandlesEmptyAndLogicalGradients/1-byte object <00> ..........................   Passed    0.00 sec
+        Start 366: CPU/AutogradTransformForwardTest.SplitForward/1-byte object <00>
+366/644 Test #366: CPU/AutogradTransformForwardTest.SplitForward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 367: CPU/AutogradTransformForwardTest.ConcatForward/1-byte object <00>
+367/644 Test #367: CPU/AutogradTransformForwardTest.ConcatForward/1-byte object <00> .......................................................   Passed    0.00 sec
+        Start 368: CPU/AutogradTransformForwardTest.StackForward/1-byte object <00>
+368/644 Test #368: CPU/AutogradTransformForwardTest.StackForward/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 369: CPU/AutogradTransformForwardTest.TrilForward/1-byte object <00>
+369/644 Test #369: CPU/AutogradTransformForwardTest.TrilForward/1-byte object <00> .........................................................   Passed    0.00 sec
+        Start 370: CPU/AutogradTransformForwardTest.TriuForward/1-byte object <00>
+370/644 Test #370: CPU/AutogradTransformForwardTest.TriuForward/1-byte object <00> .........................................................   Passed    0.00 sec
+        Start 371: CPU/LoRATest.LoRAConfigScaling/1-byte object <00>
+371/644 Test #371: CPU/LoRATest.LoRAConfigScaling/1-byte object <00> .......................................................................   Passed    0.00 sec
+        Start 372: CPU/LoRATest.ParallelLoRAShardedStateDictIncludesAdapterParameters/1-byte object <00>
+372/644 Test #372: CPU/LoRATest.ParallelLoRAShardedStateDictIncludesAdapterParameters/1-byte object <00> ...................................   Passed    0.00 sec
+        Start 373: CPU/LoRATest.PackedQKVShardGPTStyle/1-byte object <00>
+373/644 Test #373: CPU/LoRATest.PackedQKVShardGPTStyle/1-byte object <00> ..................................................................   Passed    0.00 sec
+        Start 374: CPU/LoRATest.PackedQKVShardGQAStyle/1-byte object <00>
+374/644 Test #374: CPU/LoRATest.PackedQKVShardGQAStyle/1-byte object <00> ..................................................................   Passed    0.00 sec
+        Start 375: CPU/LoRATest.PackedQKVRestoreFromTPGather/1-byte object <00>
+375/644 Test #375: CPU/LoRATest.PackedQKVRestoreFromTPGather/1-byte object <00> ............................................................   Passed    0.00 sec
+        Start 376: CPU/LoRATest.PackedSwiGLUShard/1-byte object <00>
+376/644 Test #376: CPU/LoRATest.PackedSwiGLUShard/1-byte object <00> .......................................................................   Passed    0.00 sec
+        Start 377: CPU/LoRATest.PackedSwiGLURestoreFromTPGather/1-byte object <00>
+377/644 Test #377: CPU/LoRATest.PackedSwiGLURestoreFromTPGather/1-byte object <00> .........................................................   Passed    0.00 sec
+        Start 378: CPU/LoRATest.LoRAConfigShouldApply/1-byte object <00>
+378/644 Test #378: CPU/LoRATest.LoRAConfigShouldApply/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 379: CPU/LoRATest.LoRALinearFromModel/1-byte object <00>
+379/644 Test #379: CPU/LoRATest.LoRALinearFromModel/1-byte object <00> .....................................................................   Passed    0.00 sec
+        Start 380: CPU/LoRATest.LoRALinearForward/1-byte object <00>
+380/644 Test #380: CPU/LoRATest.LoRALinearForward/1-byte object <00> .......................................................................   Passed    0.00 sec
+        Start 381: CPU/LoRATest.LoRALinearMerge/1-byte object <00>
+381/644 Test #381: CPU/LoRATest.LoRALinearMerge/1-byte object <00> .........................................................................   Passed    0.00 sec
+        Start 382: CPU/LoRATest.LoRAUtils/1-byte object <00>
+382/644 Test #382: CPU/LoRATest.LoRAUtils/1-byte object <00> ...............................................................................   Passed    0.00 sec
+        Start 383: CPU/LoRATest.ParseLoRATargetModules/1-byte object <00>
+383/644 Test #383: CPU/LoRATest.ParseLoRATargetModules/1-byte object <00> ..................................................................   Passed    0.00 sec
+        Start 384: CPU/LoRATest.ShouldApplyLoRAEdgeCases/1-byte object <00>
+384/644 Test #384: CPU/LoRATest.ShouldApplyLoRAEdgeCases/1-byte object <00> ................................................................   Passed    0.00 sec
+        Start 385: CPU/LoRATest.FreezeUnfreeze/1-byte object <00>
+385/644 Test #385: CPU/LoRATest.FreezeUnfreeze/1-byte object <00> ..........................................................................   Passed    0.00 sec
+        Start 386: CPU/LoRATest.LoRAStateDict/1-byte object <00>
+386/644 Test #386: CPU/LoRATest.LoRAStateDict/1-byte object <00> ...........................................................................   Passed    0.00 sec
+        Start 387: CPU/LoRATest.LoadLoRAStateDictConsumesDDPModulePrefix/1-byte object <00>
+387/644 Test #387: CPU/LoRATest.LoadLoRAStateDictConsumesDDPModulePrefix/1-byte object <00> ................................................   Passed    0.00 sec
+        Start 388: CPU/LoRATest.GetLoRAModel/1-byte object <00>
+388/644 Test #388: CPU/LoRATest.GetLoRAModel/1-byte object <00> ............................................................................   Passed    0.00 sec
+        Start 389: CPU/LoRATest.MergeAndUnload/1-byte object <00>
+389/644 Test #389: CPU/LoRATest.MergeAndUnload/1-byte object <00> ..........................................................................   Passed    0.00 sec
+        Start 390: CPU/HookTest.BasicModuleHooks/1-byte object <00>
+390/644 Test #390: CPU/HookTest.BasicModuleHooks/1-byte object <00> ........................................................................   Passed    0.00 sec
+        Start 391: CPU/HookTest.HookRemove/1-byte object <00>
+391/644 Test #391: CPU/HookTest.HookRemove/1-byte object <00> ..............................................................................   Passed    0.00 sec
+        Start 392: CPU/PrecisionCheckTest.SimpleFormat/1-byte object <00>
+392/644 Test #392: CPU/PrecisionCheckTest.SimpleFormat/1-byte object <00> ..................................................................   Passed    0.00 sec
+        Start 393: CPU/PrecisionCheckTest.ModuleForwardBackward/1-byte object <00>
+393/644 Test #393: CPU/PrecisionCheckTest.ModuleForwardBackward/1-byte object <00> .........................................................   Passed    0.00 sec
+        Start 394: CPU/PrecisionCheckTest.MultiIteration/1-byte object <00>
+394/644 Test #394: CPU/PrecisionCheckTest.MultiIteration/1-byte object <00> ................................................................   Passed    0.00 sec
+        Start 395: CPU/DtypeDispatchTest.DispatchFP16/1-byte object <00>
+395/644 Test #395: CPU/DtypeDispatchTest.DispatchFP16/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 396: CPU/DtypeDispatchTest.DispatchBF16/1-byte object <00>
+396/644 Test #396: CPU/DtypeDispatchTest.DispatchBF16/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 397: CPU/DtypeDispatchTest.UnallowedDtypeFatals/1-byte object <00>
+397/644 Test #397: CPU/DtypeDispatchTest.UnallowedDtypeFatals/1-byte object <00> ...........................................................   Passed    0.10 sec
+        Start 398: CPU/ScalarTest.DefaultConstructor/1-byte object <00>
+398/644 Test #398: CPU/ScalarTest.DefaultConstructor/1-byte object <00> ....................................................................   Passed    0.00 sec
+        Start 399: CPU/ScalarTest.BoolConstructor/1-byte object <00>
+399/644 Test #399: CPU/ScalarTest.BoolConstructor/1-byte object <00> .......................................................................   Passed    0.00 sec
+        Start 400: CPU/ScalarTest.SignedIntConstructor/1-byte object <00>
+400/644 Test #400: CPU/ScalarTest.SignedIntConstructor/1-byte object <00> ..................................................................   Passed    0.00 sec
+        Start 401: CPU/ScalarTest.UnsignedIntConstructor/1-byte object <00>
+401/644 Test #401: CPU/ScalarTest.UnsignedIntConstructor/1-byte object <00> ................................................................   Passed    0.00 sec
+        Start 402: CPU/ScalarTest.FloatConstructor/1-byte object <00>
+402/644 Test #402: CPU/ScalarTest.FloatConstructor/1-byte object <00> ......................................................................   Passed    0.00 sec
+        Start 403: CPU/ScalarTest.DoubleConstructor/1-byte object <00>
+403/644 Test #403: CPU/ScalarTest.DoubleConstructor/1-byte object <00> .....................................................................   Passed    0.00 sec
+        Start 404: CPU/ScalarTest.HalfPrecisionConstructor/1-byte object <00>
+404/644 Test #404: CPU/ScalarTest.HalfPrecisionConstructor/1-byte object <00> ..............................................................   Passed    0.00 sec
+        Start 405: CPU/ScalarTest.ToNumericConversions/1-byte object <00>
+405/644 Test #405: CPU/ScalarTest.ToNumericConversions/1-byte object <00> ..................................................................   Passed    0.00 sec
+        Start 406: CPU/ScalarTest.ToBoolConversions/1-byte object <00>
+406/644 Test #406: CPU/ScalarTest.ToBoolConversions/1-byte object <00> .....................................................................   Passed    0.00 sec
+        Start 407: CPU/ScalarTest.ToUnsignedConversions/1-byte object <00>
+407/644 Test #407: CPU/ScalarTest.ToUnsignedConversions/1-byte object <00> .................................................................   Passed    0.00 sec
+        Start 408: CPU/ScalarTest.ToHalfPrecisionConversions/1-byte object <00>
+408/644 Test #408: CPU/ScalarTest.ToHalfPrecisionConversions/1-byte object <00> ............................................................   Passed    0.00 sec
+        Start 409: CPU/ScalarTest.NumericLimits/1-byte object <00>
+409/644 Test #409: CPU/ScalarTest.NumericLimits/1-byte object <00> .........................................................................   Passed    0.00 sec
+        Start 410: CPU/ScalarTest.ZeroValues/1-byte object <00>
+410/644 Test #410: CPU/ScalarTest.ZeroValues/1-byte object <00> ............................................................................   Passed    0.00 sec
+        Start 411: CPU/ScalarTest.HalfPrecisionRoundtrip/1-byte object <00>
+411/644 Test #411: CPU/ScalarTest.HalfPrecisionRoundtrip/1-byte object <00> ................................................................   Passed    0.00 sec
+        Start 412: TransformerConfigTest.MLPDefaultsFFNHiddenSizeToFourTimesHiddenSize
+412/644 Test #412: TransformerConfigTest.MLPDefaultsFFNHiddenSizeToFourTimesHiddenSize .....................................................   Passed    0.00 sec
+        Start 413: TransformerConfigTest.MLPUsesConfiguredFFNHiddenSize
+413/644 Test #413: TransformerConfigTest.MLPUsesConfiguredFFNHiddenSize ....................................................................   Passed    0.00 sec
+        Start 414: CPU/Qwen3ArchitectureTest.AttentionRegistersQKNormParameters/1-byte object <00>
+414/644 Test #414: CPU/Qwen3ArchitectureTest.AttentionRegistersQKNormParameters/1-byte object <00> .........................................***Skipped   0.00 sec
+        Start 415: CPU/Qwen3ArchitectureTest.QwenStyleModelForward/1-byte object <00>
+415/644 Test #415: CPU/Qwen3ArchitectureTest.QwenStyleModelForward/1-byte object <00> ......................................................***Skipped   0.00 sec
+        Start 416: CPU/Qwen3ArchitectureTest.RotaryEmbeddingSupportsInterleavedAndHalfSplit/1-byte object <00>
+416/644 Test #416: CPU/Qwen3ArchitectureTest.RotaryEmbeddingSupportsInterleavedAndHalfSplit/1-byte object <00> .............................   Passed    0.00 sec
+        Start 417: CPU/TransformerModuleTest.Embedding/1-byte object <00>
+417/644 Test #417: CPU/TransformerModuleTest.Embedding/1-byte object <00> ..................................................................***Skipped   0.00 sec
+        Start 418: CPU/TransformerModuleTest.LayerNorm/1-byte object <00>
+418/644 Test #418: CPU/TransformerModuleTest.LayerNorm/1-byte object <00> ..................................................................***Skipped   0.00 sec
+        Start 419: CPU/TransformerModuleTest.RMSNorm/1-byte object <00>
+419/644 Test #419: CPU/TransformerModuleTest.RMSNorm/1-byte object <00> ....................................................................***Skipped   0.00 sec
+        Start 420: CPU/TransformerModuleTest.GPT2MLP/1-byte object <00>
+420/644 Test #420: CPU/TransformerModuleTest.GPT2MLP/1-byte object <00> ....................................................................***Skipped   0.00 sec
+        Start 421: CPU/TransformerModuleTest.SwiGLUMLP/1-byte object <00>
+421/644 Test #421: CPU/TransformerModuleTest.SwiGLUMLP/1-byte object <00> ..................................................................***Skipped   0.00 sec
+        Start 422: CPU/TransformerModuleTest.StandardAttention/1-byte object <00>
+422/644 Test #422: CPU/TransformerModuleTest.StandardAttention/1-byte object <00> ..........................................................***Skipped   0.00 sec
+        Start 423: CPU/TransformerModuleTest.FiveDimensionalGQAMatchesExpandedRoPE/1-byte object <00>
+423/644 Test #423: CPU/TransformerModuleTest.FiveDimensionalGQAMatchesExpandedRoPE/1-byte object <00> ......................................   Passed    0.00 sec
+        Start 424: CPU/TransformerModuleTest.ValueCompactionMatchesAcrossCheckpointRecompute/1-byte object <00>
+424/644 Test #424: CPU/TransformerModuleTest.ValueCompactionMatchesAcrossCheckpointRecompute/1-byte object <00> ............................***Skipped   0.00 sec
+        Start 425: CPU/TransformerModuleTest.BF16FiveDimensionalGQASavesCompactKeys/1-byte object <00>
+425/644 Test #425: CPU/TransformerModuleTest.BF16FiveDimensionalGQASavesCompactKeys/1-byte object <00> .....................................***Skipped   0.00 sec
+        Start 426: CPU/TransformerModuleTest.BF16FoldedGQASavesCompactKeys/1-byte object <00>
+426/644 Test #426: CPU/TransformerModuleTest.BF16FoldedGQASavesCompactKeys/1-byte object <00> ..............................................***Skipped   0.00 sec
+        Start 427: CPU/TransformerModuleTest.GPT2TransformerLayer/1-byte object <00>
+427/644 Test #427: CPU/TransformerModuleTest.GPT2TransformerLayer/1-byte object <00> .......................................................***Skipped   0.00 sec
+        Start 428: CPU/TransformerModuleTest.GPT2Model/1-byte object <00>
+428/644 Test #428: CPU/TransformerModuleTest.GPT2Model/1-byte object <00> ..................................................................***Skipped   0.00 sec
+        Start 429: CPU/TransformerModuleTest.LLaMA3Model/1-byte object <00>
+429/644 Test #429: CPU/TransformerModuleTest.LLaMA3Model/1-byte object <00> ................................................................***Skipped   0.00 sec
+        Start 430: CPU/TransformerModuleTest.RoPEUtils/1-byte object <00>
+430/644 Test #430: CPU/TransformerModuleTest.RoPEUtils/1-byte object <00> ..................................................................   Passed    0.00 sec
+        Start 431: CPU/TransformerModuleTest.RotaryCoefficientRowsStayDenseAfterSlicingTime/1-byte object <00>
+431/644 Test #431: CPU/TransformerModuleTest.RotaryCoefficientRowsStayDenseAfterSlicingTime/1-byte object <00> .............................   Passed    0.00 sec
+        Start 432: CPU/TransformerModuleTest.RotaryCoefficientTablesMatchFrequencies/1-byte object <00>
+432/644 Test #432: CPU/TransformerModuleTest.RotaryCoefficientTablesMatchFrequencies/1-byte object <00> ....................................   Passed    0.00 sec
+        Start 433: CPU/TransformerModuleTest.RotaryCacheOnlyExpandsRequestedPositions/1-byte object <00>
+433/644 Test #433: CPU/TransformerModuleTest.RotaryCacheOnlyExpandsRequestedPositions/1-byte object <00> ...................................***Skipped   0.00 sec
+        Start 434: CPU/TransformerModuleTest.RotaryCacheReleasesDeviceStorageOnToCpu/1-byte object <00>
+434/644 Test #434: CPU/TransformerModuleTest.RotaryCacheReleasesDeviceStorageOnToCpu/1-byte object <00> ....................................***Skipped   0.00 sec
+        Start 435: CPU/TransformerModuleTest.BF16RotaryCastsEachQKVSliceOnce/1-byte object <00>
+435/644 Test #435: CPU/TransformerModuleTest.BF16RotaryCastsEachQKVSliceOnce/1-byte object <00> ............................................***Skipped   0.00 sec
+        Start 436: CPU/TransformerModuleTest.RotaryTableRejectsAmbiguousLegacyLayoutAndMatchesFourByFour/1-byte object <00>
+436/644 Test #436: CPU/TransformerModuleTest.RotaryTableRejectsAmbiguousLegacyLayoutAndMatchesFourByFour/1-byte object <00> ................   Passed    0.00 sec
+        Start 437: CPU/TransformerModuleTest.StateDict/1-byte object <00>
+437/644 Test #437: CPU/TransformerModuleTest.StateDict/1-byte object <00> ..................................................................***Skipped   0.00 sec
+        Start 438: CPU/TransformerModuleTest.TokenDispatcherFlattensTransposedTokens/1-byte object <00>
+438/644 Test #438: CPU/TransformerModuleTest.TokenDispatcherFlattensTransposedTokens/1-byte object <00> ....................................   Passed    0.00 sec
+        Start 439: CPU/TransformerModuleTest.ExpertPermutationAndGradientsMatchLegacyViews/1-byte object <00>
+439/644 Test #439: CPU/TransformerModuleTest.ExpertPermutationAndGradientsMatchLegacyViews/1-byte object <00> ..............................   Passed    0.00 sec
+        Start 440: CPU/TransformerModuleTest.MoELayerTop1/1-byte object <00>
+440/644 Test #440: CPU/TransformerModuleTest.MoELayerTop1/1-byte object <00> ...............................................................   Passed    0.00 sec
+        Start 441: CPU/TransformerModuleTest.MoELayerTop2SwiGLU/1-byte object <00>
+441/644 Test #441: CPU/TransformerModuleTest.MoELayerTop2SwiGLU/1-byte object <00> .........................................................   Passed    0.00 sec
+        Start 442: CPU/TransformerModuleTest.TopKRouterMegatronOutputs/1-byte object <00>
+442/644 Test #442: CPU/TransformerModuleTest.TopKRouterMegatronOutputs/1-byte object <00> ..................................................   Passed    0.00 sec
+        Start 443: CPU/TransformerModuleTest.TopKTorchInterface/1-byte object <00>
+443/644 Test #443: CPU/TransformerModuleTest.TopKTorchInterface/1-byte object <00> .........................................................   Passed    0.00 sec
+        Start 444: CPU/TransformerModuleTest.TopKRouterNormalization/1-byte object <00>
+444/644 Test #444: CPU/TransformerModuleTest.TopKRouterNormalization/1-byte object <00> ....................................................   Passed    0.00 sec
+        Start 445: ModuleNamedParametersTest.SupportsTorchStyleArgumentsAndSharedParameterDeduplication
+445/644 Test #445: ModuleNamedParametersTest.SupportsTorchStyleArgumentsAndSharedParameterDeduplication ....................................   Passed    0.00 sec
+        Start 446: ShardedStateDictTest.WrapperKeepsOrdinaryModulePathsButOmitsThemFromLogicalKeys
+446/644 Test #446: ShardedStateDictTest.WrapperKeepsOrdinaryModulePathsButOmitsThemFromLogicalKeys .........................................   Passed    0.00 sec
+        Start 447: ShardedStateDictTest.ParentAndRealModuleNamesRemainInBothNamespaces
+447/644 Test #447: ShardedStateDictTest.ParentAndRealModuleNamesRemainInBothNamespaces .....................................................   Passed    0.00 sec
+        Start 448: ShardedStateDictTest.RejectsDuplicateKeysWhenMerging
+448/644 Test #448: ShardedStateDictTest.RejectsDuplicateKeysWhenMerging ....................................................................   Passed    0.09 sec
+        Start 449: ShardedStateDictTest.PackedSwiGLUUsesGateAndUpSegments
+449/644 Test #449: ShardedStateDictTest.PackedSwiGLUUsesGateAndUpSegments ..................................................................   Passed    0.00 sec
+        Start 450: ShardedStateDictTest.PackedSwiGLUDoesNotClassifyLoRAAByShape
+450/644 Test #450: ShardedStateDictTest.PackedSwiGLUDoesNotClassifyLoRAAByShape ............................................................   Passed    0.00 sec
+        Start 451: CheckpointLoadPlannerTest.PadsVocabularyTailWhenTargetTpUsesPaddedVocab
+451/644 Test #451: CheckpointLoadPlannerTest.PadsVocabularyTailWhenTargetTpUsesPaddedVocab .................................................   Passed    0.00 sec
+        Start 452: CheckpointLoadPlannerTest.RejectsUnknownCheckpointDtype
+452/644 Test #452: CheckpointLoadPlannerTest.RejectsUnknownCheckpointDtype .................................................................   Passed    0.09 sec
+        Start 453: CheckpointLoadPlannerTest.TensorParallelTwoToFourReadsOnlyOverlap
+453/644 Test #453: CheckpointLoadPlannerTest.TensorParallelTwoToFourReadsOnlyOverlap .......................................................   Passed    0.00 sec
+        Start 454: CheckpointLoadPlannerTest.TensorParallelFourToTwoReadsTwoOverlaps
+454/644 Test #454: CheckpointLoadPlannerTest.TensorParallelFourToTwoReadsTwoOverlaps .......................................................   Passed    0.00 sec
+        Start 455: CheckpointLoadPlannerTest.UsesExplicitGlobalOffsetsForUnevenShards
+455/644 Test #455: CheckpointLoadPlannerTest.UsesExplicitGlobalOffsetsForUnevenShards ......................................................   Passed    0.00 sec
+        Start 456: CheckpointLoadPlannerTest.QkvSegmentsUseDimZeroWhenTpIsOne
+456/644 Test #456: CheckpointLoadPlannerTest.QkvSegmentsUseDimZeroWhenTpIsOne ..............................................................   Passed    0.00 sec
+        Start 457: CheckpointLoadPlannerTest.QkvSegmentsPreserveTargetLocalLayoutAcrossTpChange
+457/644 Test #457: CheckpointLoadPlannerTest.QkvSegmentsPreserveTargetLocalLayoutAcrossTpChange ............................................   Passed    0.00 sec
+        Start 458: CheckpointLoadPlannerTest.PackedSwiGLUExecutesTensorParallelTwoToOne
+458/644 Test #458: CheckpointLoadPlannerTest.PackedSwiGLUExecutesTensorParallelTwoToOne ....................................................   Passed    0.00 sec
+        Start 459: CheckpointLoadPlannerTest.PackedSwiGLUExecutesTensorParallelOneToTwo
+459/644 Test #459: CheckpointLoadPlannerTest.PackedSwiGLUExecutesTensorParallelOneToTwo ....................................................   Passed    0.00 sec
+        Start 460: CheckpointLoadPlannerTest.PipelineReshardPlansOnlyTargetStageKeys
+460/644 Test #460: CheckpointLoadPlannerTest.PipelineReshardPlansOnlyTargetStageKeys .......................................................   Passed    0.00 sec
+        Start 461: CheckpointLoadPlannerTest.VirtualPipelineReshardUsesGlobalLayerKeys
+461/644 Test #461: CheckpointLoadPlannerTest.VirtualPipelineReshardUsesGlobalLayerKeys .....................................................   Passed    0.00 sec
+        Start 462: CheckpointMetadataTest.RejectsMalformedIntegerArrays
+462/644 Test #462: CheckpointMetadataTest.RejectsMalformedIntegerArrays ....................................................................   Passed    0.09 sec
+        Start 463: CheckpointOptimizerShardingTest.AdamMomentsReuseModelShardMetadata
+463/644 Test #463: CheckpointOptimizerShardingTest.AdamMomentsReuseModelShardMetadata ......................................................   Passed    0.00 sec
+        Start 464: CheckpointOptimizerShardingTest.UsesTensorIdentityToRemoveOnlyWrapperPathComponents
+464/644 Test #464: CheckpointOptimizerShardingTest.UsesTensorIdentityToRemoveOnlyWrapperPathComponents .....................................   Passed    0.00 sec
+        Start 465: CheckpointOptimizerShardingTest.AdamMomentUsesOptimizerStateDtype
+465/644 Test #465: CheckpointOptimizerShardingTest.AdamMomentUsesOptimizerStateDtype .......................................................   Passed    0.00 sec
+        Start 466: CPU/CheckpointSerializationTest.RoundTripsStridedTensorInLogicalOrder/1-byte object <00>
+466/644 Test #466: CPU/CheckpointSerializationTest.RoundTripsStridedTensorInLogicalOrder/1-byte object <00> ................................   Passed    0.00 sec
+        Start 467: CPU/CheckpointSerializationTest.SaveAndLoadModelFP32/1-byte object <00>
+467/644 Test #467: CPU/CheckpointSerializationTest.SaveAndLoadModelFP32/1-byte object <00> .................................................   Passed    0.00 sec
+        Start 468: CPU/CheckpointSerializationTest.DirectMetadataOffsetSupportsColumnSlices/1-byte object <00>
+468/644 Test #468: CPU/CheckpointSerializationTest.DirectMetadataOffsetSupportsColumnSlices/1-byte object <00> .............................   Passed    0.00 sec
+        Start 469: CPU/CheckpointSerializationTest.ConvertsSavedBF16TensorToFP32Target/1-byte object <00>
+469/644 Test #469: CPU/CheckpointSerializationTest.ConvertsSavedBF16TensorToFP32Target/1-byte object <00> ..................................   Passed    0.00 sec
+        Start 470: CPU/CheckpointSerializationTest.GlobalMetadataRoundTrip/1-byte object <00>
+470/644 Test #470: CPU/CheckpointSerializationTest.GlobalMetadataRoundTrip/1-byte object <00> ..............................................   Passed    0.00 sec
+        Start 471: CPU/LRSchedulerCheckpointTest.SaveAndLoadLRSchedulerState/1-byte object <00>
+471/644 Test #471: CPU/LRSchedulerCheckpointTest.SaveAndLoadLRSchedulerState/1-byte object <00> ............................................   Passed    0.00 sec
+        Start 472: CPU/LRSchedulerCheckpointTest.SkipsLRSchedulerStateWhenSchedulerIsNull/1-byte object <00>
+472/644 Test #472: CPU/LRSchedulerCheckpointTest.SkipsLRSchedulerStateWhenSchedulerIsNull/1-byte object <00> ...............................   Passed    0.00 sec
+        Start 473: CPU/OptimizerStateTest.AdamStateDictKeys/1-byte object <00>
+473/644 Test #473: CPU/OptimizerStateTest.AdamStateDictKeys/1-byte object <00> .............................................................   Passed    0.00 sec
+        Start 474: CPU/OptimizerStateTest.AdamStateDictRoundTrip/1-byte object <00>
+474/644 Test #474: CPU/OptimizerStateTest.AdamStateDictRoundTrip/1-byte object <00> ........................................................   Passed    0.00 sec
+        Start 475: CPU/OptimizerStateTest.AdamStateDictUsesStableParameterNames/1-byte object <00>
+475/644 Test #475: CPU/OptimizerStateTest.AdamStateDictUsesStableParameterNames/1-byte object <00> .........................................   Passed    0.00 sec
+        Start 476: CPU/OptimizerStateTest.SGDStateDictEmpty/1-byte object <00>
+476/644 Test #476: CPU/OptimizerStateTest.SGDStateDictEmpty/1-byte object <00> .............................................................   Passed    0.00 sec
+        Start 477: CPU/TrainerStateTest.DefaultValues/1-byte object <00>
+477/644 Test #477: CPU/TrainerStateTest.DefaultValues/1-byte object <00> ...................................................................   Passed    0.00 sec
+        Start 478: CPU/TrainerStateTest.TrainerStateFileCreated/1-byte object <00>
+478/644 Test #478: CPU/TrainerStateTest.TrainerStateFileCreated/1-byte object <00> .........................................................   Passed    0.00 sec
+        Start 479: CPU/TrainerStateTest.RoundTrip/1-byte object <00>
+479/644 Test #479: CPU/TrainerStateTest.RoundTrip/1-byte object <00> .......................................................................   Passed    0.00 sec
+        Start 480: CPU/TrainerStateTest.DataLoaderSkipUsesCurrentBatchConfiguration/1-byte object <00>
+480/644 Test #480: CPU/TrainerStateTest.DataLoaderSkipUsesCurrentBatchConfiguration/1-byte object <00> .....................................   Passed    0.00 sec
+        Start 481: CPU/TrainerStateTest.DataLoaderSkipRejectsUnalignedConfiguration/1-byte object <00>
+481/644 Test #481: CPU/TrainerStateTest.DataLoaderSkipRejectsUnalignedConfiguration/1-byte object <00> .....................................   Passed    0.09 sec
+        Start 482: RankTest.DetectsParallelismFromGlobalWorldSize
+482/644 Test #482: RankTest.DetectsParallelismFromGlobalWorldSize ..........................................................................   Passed    0.00 sec
+        Start 483: RankTest.MultiNodeSingleProcessIsParallel
+483/644 Test #483: RankTest.MultiNodeSingleProcessIsParallel ...............................................................................   Passed    0.01 sec
+        Start 484: PrivateUse1BackendTest.OfficialMacaBackendSignaturesMatchCoreDispatch
+484/644 Test #484: PrivateUse1BackendTest.OfficialMacaBackendSignaturesMatchCoreDispatch ...................................................   Passed    0.00 sec
+        Start 485: PrivateUse1BackendTest.RegistersRuntimeMetadataAndBasicKernels
+485/644 Test #485: PrivateUse1BackendTest.RegistersRuntimeMetadataAndBasicKernels ..........................................................   Passed    0.00 sec
+        Start 486: PrivateUse1BackendTest.HostUploadRespectsBackendStaging
+486/644 Test #486: PrivateUse1BackendTest.HostUploadRespectsBackendStaging .................................................................   Passed    0.00 sec
+        Start 487: PrivateUse1BackendTest.AsyncListsAndInPlaceRetainEveryAllocation
+487/644 Test #487: PrivateUse1BackendTest.AsyncListsAndInPlaceRetainEveryAllocation ........................................................   Passed    0.00 sec
+        Start 488: PrivateUse1BackendTest.CollectiveRetainsSubmittedStorageUntilCompletion
+488/644 Test #488: PrivateUse1BackendTest.CollectiveRetainsSubmittedStorageUntilCompletion .................................................   Passed    0.00 sec
+        Start 489: PrivateUse1BackendTest.OrderedWorkWaitsBeforeReleasingBuffers
+489/644 Test #489: PrivateUse1BackendTest.OrderedWorkWaitsBeforeReleasingBuffers ...........................................................   Passed    0.00 sec
+        Start 490: PrivateUse1BackendTest.CollectiveValidatesViewsAndPacksBroadcastRoot
+490/644 Test #490: PrivateUse1BackendTest.CollectiveValidatesViewsAndPacksBroadcastRoot ....................................................   Passed    0.00 sec
+        Start 491: PrivateUse1BackendTest.OverlappingCollectivesSnapshotSendBuffers
+491/644 Test #491: PrivateUse1BackendTest.OverlappingCollectivesSnapshotSendBuffers ........................................................   Passed    0.00 sec
+        Start 492: PrivateUse1BackendTest.EmptyCollectivesValidateAndVersionWithoutCCL
+492/644 Test #492: PrivateUse1BackendTest.EmptyCollectivesValidateAndVersionWithoutCCL .....................................................   Passed    0.00 sec
+        Start 493: PrivateUse1BackendTest.AllGatherInvalidatesOnlyTheSavedBucket
+493/644 Test #493: PrivateUse1BackendTest.AllGatherInvalidatesOnlyTheSavedBucket ...........................................................   Passed    0.00 sec
+        Start 494: PrivateUse1BackendTest.ZeRO2PacksStridedGradForLegacyAccumulator
+494/644 Test #494: PrivateUse1BackendTest.ZeRO2PacksStridedGradForLegacyAccumulator ........................................................   Passed    0.00 sec
+        Start 495: PrivateUse1BackendTest.UnpaddedVocabBackwardReceivesValidMask
+495/644 Test #495: PrivateUse1BackendTest.UnpaddedVocabBackwardReceivesValidMask ...........................................................   Passed    0.00 sec
+        Start 496: PrivateUse1BackendTest.SwiGLUReusesInputOnlyWithMatchingCapabilities
+496/644 Test #496: PrivateUse1BackendTest.SwiGLUReusesInputOnlyWithMatchingCapabilities ....................................................   Passed    0.00 sec
+        Start 497: PrivateUse1BackendTest.LinearOutFallsBackForRestrictedCapabilities
+497/644 Test #497: PrivateUse1BackendTest.LinearOutFallsBackForRestrictedCapabilities ......................................................   Passed    0.00 sec
+        Start 498: PrivateUse1BackendTest.RmsNormDispatchesSplitQKRowsWithoutPacking
+498/644 Test #498: PrivateUse1BackendTest.RmsNormDispatchesSplitQKRowsWithoutPacking .......................................................   Passed    0.00 sec
+        Start 499: PrivateUse1BackendTest.SharedTestsRequireOnlyTheirOwnLayoutKernels
+499/644 Test #499: PrivateUse1BackendTest.SharedTestsRequireOnlyTheirOwnLayoutKernels ......................................................   Passed    0.00 sec
+        Start 500: PrivateUse1BackendTest.FallsBackUntilLayoutKernelsAreRegistered
+500/644 Test #500: PrivateUse1BackendTest.FallsBackUntilLayoutKernelsAreRegistered .........................................................   Passed    0.00 sec
+        Start 501: PrivateUse1BackendTest.FloatOnlyLayoutKernelsFallBackForOtherDtypes
+501/644 Test #501: PrivateUse1BackendTest.FloatOnlyLayoutKernelsFallBackForOtherDtypes .....................................................   Passed    0.00 sec
+        Start 502: PrivateUse1BackendTest.UnadaptedMutationPacksOnlyReadOnlyInput
+502/644 Test #502: PrivateUse1BackendTest.UnadaptedMutationPacksOnlyReadOnlyInput ..........................................................   Passed    0.00 sec
+        Start 503: PrivateUse1BackendTest.FillInvalidatesSavedTensor
+503/644 Test #503: PrivateUse1BackendTest.FillInvalidatesSavedTensor .......................................................................   Passed    0.00 sec
+        Start 504: PrivateUse1BackendTest.RejectedStridedFillPreservesSavedTensor
+504/644 Test #504: PrivateUse1BackendTest.RejectedStridedFillPreservesSavedTensor ..........................................................   Passed    0.00 sec
+        Start 505: PrivateUse1BackendTest.LegacyRegisteredFillRejectsStridedTargetWithoutLostWrite
+505/644 Test #505: PrivateUse1BackendTest.LegacyRegisteredFillRejectsStridedTargetWithoutLostWrite .........................................   Passed    0.00 sec
+        Start 506: PrivateUse1BackendTest.BackwardPartialMaterializesStridedTargetForUnadaptedAccumulateGrad
+506/644 Test #506: PrivateUse1BackendTest.BackwardPartialMaterializesStridedTargetForUnadaptedAccumulateGrad ...............................   Passed    0.00 sec
+        Start 507: PrivateUse1BackendTest.SingleShardBackwardWithoutStridedFill
+507/644 Test #507: PrivateUse1BackendTest.SingleShardBackwardWithoutStridedFill ............................................................   Passed    0.00 sec
+        Start 508: PrivateUse1BackendTest.SplitAndChunkSkipLegacyConcatForStridedGrads
+508/644 Test #508: PrivateUse1BackendTest.SplitAndChunkSkipLegacyConcatForStridedGrads .....................................................   Passed    0.00 sec
+        Start 509: PrivateUse1BackendTest.LegacyLeafAccumulationPacksOnlyStridedSource
+509/644 Test #509: PrivateUse1BackendTest.LegacyLeafAccumulationPacksOnlyStridedSource .....................................................   Passed    0.00 sec
+        Start 510: PrivateUse1BackendTest.StridedCopyInvalidatesSavedTensor
+510/644 Test #510: PrivateUse1BackendTest.StridedCopyInvalidatesSavedTensor ................................................................   Passed    0.00 sec
+        Start 511: PrivateUse1BackendTest.ExistingViewCopiesWithoutStridedCopyKernel
+511/644 Test #511: PrivateUse1BackendTest.ExistingViewCopiesWithoutStridedCopyKernel .......................................................   Passed    0.00 sec
+        Start 512: PrivateUse1BackendTest.SparseFallbackCopiesOnlyAddressedElements
+512/644 Test #512: PrivateUse1BackendTest.SparseFallbackCopiesOnlyAddressedElements ........................................................   Passed    0.00 sec
+        Start 513: PrivateUse1BackendTest.SliceBackwardWithoutMatchingFill
+513/644 Test #513: PrivateUse1BackendTest.SliceBackwardWithoutMatchingFill .................................................................   Passed    0.00 sec
+        Start 514: PrivateUse1BackendTest.ContiguousHostCopyWaitsForDeferredDownload
+514/644 Test #514: PrivateUse1BackendTest.ContiguousHostCopyWaitsForDeferredDownload .......................................................   Passed    0.00 sec
+        Start 515: PrivateUse1BackendTest.CrossDevicePermissionIsExplicitAndBackendLocal
+515/644 Test #515: PrivateUse1BackendTest.CrossDevicePermissionIsExplicitAndBackendLocal ...................................................   Passed    0.00 sec
+        Start 516: PrivateUse1BackendTest.TransposedHostCopyWaitsForDeferredDownload
+516/644 Test #516: PrivateUse1BackendTest.TransposedHostCopyWaitsForDeferredDownload .......................................................   Passed    0.00 sec
+        Start 517: PrivateUse1BackendTest.DownloadFinishesBeforePackedSourceIsReleased
+517/644 Test #517: PrivateUse1BackendTest.DownloadFinishesBeforePackedSourceIsReleased .....................................................   Passed    0.00 sec
+        Start 518: PrivateUse1BackendTest.OptimizerStepsInvalidateParameterAliases
+518/644 Test #518: PrivateUse1BackendTest.OptimizerStepsInvalidateParameterAliases .........................................................   Passed    0.00 sec
+        Start 519: PrivateUse1BackendTest.CrossDeviceCopySynchronizesStagingInOrder
+519/644 Test #519: PrivateUse1BackendTest.CrossDeviceCopySynchronizesStagingInOrder ........................................................   Passed    0.00 sec
+        Start 520: PrivateUse1BackendValidationTest.DiscoversLayoutKernelsOnRegistration
+520/644 Test #520: PrivateUse1BackendValidationTest.DiscoversLayoutKernelsOnRegistration ...................................................   Passed    0.00 sec
+        Start 521: PrivateUse1BackendValidationTest.OnlyFloatingViewsRequireExpandBackward
+521/644 Test #521: PrivateUse1BackendValidationTest.OnlyFloatingViewsRequireExpandBackward .................................................   Passed    0.00 sec
+        Start 522: PrivateUse1BackendValidationTest.RejectsReservedBackendNames
+522/644 Test #522: PrivateUse1BackendValidationTest.RejectsReservedBackendNames ............................................................   Passed    0.09 sec
+        Start 523: PrivateUse1BackendValidationTest.RejectsUnsupportedBackendNameCharacters
+523/644 Test #523: PrivateUse1BackendValidationTest.RejectsUnsupportedBackendNameCharacters ................................................   Passed    0.09 sec
+        Start 524: PrivateUse1BackendValidationTest.RequiresDefaultAutocastDtype
+524/644 Test #524: PrivateUse1BackendValidationTest.RequiresDefaultAutocastDtype ...........................................................   Passed    0.09 sec
+        Start 525: PrivateUse1BackendValidationTest.RejectsNonLowPrecisionDefaultAutocastDtype
+525/644 Test #525: PrivateUse1BackendValidationTest.RejectsNonLowPrecisionDefaultAutocastDtype .............................................   Passed    0.09 sec
+        Start 526: PrivateUse1BackendValidationTest.RejectsDefaultAutocastDtypeQueryBeforeRegistration
+526/644 Test #526: PrivateUse1BackendValidationTest.RejectsDefaultAutocastDtypeQueryBeforeRegistration .....................................   Passed    0.09 sec
+        Start 527: DataLoaderTest.StacksStridedSamplesInLogicalOrder
+527/644 Test #527: DataLoaderTest.StacksStridedSamplesInLogicalOrder .......................................................................   Passed    0.00 sec
+        Start 528: DataLoaderTest.RejectsInvalidConstructorArguments
+528/644 Test #528: DataLoaderTest.RejectsInvalidConstructorArguments .......................................................................   Passed    0.18 sec
+        Start 529: DataLoaderTest.RegularDataLoaderKeepsPartialLastBatch
+529/644 Test #529: DataLoaderTest.RegularDataLoaderKeepsPartialLastBatch ...................................................................   Passed    0.00 sec
+        Start 530: DataLoaderTest.DistributedDataLoaderPartitionsEachStepByRank
+530/644 Test #530: DataLoaderTest.DistributedDataLoaderPartitionsEachStepByRank ............................................................   Passed    0.00 sec
+        Start 531: DataLoaderTest.DistributedDataLoaderCanRestartAtGlobalBatchBoundary
+531/644 Test #531: DataLoaderTest.DistributedDataLoaderCanRestartAtGlobalBatchBoundary .....................................................   Passed    0.00 sec
+        Start 532: TensorLayout.CopyKernelsPreserveIntegerElementsAndDtype
+532/644 Test #532: TensorLayout.CopyKernelsPreserveIntegerElementsAndDtype .................................................................   Passed    0.00 sec
+        Start 533: TensorLayout.CrossEntropyChecksDtypesCountsAndLabelBounds
+533/644 Test #533: TensorLayout.CrossEntropyChecksDtypesCountsAndLabelBounds ...............................................................   Passed    0.00 sec
+        Start 534: TensorLayout.BFloatCastPreservesTiesAndNaNsAcrossLayouts
+534/644 Test #534: TensorLayout.BFloatCastPreservesTiesAndNaNsAcrossLayouts ................................................................   Passed    0.00 sec
+        Start 535: TensorLayout.CastAndStridedFillAcrossDtypes
+535/644 Test #535: TensorLayout.CastAndStridedFillAcrossDtypes .............................................................................   Passed    0.00 sec
+        Start 536: TensorLayout.PrintingAndNpyUseLogicalElementOrder
+536/644 Test #536: TensorLayout.PrintingAndNpyUseLogicalElementOrder .......................................................................   Passed    0.00 sec
+        Start 537: TensorLayout.Int64EqualsPreservesIntegerPrecisionAndStrides
+537/644 Test #537: TensorLayout.Int64EqualsPreservesIntegerPrecisionAndStrides .............................................................   Passed    0.00 sec
+        Start 538: TensorLayout.AdamUpdatesStridedLeafStorage
+538/644 Test #538: TensorLayout.AdamUpdatesStridedLeafStorage ..............................................................................   Passed    0.00 sec
+        Start 539: TensorLayout.AdamSnapshotsGradientAliasingParameter
+539/644 Test #539: TensorLayout.AdamSnapshotsGradientAliasingParameter .....................................................................   Passed    0.00 sec
+        Start 540: TensorLayout.EmptyStackAndConcatForwardBackward
+540/644 Test #540: TensorLayout.EmptyStackAndConcatForwardBackward .........................................................................   Passed    0.00 sec
+        Start 541: TensorLayout.EmptyLinearAndMatmulForwardBackward
+541/644 Test #541: TensorLayout.EmptyLinearAndMatmulForwardBackward ........................................................................   Passed    0.00 sec
+        Start 542: TensorLayout.EmptyLinearKeeps64BitDimensions
+542/644 Test #542: TensorLayout.EmptyLinearKeeps64BitDimensions ............................................................................   Passed    0.00 sec
+        Start 543: TensorLayout.EmptyLayerNormKeeps64BitDimensions
+543/644 Test #543: TensorLayout.EmptyLayerNormKeeps64BitDimensions .........................................................................   Passed    0.00 sec
+        Start 544: TensorLayout.EmptyReductionsKeep64BitDimensions
+544/644 Test #544: TensorLayout.EmptyReductionsKeep64BitDimensions .........................................................................   Passed    0.00 sec
+        Start 545: TensorLayout.EmptyLayerNormForwardAndBackward
+545/644 Test #545: TensorLayout.EmptyLayerNormForwardAndBackward ...........................................................................   Passed    0.00 sec
+        Start 546: TensorLayout.ScalarReductionForwardAndBackward
+546/644 Test #546: TensorLayout.ScalarReductionForwardAndBackward ..........................................................................   Passed    0.00 sec
+        Start 547: TensorLayout.TwoWayBroadcastBackward
+547/644 Test #547: TensorLayout.TwoWayBroadcastBackward ....................................................................................   Passed    0.00 sec
+        Start 548: TensorLayout.BinaryBroadcastStridedUpstreamFiniteDifference
+548/644 Test #548: TensorLayout.BinaryBroadcastStridedUpstreamFiniteDifference .............................................................   Passed    0.00 sec
+        Start 549: TensorLayout.BinaryBackwardEmptyBroadcast
+549/644 Test #549: TensorLayout.BinaryBackwardEmptyBroadcast ...............................................................................   Passed    0.00 sec
+        Start 550: TensorLayout.ReductionOnNonLastAxis
+550/644 Test #550: TensorLayout.ReductionOnNonLastAxis .....................................................................................   Passed    0.00 sec
+        Start 551: TensorLayout.CastHonorsStride
+551/644 Test #551: TensorLayout.CastHonorsStride ...........................................................................................   Passed    0.00 sec
+        Start 552: TensorLayout.MatmulBatchedTransposedInput
+552/644 Test #552: TensorLayout.MatmulBatchedTransposedInput ...............................................................................   Passed    0.00 sec
+        Start 553: TensorLayout.MatrixProductHonorsMixedStridesAndShortLastPanel
+553/644 Test #553: TensorLayout.MatrixProductHonorsMixedStridesAndShortLastPanel ...........................................................   Passed    0.00 sec
+        Start 554: TensorLayout.LinearStrideAndParameterUpdate
+554/644 Test #554: TensorLayout.LinearStrideAndParameterUpdate .............................................................................   Passed    0.00 sec
+        Start 555: TensorLayout.LinearWithInsertedSingletonAxis
+555/644 Test #555: TensorLayout.LinearWithInsertedSingletonAxis ............................................................................   Passed    0.00 sec
+        Start 556: TensorLayout.LayerNormAndRmsBackwardFiniteDifference
+556/644 Test #556: TensorLayout.LayerNormAndRmsBackwardFiniteDifference ....................................................................   Passed    0.00 sec
+        Start 557: TensorLayout.LayerNormAcceptsStridedUpstreamGradient
+557/644 Test #557: TensorLayout.LayerNormAcceptsStridedUpstreamGradient ....................................................................   Passed    0.00 sec
+        Start 558: TensorLayout.TinyTrainingWithViewsDecreasesLoss
+558/644 Test #558: TensorLayout.TinyTrainingWithViewsDecreasesLoss .........................................................................   Passed    0.00 sec
+        Start 559: TensorLayout.FeedbackRecordsMaterializationAndDirectPath
+559/644 Test #559: TensorLayout.FeedbackRecordsMaterializationAndDirectPath ................................................................   Passed    0.00 sec
+        Start 560: TensorLayout.UnsupportedKernelUsesRecordedFallback
+560/644 Test #560: TensorLayout.UnsupportedKernelUsesRecordedFallback ......................................................................   Passed    0.00 sec
+        Start 561: TensorLayout.FeedbackCountsExplicitAndLinearCopiesOnce
+561/644 Test #561: TensorLayout.FeedbackCountsExplicitAndLinearCopiesOnce ..................................................................   Passed    0.00 sec
+        Start 562: TensorLayout.LayoutConfigDefaultsFollowEnvironment
+562/644 Test #562: TensorLayout.LayoutConfigDefaultsFollowEnvironment ......................................................................   Passed    0.00 sec
+        Start 563: TensorLayout.SetDataRebindsWithoutAdvancingEitherCounter
+563/644 Test #563: TensorLayout.SetDataRebindsWithoutAdvancingEitherCounter ................................................................   Passed    0.00 sec
+        Start 564: TensorLayout.SetDataPreservingDataInvalidatesSavedDestination
+564/644 Test #564: TensorLayout.SetDataPreservingDataInvalidatesSavedDestination ...........................................................   Passed    0.00 sec
+        Start 565: TensorLayout.BuiltinKernelCapabilitiesMatchTheirRoles
+565/644 Test #565: TensorLayout.BuiltinKernelCapabilitiesMatchTheirRoles ...................................................................   Passed    0.00 sec
+        Start 566: TensorLayout.DispatcherScatterAndGatherPreserveUnequalShardsAndAxes
+566/644 Test #566: TensorLayout.DispatcherScatterAndGatherPreserveUnequalShardsAndAxes .....................................................   Passed    0.00 sec
+        Start 567: TensorLayout.DispatcherChecksErasedSignature
+567/644 Test #567: TensorLayout.DispatcherChecksErasedSignature ............................................................................   Passed    0.00 sec
+        Start 568: TensorLayout.ViewsAllocateNoStorage
+568/644 Test #568: TensorLayout.ViewsAllocateNoStorage .....................................................................................   Passed    0.00 sec
+        Start 569: TensorLayout.ExpandedFillUpdatesOnlyDistinctSelectedElements
+569/644 Test #569: TensorLayout.ExpandedFillUpdatesOnlyDistinctSelectedElements ............................................................   Passed    0.00 sec
+        Start 570: TensorLayout.EmptyDataConstructionAvoidsNullMemcpy
+570/644 Test #570: TensorLayout.EmptyDataConstructionAvoidsNullMemcpy ......................................................................   Passed    0.00 sec
+        Start 571: TensorLayout.InitializersPreserveAliasesAndVersion
+571/644 Test #571: TensorLayout.InitializersPreserveAliasesAndVersion ......................................................................   Passed    0.00 sec
+        Start 572: TensorLayout.DiscardedViewGraphReleasesLeaf
+572/644 Test #572: TensorLayout.DiscardedViewGraphReleasesLeaf .............................................................................   Passed    0.00 sec
+        Start 573: TensorLayout.SavedTensorDetectsDomainChangeAtSameStorageAndOffset
+573/644 Test #573: TensorLayout.SavedTensorDetectsDomainChangeAtSameStorageAndOffset .......................................................   Passed    0.00 sec
+        Start 574: TensorLayout.SavedTensorDetectsStorageRebind
+574/644 Test #574: TensorLayout.SavedTensorDetectsStorageRebind ............................................................................   Passed    0.00 sec
+        Start 575: TensorLayout.SavedTensorDetectsReusedStorageAddress
+575/644 Test #575: TensorLayout.SavedTensorDetectsReusedStorageAddress .....................................................................   Passed    0.00 sec
+        Start 576: TensorLayout.TransposeSharesStorageAndLifetime
+576/644 Test #576: TensorLayout.TransposeSharesStorageAndLifetime ..........................................................................   Passed    0.00 sec
+        Start 577: TensorLayout.SliceOffsetStepAndNestedView
+577/644 Test #577: TensorLayout.SliceOffsetStepAndNestedView ...............................................................................   Passed    0.00 sec
+        Start 578: TensorLayout.ContiguousAndReshapeBoundaries
+578/644 Test #578: TensorLayout.ContiguousAndReshapeBoundaries .............................................................................   Passed    0.00 sec
+        Start 579: TensorLayout.ScalarEmptyAndInferredShapes
+579/644 Test #579: TensorLayout.ScalarEmptyAndInferredShapes ...............................................................................   Passed    0.00 sec
+        Start 580: TensorLayout.FlattenScalarAndDimensionBounds
+580/644 Test #580: TensorLayout.FlattenScalarAndDimensionBounds ............................................................................   Passed    0.00 sec
+        Start 581: TensorLayout.DefaultTensorRejectsStorageOperations
+581/644 Test #581: TensorLayout.DefaultTensorRejectsStorageOperations ......................................................................   Passed    0.00 sec
+        Start 582: TensorLayout.ScalarExpandUsesBroadcastStrides
+582/644 Test #582: TensorLayout.ScalarExpandUsesBroadcastStrides ...........................................................................   Passed    0.00 sec
+        Start 583: TensorLayout.ChunkKeeps64BitSplitSize
+583/644 Test #583: TensorLayout.ChunkKeeps64BitSplitSize ...................................................................................   Passed    0.00 sec
+        Start 584: TensorLayout.InvalidLayouts
+584/644 Test #584: TensorLayout.InvalidLayouts .............................................................................................   Passed    0.00 sec
+        Start 585: TensorLayout.ByteOffsetChecksAlignmentAndOverflow
+585/644 Test #585: TensorLayout.ByteOffsetChecksAlignmentAndOverflow .......................................................................   Passed    0.00 sec
+        Start 586: TensorLayout.ByteOffsetsRespectForkedVersionDomains
+586/644 Test #586: TensorLayout.ByteOffsetsRespectForkedVersionDomains .....................................................................   Passed    0.00 sec
+        Start 587: TensorLayout.EmptyViewsPreserveLogicalOffsetsWithoutAddressingStorage
+587/644 Test #587: TensorLayout.EmptyViewsPreserveLogicalOffsetsWithoutAddressingStorage ...................................................   Passed    0.00 sec
+        Start 588: TensorLayout.EmptySliceClampsOffsetsWithoutSignedOverflow
+588/644 Test #588: TensorLayout.EmptySliceClampsOffsetsWithoutSignedOverflow ...............................................................   Passed    0.00 sec
+        Start 589: TensorLayout.DetachAndIdentityToPreserveLayout
+589/644 Test #589: TensorLayout.DetachAndIdentityToPreserveLayout ..........................................................................   Passed    0.00 sec
+        Start 590: TensorLayout.OverlappingCopyUsesSnapshot
+590/644 Test #590: TensorLayout.OverlappingCopyUsesSnapshot ................................................................................   Passed    0.00 sec
+        Start 591: TensorLayout.ExpandBroadcastAndSafeFill
+591/644 Test #591: TensorLayout.ExpandBroadcastAndSafeFill .................................................................................   Passed    0.00 sec
+        Start 592: TensorLayout.ExpandGradientAccumulates
+592/644 Test #592: TensorLayout.ExpandGradientAccumulates ..................................................................................   Passed    0.00 sec
+        Start 593: TensorLayout.ContiguousLeafBackwardAccumulatesIndependentGradient
+593/644 Test #593: TensorLayout.ContiguousLeafBackwardAccumulatesIndependentGradient .......................................................   Passed    0.00 sec
+        Start 594: TensorLayout.NonDifferentiableOutputCanBecomeIndependentLeaf
+594/644 Test #594: TensorLayout.NonDifferentiableOutputCanBecomeIndependentLeaf ............................................................   Passed    0.00 sec
+        Start 595: TensorLayout.NestedViewsBackwardAndCopyBackward
+595/644 Test #595: TensorLayout.NestedViewsBackwardAndCopyBackward .........................................................................   Passed    0.00 sec
+        Start 596: TensorLayout.UnusedSplitOutputsDoNotBlockBackward
+596/644 Test #596: TensorLayout.UnusedSplitOutputsDoNotBlockBackward .......................................................................   Passed    0.00 sec
+        Start 597: TensorLayout.IntegerSplitAndChunkShareOneBackwardAllocation
+597/644 Test #597: TensorLayout.IntegerSplitAndChunkShareOneBackwardAllocation .............................................................   Passed    0.00 sec
+        Start 598: TensorLayout.EmptySplitAndChunkPreserveArityAndBackwardShape
+598/644 Test #598: TensorLayout.EmptySplitAndChunkPreserveArityAndBackwardShape ............................................................   Passed    0.00 sec
+        Start 599: TensorLayout.SplitBranchesAccumulateOnce
+599/644 Test #599: TensorLayout.SplitBranchesAccumulateOnce ................................................................................   Passed    0.00 sec
+        Start 600: TensorLayout.SavedAliasVersionDetectsMutation
+600/644 Test #600: TensorLayout.SavedAliasVersionDetectsMutation ...........................................................................   Passed    0.00 sec
+        Start 601: TensorLayout.GradModeRejectsInPlaceFillAndCopyFromOnNonLeafView
+601/644 Test #601: TensorLayout.GradModeRejectsInPlaceFillAndCopyFromOnNonLeafView .........................................................   Passed    0.00 sec
+        Start 602: StrideFeedbackGuardTest.OverridesLegacyDefaultsAndRestoresCaller
+602/644 Test #602: StrideFeedbackGuardTest.OverridesLegacyDefaultsAndRestoresCaller ........................................................   Passed    0.00 sec
+        Start 603: StrideFeedbackGuardTest.LayoutSettersReachWorkersAndRestoreDefaults
+603/644 Test #603: StrideFeedbackGuardTest.LayoutSettersReachWorkersAndRestoreDefaults .....................................................   Passed    0.00 sec
+        Start 604: TensorViewModeTest.ForcedAccumulatePacksOnlyGradient
+604/644 Test #604: TensorViewModeTest.ForcedAccumulatePacksOnlyGradient ....................................................................   Passed    0.00 sec
+        Start 605: TensorViewModeTest.CountsBytesCopiedByLegacyViews
+605/644 Test #605: TensorViewModeTest.CountsBytesCopiedByLegacyViews .......................................................................   Passed    0.00 sec
+        Start 606: TensorViewModeTest.LayoutGuardsRestoreFlagsAcrossExceptions
+606/644 Test #606: TensorViewModeTest.LayoutGuardsRestoreFlagsAcrossExceptions .............................................................   Passed    0.00 sec
+        Start 607: TensorViewModeTest.LayoutGuardsPreserveFeedbackAndUnrelatedFlags
+607/644 Test #607: TensorViewModeTest.LayoutGuardsPreserveFeedbackAndUnrelatedFlags ........................................................   Passed    0.00 sec
+        Start 608: TensorViewModeTest.FallbackReasonsMatchLogFormat
+608/644 Test #608: TensorViewModeTest.FallbackReasonsMatchLogFormat ........................................................................   Passed    0.00 sec
+        Start 609: TensorViewModeTest.WorkerStreamsSortByReasonText
+609/644 Test #609: TensorViewModeTest.WorkerStreamsSortByReasonText ........................................................................   Passed    0.00 sec
+        Start 610: TensorViewModeTest.InternalFallbackOnlyUpgradesTheCurrentCall
+610/644 Test #610: TensorViewModeTest.InternalFallbackOnlyUpgradesTheCurrentCall ...........................................................   Passed    0.00 sec
+        Start 611: TensorViewModeTest.ModeChangeInvalidatesPendingDirectEvents
+611/644 Test #611: TensorViewModeTest.ModeChangeInvalidatesPendingDirectEvents .............................................................   Passed    0.00 sec
+        Start 612: TensorViewModeTest.ThreadLocalDestructorsShareTheWorkerBucket
+612/644 Test #612: TensorViewModeTest.ThreadLocalDestructorsShareTheWorkerBucket ...........................................................   Passed    0.00 sec
+        Start 613: TensorViewModeTest.ForcedMatmulCountsEachTensorArgumentOnce
+613/644 Test #613: TensorViewModeTest.ForcedMatmulCountsEachTensorArgumentOnce .............................................................   Passed    0.00 sec
+        Start 614: TensorViewModeTest.PanelPackingCountsEachOperandOnceAcrossBatches
+614/644 Test #614: TensorViewModeTest.PanelPackingCountsEachOperandOnceAcrossBatches .......................................................   Passed    0.00 sec
+        Start 615: TensorViewModeTest.PackingCopyKeepsTheOtherLinearArgumentInScope
+615/644 Test #615: TensorViewModeTest.PackingCopyKeepsTheOtherLinearArgumentInScope ........................................................   Passed    0.00 sec
+        Start 616: TensorViewModeTest.FeedbackModesSummarizeTensorArguments
+616/644 Test #616: TensorViewModeTest.FeedbackModesSummarizeTensorArguments ................................................................   Passed    0.00 sec
+        Start 617: TensorViewModeTest.OverlappingLayoutGuardsAreThreadLocal
+617/644 Test #617: TensorViewModeTest.OverlappingLayoutGuardsAreThreadLocal ................................................................   Passed    0.00 sec
+        Start 618: TensorViewModeTest.ConcurrentSnapshotsPreserveWorkerCounts
+618/644 Test #618: TensorViewModeTest.ConcurrentSnapshotsPreserveWorkerCounts ..............................................................   Passed    0.00 sec
+        Start 619: TensorViewModeTest.DispatcherChecksStorageAndDtypesInBothPaths
+619/644 Test #619: TensorViewModeTest.DispatcherChecksStorageAndDtypesInBothPaths ..........................................................   Passed    0.00 sec
+        Start 620: TensorViewModeTest.NestedOffsetsAndReshapeBackward
+620/644 Test #620: TensorViewModeTest.NestedOffsetsAndReshapeBackward ......................................................................   Passed    0.00 sec
+        Start 621: TensorViewModeTest.LegacySliceValidatesAndClipsBeforeDispatch
+621/644 Test #621: TensorViewModeTest.LegacySliceValidatesAndClipsBeforeDispatch ...........................................................   Passed    0.00 sec
+        Start 622: TensorViewModeTest.LegacyChunkPreservesBFloat16Gradients
+622/644 Test #622: TensorViewModeTest.LegacyChunkPreservesBFloat16Gradients ................................................................   Passed    0.00 sec
+        Start 623: TensorViewModeTest.LegacySplitPreservesUInt8
+623/644 Test #623: TensorViewModeTest.LegacySplitPreservesUInt8 ............................................................................   Passed    0.00 sec
+        Start 624: TensorViewModeTest.LegacyExpandAccumulatesBFloat16Gradients
+624/644 Test #624: TensorViewModeTest.LegacyExpandAccumulatesBFloat16Gradients .............................................................   Passed    0.00 sec
+        Start 625: TensorViewModeTest.LegacySliceAndTransposePreserveDtype
+625/644 Test #625: TensorViewModeTest.LegacySliceAndTransposePreserveDtype .................................................................   Passed    0.00 sec
+        Start 626: TensorViewModeTest.SingletonAxisBackwardAliasesGradientWithoutAllocation
+626/644 Test #626: TensorViewModeTest.SingletonAxisBackwardAliasesGradientWithoutAllocation ................................................   Passed    0.00 sec
+        Start 627: StrideFeedbackDefaults.WorkersInheritSettingsAndResetPrunesBuckets
+627/644 Test #627: StrideFeedbackDefaults.WorkersInheritSettingsAndResetPrunesBuckets ......................................................   Passed    0.00 sec
+        Start 628: TensorCopyCpuTest.CopiesCPUToCPU
+628/644 Test #628: TensorCopyCpuTest.CopiesCPUToCPU ........................................................................................   Passed    0.00 sec
+        Start 629: TensorCopyCpuTest.InvalidSourcesLeaveDestinationUnchanged
+629/644 Test #629: TensorCopyCpuTest.InvalidSourcesLeaveDestinationUnchanged ...............................................................   Passed    0.00 sec
+        Start 630: ViewGeometry.OffsetUnitsAndOriginsAreDistinct
+630/644 Test #630: ViewGeometry.OffsetUnitsAndOriginsAreDistinct ...........................................................................   Passed    0.00 sec
+        Start 631: ViewGeometry.BroadcastRejectsIncompatibleAndNegativeDimensions
+631/644 Test #631: ViewGeometry.BroadcastRejectsIncompatibleAndNegativeDimensions ..........................................................   Passed    0.00 sec
+        Start 632: ViewGeometry.InfersExactlyOneUnambiguousAxis
+632/644 Test #632: ViewGeometry.InfersExactlyOneUnambiguousAxis ............................................................................   Passed    0.00 sec
+        Start 633: ViewGeometry.ReshapesOnlyWithinContiguousSubspaces
+633/644 Test #633: ViewGeometry.ReshapesOnlyWithinContiguousSubspaces ......................................................................   Passed    0.00 sec
+        Start 634: ViewGeometry.ChecksLargeStridesWhenInsertingSingletonAxes
+634/644 Test #634: ViewGeometry.ChecksLargeStridesWhenInsertingSingletonAxes ...............................................................   Passed    0.00 sec
+        Start 635: RankGeneratorTest.GeneratesDenseAndExpertGroups
+635/644 Test #635: RankGeneratorTest.GeneratesDenseAndExpertGroups .........................................................................   Passed    0.00 sec
+        Start 636: RankGeneratorTest.ContextParallelGroupsPreserveExpertPipelineView
+636/644 Test #636: RankGeneratorTest.ContextParallelGroupsPreserveExpertPipelineView .......................................................   Passed    0.00 sec
+        Start 637: GlobalEnvTest.ExposesDenseAndExpertViewsWithoutRenamingDenseGroups
+637/644 Test #637: GlobalEnvTest.ExposesDenseAndExpertViewsWithoutRenamingDenseGroups ......................................................   Passed    0.00 sec
+        Start 638: SequenceChunkTest.WritesThroughInBothViewModes
+638/644 Test #638: SequenceChunkTest.WritesThroughInBothViewModes ..........................................................................   Passed    0.00 sec
+        Start 639: SequenceChunkTest.EmptyShardPreservesLogicalOffset
+639/644 Test #639: SequenceChunkTest.EmptyShardPreservesLogicalOffset ......................................................................   Passed    0.00 sec
+        Start 640: SequenceChunkTest.ReadsTransposedSequenceMajorInput
+640/644 Test #640: SequenceChunkTest.ReadsTransposedSequenceMajorInput .....................................................................   Passed    0.00 sec
+        Start 641: SequenceChunkTest.TensorParallelIdentityDoesNotCopyGradientState
+641/644 Test #641: SequenceChunkTest.TensorParallelIdentityDoesNotCopyGradientState ........................................................   Passed    0.00 sec
+        Start 642: test_context_parallel
+642/644 Test #642: test_context_parallel ...................................................................................................   Passed    0.09 sec
+        Start 643: ContextParallelLayout.Contiguous
+643/644 Test #643: ContextParallelLayout.Contiguous ........................................................................................   Passed    0.00 sec
+        Start 644: ContextParallelLayout.SingleRank
+644/644 Test #644: ContextParallelLayout.SingleRank ........................................................................................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 644
+
+Label Time Summary:
+cpu    =   3.61 sec*proc (644 tests)
+
+Total Test time (real) =   3.78 sec
+
+The following tests did not run:
+	 37 - CPU/StridedOpsTest.LayoutSplitBackwardUsesCorrectDeviceGuard/1-byte object <00> (Skipped)
+	 40 - CPU/StridedOpsTest.LegacyExpandBackwardBF16HighRepeatMatchesFP32Sum/1-byte object <00> (Skipped)
+	 41 - CPU/StridedOpsTest.LegacyExpandBackwardBF16MixedSignAndStridedUpstream/1-byte object <00> (Skipped)
+	 43 - CPU/StridedOpsTest.Bf16SquareRoundsMidpointsToEven/1-byte object <00> (Skipped)
+	 44 - CPU/StridedOpsTest.Bf16ScalarMulKeepsFp32ScaleUntilWriteback/1-byte object <00> (Skipped)
+	 45 - CPU/StridedOpsTest.Fp16UnaryForwardAndBackwardSupportContiguousAndStridedViews/1-byte object <00> (Skipped)
+	 53 - CPU/StridedOpsTest.ColumnPartialsPreserveDoublePrecision/1-byte object <00> (Skipped)
+	 58 - CPU/StridedOpsTest.SharedViewAccumulatesMixedPrecisionBranches/1-byte object <00> (Skipped)
+	 61 - CPU/StridedOpsTest.Bf16ToFp32CoversVec4TailAndOddOffset/1-byte object <00> (Skipped)
+	 63 - CPU/StridedOpsTest.PackedCastSpecialValuesMatchScalarDeviceConversion/1-byte object <00> (Skipped)
+	 65 - CPU/StridedOpsTest.SwiGLUStridesAndMixedGradientMatchScalarDenseKernel/1-byte object <00> (Skipped)
+	 66 - CPU/StridedOpsTest.SwiGLUBackwardInPlaceRejectsInvalidDestinations/1-byte object <00> (Skipped)
+	 72 - CPU/StridedOpsTest.CudaLargeTensorRejectsInt32OverflowBeforeAllocAndCopiesBias64Bit/1-byte object <00> (Skipped)
+	 79 - CPU/StridedOpsTest.MixedLinearBackwardReusesGemmGradientAndPreservesBias/1-byte object <00> (Skipped)
+	 82 - CPU/StridedOpsTest.LinearBatched3DNonContiguousExecutesDirectlyWithoutPacking/1-byte object <00> (Skipped)
+	 84 - CPU/StridedOpsTest.LinearBiasReadsNonAffineAndBroadcastRows/1-byte object <00> (Skipped)
+	 86 - CPU/StridedOpsTest.BatchedLinearBiasPreservesTheUnroundedProduct/1-byte object <00> (Skipped)
+	 93 - CPU/StridedOpsTest.Bf16ScaledGradientRoundsAfterAccumulation/1-byte object <00> (Skipped)
+	 96 - CPU/StridedOpsTest.Bf16SoftmaxRoundsOnceAndPreservesSmallGradients/1-byte object <00> (Skipped)
+	 98 - CPU/StridedOpsTest.ExpandBackwardBoundsColumnReductionWorkspace/1-byte object <00> (Skipped)
+	 99 - CPU/StridedOpsTest.LowPrecisionReductionsRoundOnlyTheFinalResult/1-byte object <00> (Skipped)
+	104 - CPU/StridedOpsTest.ExtremeReductionReadsBf16ValuesWithFp32Gradients/1-byte object <00> (Skipped)
+	106 - CPU/StridedOpsTest.RmsNormRetainsOnlyOneStatisticPerRow/1-byte object <00> (Skipped)
+	107 - CPU/StridedOpsTest.RmsNormReadsStridedRowsAndUpstreamGradients/1-byte object <00> (Skipped)
+	110 - CPU/TensorAcceleratorCopyTest.CopiesCPUToAccelerator/1-byte object <00> (Skipped)
+	111 - CPU/TensorAcceleratorCopyTest.CopiesAcceleratorToCPU/1-byte object <00> (Skipped)
+	112 - CPU/TensorAcceleratorCopyTest.CopiesWithinAccelerator/1-byte object <00> (Skipped)
+	113 - CPU/TensorAcceleratorCopyTest.CopiesAcrossAcceleratorDevices/1-byte object <00> (Skipped)
+	259 - CPU/AutogradElementwiseBackwardTest.SwiGLUReusesOnlyPrivateSavedInputs/1-byte object <00> (Skipped)
+	260 - CPU/AutogradElementwiseBackwardTest.SwiGLUAutocastBackward/1-byte object <00> (Skipped)
+	266 - CPU/AutogradElementwiseBackwardTest.BFloat16MulBroadcastBackwardLargeBlock/1-byte object <00> (Skipped)
+	307 - CPU/AutogradLinearForwardTest.BatchedBF16BiasRounding/1-byte object <00> (Skipped)
+	309 - CPU/AutogradLossTest.CudaCrossEntropyRejectsInvalidLabelsWithNaN/1-byte object <00> (Skipped)
+	310 - CPU/AutogradLossTest.CudaCrossEntropyForwardReducesInDouble/1-byte object <00> (Skipped)
+	311 - CPU/AutogradLossTest.CudaBF16CrossEntropyRoundsEachSampleBeforeMean/1-byte object <00> (Skipped)
+	312 - CPU/AutogradLossTest.CudaCrossEntropyBackwardAllocatesOnlyGradient/1-byte object <00> (Skipped)
+	313 - CPU/AutogradLossTest.CudaCrossEntropyEmptyBatch/1-byte object <00> (Skipped)
+	314 - CPU/AutogradLossTest.BF16AutocastKeepsCompactSnapshotAndFp32Loss/1-byte object <00> (Skipped)
+	316 - CPU/AutogradLossTest.BF16AutocastRetainsStridedLogitsAcrossMutation/1-byte object <00> (Skipped)
+	414 - CPU/Qwen3ArchitectureTest.AttentionRegistersQKNormParameters/1-byte object <00> (Skipped)
+	415 - CPU/Qwen3ArchitectureTest.QwenStyleModelForward/1-byte object <00> (Skipped)
+	417 - CPU/TransformerModuleTest.Embedding/1-byte object <00> (Skipped)
+	418 - CPU/TransformerModuleTest.LayerNorm/1-byte object <00> (Skipped)
+	419 - CPU/TransformerModuleTest.RMSNorm/1-byte object <00> (Skipped)
+	420 - CPU/TransformerModuleTest.GPT2MLP/1-byte object <00> (Skipped)
+	421 - CPU/TransformerModuleTest.SwiGLUMLP/1-byte object <00> (Skipped)
+	422 - CPU/TransformerModuleTest.StandardAttention/1-byte object <00> (Skipped)
+	424 - CPU/TransformerModuleTest.ValueCompactionMatchesAcrossCheckpointRecompute/1-byte object <00> (Skipped)
+	425 - CPU/TransformerModuleTest.BF16FiveDimensionalGQASavesCompactKeys/1-byte object <00> (Skipped)
+	426 - CPU/TransformerModuleTest.BF16FoldedGQASavesCompactKeys/1-byte object <00> (Skipped)
+	427 - CPU/TransformerModuleTest.GPT2TransformerLayer/1-byte object <00> (Skipped)
+	428 - CPU/TransformerModuleTest.GPT2Model/1-byte object <00> (Skipped)
+	429 - CPU/TransformerModuleTest.LLaMA3Model/1-byte object <00> (Skipped)
+	433 - CPU/TransformerModuleTest.RotaryCacheOnlyExpandsRequestedPositions/1-byte object <00> (Skipped)
+	434 - CPU/TransformerModuleTest.RotaryCacheReleasesDeviceStorageOnToCpu/1-byte object <00> (Skipped)
+	435 - CPU/TransformerModuleTest.BF16RotaryCastsEachQKVSliceOnce/1-byte object <00> (Skipped)
+	437 - CPU/TransformerModuleTest.StateDict/1-byte object <00> (Skipped)
+host_ctest_rc=0

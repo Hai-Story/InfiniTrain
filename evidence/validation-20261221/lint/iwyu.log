@@ -1,0 +1,4 @@
+cmd: PATH=/mnt/data/miniconda3/envs/iwyu17/bin:... python3 scripts/iwyu.py --all --jobs 12 --build-dir build/lint-iwyu-gcc --iwyu-tool /mnt/data/miniconda3/envs/iwyu17/bin/iwyu_tool.py
+USE_OMP:BOOL=OFF
++ /mnt/data/miniconda3/envs/iwyu17/bin/iwyu_tool.py -j 12 -p /mnt/data/work/src/build/lint-iwyu-gcc <210 translation units> -- -Xiwyu --cxx17ns -Xiwyu --mapping_file=/mnt/data/work/src/scripts/iwyu.imp -Xiwyu --error=1
+iwyu_rc=0

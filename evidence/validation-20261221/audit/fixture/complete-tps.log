@@ -1,0 +1,29 @@
+Baseline: /tmp/tmpth32l_d8/baseline
+Test:     /tmp/tmpth32l_d8/candidate
+
+==================================================
+Large improvements (>20%)
+==================================================
+[PASS] mixtral_1.log
+  average tok/s: 1901.11 vs 2392.11  (+25.8%)
+  effective steps: 9 vs 9 (step > 1)
+
+[PASS] mixtral_1_bfloat16.log
+  average tok/s: 1684.44 vs 2260.78  (+34.2%)
+  effective steps: 9 vs 9 (step > 1)
+
+[PASS] mixtral_2.log
+  average tok/s: 15199.00 vs 18248.78  (+20.1%)
+  effective steps: 9 vs 9 (step > 1)
+
+[PASS] mixtral_2_bfloat16.log
+  average tok/s: 19982.00 vs 26743.44  (+33.8%)
+  effective steps: 9 vs 9 (step > 1)
+
+==================================================
+Summary: 6/6 test cases passed
+failed regressions : 0
+large improvements : 4
+within threshold   : 2
+total cases        : 6
+==================================================

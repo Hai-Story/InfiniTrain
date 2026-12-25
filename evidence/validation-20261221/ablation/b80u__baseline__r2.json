@@ -1,0 +1,12 @@
+{
+  "case": "b80u",
+  "arm": "baseline",
+  "round": 2,
+  "tokens": 5120,
+  "ms": 450.4426,
+  "tok_s": 11366.6,
+  "peak_mb": 26607,
+  "reserved_mb": 28384,
+  "loss10": "3.409771",
+  "binary_sha256": "4c6c2e9770b7f7ce"
+}

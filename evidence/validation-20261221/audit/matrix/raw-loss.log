@@ -1,0 +1,96 @@
+Baseline: /mnt/data/work/runner-out/official/baseline/20261221/unknown_unknown/logs
+Test:     /mnt/data/work/runner-out/official/candidate/20261221/2026-fall-Hai-Story-T2-1_2450669/logs
+
+Comparing gpt2_12_2gpu_cp2_a2a_bfloat16.log (bfloat16, threshold: 1e-02):
+  Step 5: 4.881412 vs 4.894410 ✗ (diff: 1.30e-02, 0.2656%)
+  Step 6: 4.933013 vs 4.917779 ✗ (diff: 1.52e-02, 0.3088%)
+  Summary: 8/10 steps matched
+
+Comparing gpt2_1_bfloat16.log (bfloat16, threshold: 1e-02):
+  Step 6: 5.058676 vs 5.091713 ✗ (diff: 3.30e-02, 0.6488%)
+  Step 7: 4.845600 vs 4.832416 ✗ (diff: 1.32e-02, 0.2721%)
+  Step 8: 4.908730 vs 4.889181 ✗ (diff: 1.95e-02, 0.3982%)
+  Step 9: 5.105448 vs 5.085018 ✗ (diff: 2.04e-02, 0.4002%)
+  Summary: 6/10 steps matched
+
+Comparing gpt2_5_2proc_tp2_sp_bfloat16.log (bfloat16, threshold: 1e-02):
+  Step 5: 4.886482 vs 4.898688 ✗ (diff: 1.22e-02, 0.2492%)
+  Step 9: 4.743324 vs 4.729508 ✗ (diff: 1.38e-02, 0.2913%)
+  Summary: 8/10 steps matched
+
+Comparing gpt2_ckpt_bfloat16.log (bfloat16, threshold: 1e-02):
+  Step 6: 5.058676 vs 5.091713 ✗ (diff: 3.30e-02, 0.6488%)
+  Step 7: 4.845600 vs 4.832416 ✗ (diff: 1.32e-02, 0.2721%)
+  Step 8: 4.908730 vs 4.889181 ✗ (diff: 1.95e-02, 0.3982%)
+  Step 9: 5.105448 vs 5.085018 ✗ (diff: 2.04e-02, 0.4002%)
+  Step 11: 5.079052 vs 5.049379 ✗ (diff: 2.97e-02, 0.5842%)
+  Step 12: 4.607850 vs 4.591730 ✗ (diff: 1.61e-02, 0.3498%)
+  Step 17: 5.107036 vs 5.119741 ✗ (diff: 1.27e-02, 0.2482%)
+  Step 18: 4.982433 vs 4.965254 ✗ (diff: 1.72e-02, 0.3448%)
+  Step 19: 4.626343 vs 4.639541 ✗ (diff: 1.32e-02, 0.2845%)
+  Step 21: 4.765553 vs 4.748762 ✗ (diff: 1.68e-02, 0.3523%)
+  Step 24: 4.664046 vs 4.649714 ✗ (diff: 1.43e-02, 0.3073%)
+  Step 25: 4.587127 vs 4.561341 ✗ (diff: 2.58e-02, 0.5621%)
+  Step 26: 4.672734 vs 4.691268 ✗ (diff: 1.85e-02, 0.3951%)
+  Step 27: 4.329272 vs 4.339406 ✗ (diff: 1.01e-02, 0.2335%)
+  Step 29: 4.810562 vs 4.824340 ✗ (diff: 1.38e-02, 0.2856%)
+  Step 30: 4.522483 vs 4.502210 ✗ (diff: 2.03e-02, 0.4483%)
+  Step 32: 4.753743 vs 4.737426 ✗ (diff: 1.63e-02, 0.3432%)
+  Step 33: 4.542012 vs 4.552224 ✗ (diff: 1.02e-02, 0.2243%)
+  Step 34: 4.953306 vs 4.939071 ✗ (diff: 1.42e-02, 0.2874%)
+  Step 39: 4.831608 vs 4.817981 ✗ (diff: 1.36e-02, 0.2820%)
+  Step 43: 4.400236 vs 4.424120 ✗ (diff: 2.39e-02, 0.5399%)
+  Step 44: 4.324626 vs 4.313743 ✗ (diff: 1.09e-02, 0.2517%)
+  Step 45: 4.459608 vs 4.469821 ✗ (diff: 1.02e-02, 0.2285%)
+  Step 49: 4.767324 vs 4.741831 ✗ (diff: 2.55e-02, 0.5347%)
+  Summary: 26/50 steps matched
+
+Comparing gpt2_ckpt_bfloat16_resume.log (bfloat16, threshold: 1e-02):
+  Step 32: 4.753743 vs 4.737426 ✗ (diff: 1.63e-02, 0.3432%)
+  Step 33: 4.542012 vs 4.552224 ✗ (diff: 1.02e-02, 0.2243%)
+  Step 34: 4.953306 vs 4.939071 ✗ (diff: 1.42e-02, 0.2874%)
+  Step 39: 4.831608 vs 4.817981 ✗ (diff: 1.36e-02, 0.2820%)
+  Step 43: 4.400236 vs 4.424120 ✗ (diff: 2.39e-02, 0.5399%)
+  Step 44: 4.324626 vs 4.313743 ✗ (diff: 1.09e-02, 0.2517%)
+  Step 45: 4.459608 vs 4.469821 ✗ (diff: 1.02e-02, 0.2285%)
+  Step 49: 4.767324 vs 4.741831 ✗ (diff: 2.55e-02, 0.5347%)
+  Summary: 12/20 steps matched
+
+Comparing llama3_2_bfloat16.log (bfloat16, threshold: 1e-02):
+  Step 1: missing in llama3_2_bfloat16.log
+  Step 2: missing in llama3_2_bfloat16.log
+  Step 3: missing in llama3_2_bfloat16.log
+  Step 4: missing in llama3_2_bfloat16.log
+  Step 5: missing in llama3_2_bfloat16.log
+  Step 6: missing in llama3_2_bfloat16.log
+  Step 7: missing in llama3_2_bfloat16.log
+  Step 8: missing in llama3_2_bfloat16.log
+  Step 9: missing in llama3_2_bfloat16.log
+  Step 10: missing in llama3_2_bfloat16.log
+  Summary: 0/10 steps matched
+
+Comparing llama3_2_recompute_block2_bfloat16.log (bfloat16, threshold: 1e-02):
+  Step 1: missing in llama3_2_recompute_block2_bfloat16.log
+  Step 2: missing in llama3_2_recompute_block2_bfloat16.log
+  Step 3: missing in llama3_2_recompute_block2_bfloat16.log
+  Step 4: missing in llama3_2_recompute_block2_bfloat16.log
+  Step 5: missing in llama3_2_recompute_block2_bfloat16.log
+  Step 6: missing in llama3_2_recompute_block2_bfloat16.log
+  Step 7: missing in llama3_2_recompute_block2_bfloat16.log
+  Step 8: missing in llama3_2_recompute_block2_bfloat16.log
+  Step 9: missing in llama3_2_recompute_block2_bfloat16.log
+  Step 10: missing in llama3_2_recompute_block2_bfloat16.log
+  Summary: 0/10 steps matched
+
+Comparing llama3_5_2gpu_tp2_sp_ovl.log (fp32, threshold: 1e-05):
+  Step 5: 3.752044 vs 3.752056 ✗ (diff: 1.20e-05, 0.0003%)
+  Step 7: 3.789999 vs 3.789988 ✗ (diff: 1.10e-05, 0.0003%)
+  Step 8: 3.542661 vs 3.542650 ✗ (diff: 1.10e-05, 0.0003%)
+  Summary: 7/10 steps matched
+
+==================================================
+Overall Summary:
+  fp32:    33/34 test cases passed (threshold: 1e-05)
+  bfloat16: 38/45 test cases passed (threshold: 1e-02)
+  Total:   71/79 test cases passed
+==================================================

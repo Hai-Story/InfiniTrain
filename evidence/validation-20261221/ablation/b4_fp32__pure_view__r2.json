@@ -1,0 +1,12 @@
+{
+  "case": "b4_fp32",
+  "arm": "pure_view",
+  "round": 2,
+  "tokens": 256,
+  "ms": 69.3567,
+  "tok_s": 3691.1,
+  "peak_mb": 22871,
+  "reserved_mb": 23744,
+  "loss10": "3.716988",
+  "binary_sha256": "a4ce266b2f582b48"
+}

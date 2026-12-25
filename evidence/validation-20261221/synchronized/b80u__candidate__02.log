@@ -1,0 +1,21 @@
+/mnt/data/work/tmp/synchronized/src/llama3 --input_bin /mnt/data/work/assets/llama3/tiny_shakespeare_train.bin --llmc_filepath /mnt/data/work/assets/llama3/llama3.2_1B_fp32.bin --device cuda --num_iteration=10 --sequence_length=64 --dtype=bfloat16 --batch_size=80 --total_batch_size=5120 --activation_recompute=true --recompute_granularity=full --recompute_method=uniform --recompute_num_layers=2
+E20261221 17:18:20.690096 140586679226368 main.cc:731] SYNC_MEASURE 1 0 0 563.59053 23017 24480
+E20261221 17:18:20.690350 140586679226368 main.cc:740] step    1/10 | train loss 4.727259 | lr 1.00e-05 | (563.59 ms | 9085 tok/s | peak used: 23017 MB | peak reserved: 24480 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:18:21.015598 140586679226368 main.cc:731] SYNC_MEASURE 2 0 0 325.21974 23017 24800
+E20261221 17:18:21.015649 140586679226368 main.cc:740] step    2/10 | train loss 4.376609 | lr 1.00e-05 | (325.22 ms | 15743 tok/s | peak used: 23017 MB | peak reserved: 24800 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:18:21.341210 140586679226368 main.cc:731] SYNC_MEASURE 3 0 0 325.53848 23017 24896
+E20261221 17:18:21.341262 140586679226368 main.cc:740] step    3/10 | train loss 3.783641 | lr 1.00e-05 | (325.54 ms | 15728 tok/s | peak used: 23017 MB | peak reserved: 24896 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:18:21.667164 140586679226368 main.cc:731] SYNC_MEASURE 4 0 0 325.85216 23017 25056
+E20261221 17:18:21.667207 140586679226368 main.cc:740] step    4/10 | train loss 3.848738 | lr 1.00e-05 | (325.85 ms | 15713 tok/s | peak used: 23017 MB | peak reserved: 25056 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:18:21.992782 140586679226368 main.cc:731] SYNC_MEASURE 5 0 0 325.55492 23017 25088
+E20261221 17:18:21.992815 140586679226368 main.cc:740] step    5/10 | train loss 3.562958 | lr 1.00e-05 | (325.55 ms | 15727 tok/s | peak used: 23017 MB | peak reserved: 25088 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:18:22.318854 140586679226368 main.cc:731] SYNC_MEASURE 6 0 0 326.02016 23017 25312
+E20261221 17:18:22.318886 140586679226368 main.cc:740] step    6/10 | train loss 3.512320 | lr 1.00e-05 | (326.02 ms | 15705 tok/s | peak used: 23017 MB | peak reserved: 25312 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:18:22.644750 140586679226368 main.cc:731] SYNC_MEASURE 7 0 0 325.84508 23017 25184
+E20261221 17:18:22.644780 140586679226368 main.cc:740] step    7/10 | train loss 3.465686 | lr 1.00e-05 | (325.85 ms | 15713 tok/s | peak used: 23017 MB | peak reserved: 25184 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:18:22.970815 140586679226368 main.cc:731] SYNC_MEASURE 8 0 0 326.01718 23017 25248
+E20261221 17:18:22.970847 140586679226368 main.cc:740] step    8/10 | train loss 3.591890 | lr 1.00e-05 | (326.02 ms | 15705 tok/s | peak used: 23017 MB | peak reserved: 25248 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:18:23.296559 140586679226368 main.cc:731] SYNC_MEASURE 9 0 0 325.68932 23017 25280
+E20261221 17:18:23.296589 140586679226368 main.cc:740] step    9/10 | train loss 3.606854 | lr 1.00e-05 | (325.69 ms | 15721 tok/s | peak used: 23017 MB | peak reserved: 25280 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261221 17:18:23.622876 140586679226368 main.cc:731] SYNC_MEASURE 10 0 0 326.26831 23017 25568
+E20261221 17:18:23.622913 140586679226368 main.cc:740] step   10/10 | train loss 3.410133 | lr 1.00e-05 | (326.27 ms | 15693 tok/s | peak used: 23017 MB | peak reserved: 25568 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
