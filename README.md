@@ -13,7 +13,7 @@
 
 ## 二、`单卡曦云 C550（64 GB）` 与未改外部后端零拷贝实测图表（基线 `9df8a0c`）
 - `05a_ablation_step_time_c550.png`：Llama-3.2-1B 六场景三栏同步消融端到端步时降幅（单卡曦云 C550 · 64 GB，36 轮 ABBA 同步）
-- `05b_ablation_peak_memory_c550.png`：Llama-3.2-1B 活跃显存峰值对比与 B80 无重算 `35,793 → 29,355 MiB` 定量实测（单卡曦云 C550 · 64 GB）
+- `05b_ablation_peak_memory_c550.png`：Llama-3.2-1B 活跃显存峰值对比与 B80 实测 `35,793 → 29,355 MiB` 及 B256 无重算 `>64 GiB OOM → 51,016 MiB` 显存墙突破（单卡曦云 C550 · 64 GB）
 - `06a_tracer_layout_kernels_c550.png`：10 步广义布局核发射消减（`5,132→485` / `8,012→645`）与 `Slice`/`Transpose` 搬运核归零（单卡曦云 C550 · 64 GB）
 - `06b_tracer_dtod_bytes_c550.png`：10 步累计 D2D 拷贝量对比（单卡曦云 C550 · 64 GB，`Pure View` 全场景 `0 B`，`Full` 与 5090 `nsys` 逐字节一致）
 - `07_maca_and_ctest_dashboard_c550.png`：未改官方 `InfiniTrain-Backends` 零拷贝闭环（`0 D2H` / `-91.7%` / `55/55` 单测）、单卡曦云 C550 实测与三端 CTest 看板
