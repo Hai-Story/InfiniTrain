@@ -16,4 +16,4 @@
 - [六场景 36 轮 ABBA 同步消融汇总（evidence/c550-20261226/ablation/summary_3col_64g.csv）](evidence/c550-20261226/ablation/summary_3col_64g.csv) · [逐轮记录（runs.csv）](evidence/c550-20261226/ablation/runs.csv)
 - [10 步零丢包硬件核发射与 D2D 汇总（evidence/c550-20261226/hctracer/summary_10step_64g.csv）](evidence/c550-20261226/hctracer/summary_10step_64g.csv) · [降幅对照（deltas_10step_64g.csv）](evidence/c550-20261226/hctracer/deltas_10step_64g.csv)
 - [未改外部后端 `55/55` 零拷贝契约单测日志（evidence/c550-20261226/tests/privateuse1_55_cases.log）](evidence/c550-20261226/tests/privateuse1_55_cases.log)
-- [SHA-256 校验清单（evidence/c550-20261226/SHA256SUMS，59 项）](evidence/c550-20261226/SHA256SUMS)
+- [SHA-256 校验清单（evidence/c550-20261226/SHA256SUMS，62 项）](evidence/c550-20261226/SHA256SUMS)

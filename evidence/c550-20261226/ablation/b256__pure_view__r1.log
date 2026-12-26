@@ -1,0 +1,20 @@
+F20261226 20:54:24.558688 281464910643232 cuda_guard_impl.cc:326] CUDA Error: out of memory at /data/InfiniTrain_dev/infini_train/src/core/runtime/cuda/cuda_guard_impl.cc:326
+    @     0xfffdf88a2bd4  google::LogMessage::Fail()
+    @     0xfffdf88a34ec  google::LogMessageFatal::~LogMessageFatal()
+    @           0x4e20c4  infini_train::core::cuda::CudaGuardImpl::MallocAsync(void**, unsigned long, infini_train::core::Stream*)
+    @           0x5f7978  infini_train::TensorBuffer::TensorBuffer(infini_train::Device, unsigned long)
+    @           0x5f7ecc  infini_train::Tensor::Tensor(std::vector<long, std::allocator<long> > const&, infini_train::DataType, infini_train::Device, bool)
+    @           0x722e64  std::__shared_ptr<infini_train::Tensor, (__gnu_cxx::_Lock_policy)2>::__shared_ptr<std::allocator<void>, std::vector<long, std::allocator<long> > const&, infini_train::DataType const&, infini_train::Device>(std::_Sp_alloc_shared_tag<std::allocator<void> >, �T���
+    @           0x719db8  std::shared_ptr<infini_train::Tensor> infini_train::kernels::cuda::(anonymous namespace)::Backward<false>(std::shared_ptr<infini_train::Tensor> const&, std::shared_ptr<infini_train::Tensor> const&, std::shared_ptr<infini_train::Tensor> const&)
+    @           0x6520d8  std::shared_ptr<infini_train::Tensor> infini_train::KernelFunction::Invoke<std::shared_ptr<infini_train::Tensor>, std::shared_ptr<infini_train::Tensor> const&, std::shared_ptr<infini_train::Tensor> const&, std::shared_ptr<infini_train::Tensor> const&>(void�T���
+    @           0x494a90  infini_train::autograd::CrossEntropy::Backward(std::vector<std::shared_ptr<infini_train::Tensor>, std::allocator<std::shared_ptr<infini_train::Tensor> > > const&)
+    @           0x4811a4  infini_train::autograd::Function::ExecuteReadyBackward()
+    @           0x482168  infini_train::autograd::Function::BackwardPartial(std::shared_ptr<infini_train::Tensor>, int)
+    @           0x48138c  infini_train::autograd::Function::ExecuteReadyBackward()
+    @           0x482168  infini_train::autograd::Function::BackwardPartial(std::shared_ptr<infini_train::Tensor>, int)
+    @           0x601500  infini_train::Tensor::Backward(std::shared_ptr<infini_train::Tensor>, bool, bool) const
+    @           0x44b778  Train(infini_train::nn::parallel::Rank const&)
+    @           0x414130  main
+    @     0xfffda86076c4  (/usr/lib64/libc.so.6+0x276c3)
+    @     0xfffda86077a8  __libc_start_main
+    @           0x446070  _start

@@ -400,5 +400,35 @@
         "buf_loss": false
       }
     }
+  },
+  "b256_breakthrough": {
+    "case": "b256",
+    "batch_size": 256,
+    "sequence_length": 64,
+    "baseline_status": "OOM (>64 GiB)",
+    "pure_view_status": "OOM (>64 GiB)",
+    "full_ms": 1286.44,
+    "full_peak_mb": 51016,
+    "full_reserved_mb": 52020
+  },
+  "ctest_summary": {
+    "macos_arm64_cpu": {
+      "passed": 606,
+      "skipped": 57,
+      "failed": 0,
+      "total": 663
+    },
+    "linux_arm64_cpu": {
+      "passed": 606,
+      "skipped": 57,
+      "failed": 0,
+      "total": 663
+    },
+    "c550_64gb_gpu": {
+      "passed": 601,
+      "skipped": 57,
+      "failed_1ulp": 1,
+      "total": 659
+    }
   }
 }
