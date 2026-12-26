@@ -1,0 +1,34 @@
+Device: 单卡曦云 C550 (64 GB, Board ID: Mars X203)
+=== uname -a ===
+Linux e043d0629409 4.19.90-89.11.v2401.ky10.aarch64 #1 SMP Thu Apr 25 18:20:10 CST 2024 aarch64 aarch64 aarch64 GNU/Linux
+=== g++ --version ===
+g++ (conda-forge gcc 13.4.0-20) 13.4.0
+=== ht-smi / hpccsmi ===
+ht-smi  version: 2.3.4
+
+=================== Mars System Management Interface Log ===================
+Timestamp                                         : Sat Dec 26 20:19:24 2026
+
+Attached GPUs                                     : 1
++---------------------------------------------------------------------------------+
+| HT-SMI 2.3.4                       Kernel Mode Driver Version: 3.100.0          |
+| HPCC Version: 3.8.2.5              BIOS Version: 1.38.4.0                       |
+|------------------+-----------------+---------------------+----------------------|
+| Board       Name | GPU   Persist-M | Bus-id              | GPU-Util      sGPU-M |
+| Pwr:Usage/Cap    | Temp       Perf | Memory-Usage        | GPU-State            |
+|==================+=================+=====================+======================|
+| 0      Mars X203 | 0           Off | 0000:1e:00.0        | 0%          Disabled |
+| 94W / 450W       | 42C          P0 | 865/65536 MiB       | Available            |
++------------------+-----------------+---------------------+----------------------+
+
++---------------------------------------------------------------------------------+
+| Process:                                                                        |
+|  GPU                    PID         Process Name                 GPU Memory     |
+|                                                                  Usage(MiB)     |
+|=================================================================================|
+|  no process found                                                               |
++---------------------------------------------------------------------------------+
+
+End of Log
+=== upstream baseline commit ===
+9df8a0ce764ca5976d24911c77b763a3a8004c87

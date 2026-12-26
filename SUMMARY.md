@@ -2,7 +2,7 @@
 
 **运行环境为 2 × NVIDIA GeForce RTX 5090（各 `32,607 MiB`，驱动 `595.71.05`，CC `12.0`，CUDA `13.2`，NCCL `2.27.3`，GCC/G++ `13.4.0`）。** 使用同一套训练数据与权重，对比上游基线 `9df8a0c` 与最终交付分支 `2026-fall-Hai-Story-T2-1`（当前 `HEAD=8336726330ba87390742020bb0faa4e6dfcad0a4`：前 7 个提交 `418b65f` 为 0 文档纯代码+测试，末提交 `8336726` 仅含合规附件 `HONOR_CODE.md` 与 `REFERENCE.md`；非 `.md` 树与实测锚点 `2450669` 逐字节一致，`218 files changed, +33,710 / -7,365`）。以下全部实测数据以 **`2450669`**（tag `t2-1-benchmarked-2450669`）为唯一候选实现基线：正式 CTest、统一 runner、`timing/`、`nsys/` 与 `gpt2-bf16-repeat/` 直接运行交付二进制；`synchronized/` 与 `diagnostic/resume-study/` 使用已归档的轻量计时/检查点插桩补丁（`*.diff`）。
 
-[逐组结果与每步 Loss](RESULTS.md) · [单基线证据索引与校验和](evidence/validation-20261221/README.md)
+[逐组结果与每步 Loss](RESULTS.md) · [5090 单基线证据索引与校验和](evidence/validation-20261221/README.md) · [单卡曦云 C550 与外部后端零拷贝证据索引](evidence/c550-20261226/README.md)
 
 ## 主要结论
 
@@ -23,7 +23,7 @@
 | 7.3 | 基础 View 与 Copy 边界 | 通过 | 覆盖 `Slice`/`Narrow`/`Transpose`/`Permute`/`View`/`Reshape`/`Expand`/`Chunk`/`Split`/`Flatten`/`Squeeze`/`Unsqueeze`；`StagesHostCopy` 清错与连续 D2H 流同步。 |
 | 7.4 | 核心算子非连续输入与 PyTorch 对照 | 指定场景通过 | 覆盖 Unary/Binary/Cast/Fill/Concat/Linear（FP32/BF16/FP16）/Matmul/BMM/LayerNorm/RMSNorm/Softmax/Embedding（FP64 累加）/通信核；`gemm.h` 完整保留上游 `GemmParams::{A, B, C}` ABI；14 个 `.cu` 41 处参数修饰符统一封装为 `INFINITRAIN_GRID_CONSTANT`。 |
 | 7.5 | 前反向、广播、别名和更新 | 通过 | 按输出槽 `MarkOutputRebound`、`HookHandleImpl` 弱引用、`ResetAccumulator(this)` 身份校验、`retained_leaves_` 自返回摘除、`BackwardPartial` 四阶段生命周期注释与嵌套反向隔离、`in_engine_backward_call_` RAII 与 unpack hook 全量复查。限于一阶求导。 |
-| 7.6 | Feedback、诊断和回退 | 通过 | `DtypeCapabilities`/`MutatedArgs`/`ContiguousArgs`/`CrossDeviceCapabilities`、多进程 `.rank<R>.pid<P>` `StrideFeedback`、独立纯布局消融开关 `INFINITRAIN_PURE_LAYOUT_ABLATION=1`；设计层零修改兼容官方 `InfiniTrain-Backends`（103 项签名镜像静态校验 + Fake 后端 L0/L1/L2 契约单测，实机待补测）。 |
+| 7.6 | Feedback、诊断和回退 | 通过 | `DtypeCapabilities`/`MutatedArgs`/`ContiguousArgs`/`CrossDeviceCapabilities`、多进程 `.rank<R>.pid<P>` `StrideFeedback`、独立纯布局消融开关 `INFINITRAIN_PURE_LAYOUT_ABLATION=1`；外部 `InfiniTrain-Backends`（103/103 官方签名）零行修改达成设备端零拷贝闭环（`0 D2H / 0 H2D`、布局拷贝 `48 → 4 [-91.67%]`、`55/55` 契约单测全绿），并在单卡曦云 C550（64 GB）完成 36 轮同步消融与 10 步硬件剖析 A/B 实测（[c550-20261226](evidence/c550-20261226/README.md)）。 |
 | 7.7 | 统一执行、Loss 和稳定性 | 执行完成，数值透明呈现 | `compare_tps.py` **`90/90` 有效普通配对通过默认门限**（`67/90` 提升，最差 `-2.99%`）；官方原参 FP32 **`16/16` 双模式 100% 通过**；`support` `3/3`、`megatron` **`6/6`（普通 & Profile 全绿）**、`matrix` `69/75` 普通 & `68/75` Profile、`fixture`（非官方随机权重）`3/6` 普通 & `2/6` Profile。 |
 | 7.8 | Slice、Transpose 搬运核减少 ≥90% | 实测达标 | `nsys` 五场景 `narrow` **`-100%`（降至 `0`）**；广义 `layout` 核数 `b40 -90.55%`、`b80u -91.95%`，`layout_ms` 降幅 `-90.74% ~ -97.78%`；`tp2sp` `dtod` `3,900 → 0`（`98.91 GB → 0`）；`b40`/`b80u` `pure_view` 下 `dtod = 0`。 |
 | 7.9 | 零拷贝 View 不额外搬运 | 通过 | 零拷贝 v2（[trace.csv](evidence/validation-20261221/zero-copy/trace.csv)）：28/28 别名操作 `28,000` 次全零；6/6 正对照 `60` 次核 / `92,160 B`。 |
@@ -45,4 +45,4 @@
 ## 剩余边界与诚实说明
 
 1. **数值边界**：全部 **16/16 官方原参单/双卡 FP32 配置**在双模式下 100% 零越界通过；主矩阵普通模式 `6` 组超差（3 组原参 GPT-2 全量 BF16、2 组适配双卡 BF16、1 组 8→2 卡适配 FP32 `llama3_5_2gpu_tp2_sp_ovl` `BS=16` `1.20e-5` [`BS=4` 复验 `3.00e-6` 通过，批量 vs 打包 GEMM 归约顺序为候选原因]），Profile 额外 1 组 `llama3_ckpt_bfloat16_profile` 第 18 步边界 `0.010850`；`gpt2_1_bfloat16` 3×3 重复运行均复现相同跨版本差异（双端自身 spread 均为 `0.000000`，与低精度数值路径差异一致，且交付版续训自差 `0.000000` vs 上游基线 `0.019652`）。
-2. **硬件范围边界**：4/8 卡 186 组官方配置待多卡 CI 补跑；沐曦 C500/C550 等国产加速卡实机（未改 `InfiniTrain-Backends` `--device maca` 与 `cu-bridge` `mcTracer`）待后续阶段补测。
+2. **单卡曦云 C550（64 GB）实测闭环与多卡边界**：已在**单卡曦云 C550（64 GB）**上完成 36 轮同步消融（`b4 -44.55%`、`b40 -41.78% [保留 96.3%]`、`b80u -46.40% [保留 96.5%]`、`b80 无重算 -42.80% [保留 97.6%，显存峰值 35,793 → 29,355 MiB 定量解释 32 GB 卡 OOM]`、`b4_fp32 -33.60%` 与 `b4_lora_fp32 -36.39%` 第 10 步 Loss 零误差）以及 **10 步零丢包硬件级剖析**（`narrow` 搬运核 `4,171/6,411 → 0 [-100%]`，广义 `layout` 核 `5,132 → 485 [-90.55%]` / `8,012 → 645 [-91.95%]`，`Pure View` D2D = `0 B`，`Full` D2D 与 RTX 5090 `nsys` 精确到单字节一致）；4/8 卡 186 组官方分布式配置待多卡集群/CI 扩展验证。

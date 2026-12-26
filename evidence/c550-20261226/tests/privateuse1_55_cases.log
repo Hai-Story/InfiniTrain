@@ -1,0 +1,121 @@
+[==========] Running 55 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 55 tests from PrivateUse1BackendTest
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaBackendSignaturesMatchCoreDispatch
+[       OK ] PrivateUse1BackendTest.OfficialMacaBackendSignaturesMatchCoreDispatch (1 ms)
+[ RUN      ] PrivateUse1BackendTest.RegistersRuntimeMetadataAndBasicKernels
+[       OK ] PrivateUse1BackendTest.RegistersRuntimeMetadataAndBasicKernels (1 ms)
+[ RUN      ] PrivateUse1BackendTest.HostUploadRespectsBackendStaging
+[       OK ] PrivateUse1BackendTest.HostUploadRespectsBackendStaging (0 ms)
+[ RUN      ] PrivateUse1BackendTest.AsyncListsAndInPlaceRetainEveryAllocation
+[       OK ] PrivateUse1BackendTest.AsyncListsAndInPlaceRetainEveryAllocation (0 ms)
+[ RUN      ] PrivateUse1BackendTest.CollectiveRetainsSubmittedStorageUntilCompletion
+[       OK ] PrivateUse1BackendTest.CollectiveRetainsSubmittedStorageUntilCompletion (2 ms)
+[ RUN      ] PrivateUse1BackendTest.OrderedWorkWaitsBeforeReleasingBuffers
+[       OK ] PrivateUse1BackendTest.OrderedWorkWaitsBeforeReleasingBuffers (0 ms)
+[ RUN      ] PrivateUse1BackendTest.CollectiveValidatesViewsAndPacksBroadcastRoot
+[       OK ] PrivateUse1BackendTest.CollectiveValidatesViewsAndPacksBroadcastRoot (5 ms)
+[ RUN      ] PrivateUse1BackendTest.OverlappingCollectivesSnapshotSendBuffers
+[       OK ] PrivateUse1BackendTest.OverlappingCollectivesSnapshotSendBuffers (1 ms)
+[ RUN      ] PrivateUse1BackendTest.EmptyCollectivesValidateAndVersionWithoutCCL
+[       OK ] PrivateUse1BackendTest.EmptyCollectivesValidateAndVersionWithoutCCL (0 ms)
+[ RUN      ] PrivateUse1BackendTest.AllGatherInvalidatesOnlyTheSavedBucket
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261226 20:19:53.982903 0x1ee33a240 param_and_grad_buffer.cc:732] ParamAndGradBuffer: numel_unpadded=256, numel (padded)=256
+[       OK ] PrivateUse1BackendTest.AllGatherInvalidatesOnlyTheSavedBucket (2 ms)
+[ RUN      ] PrivateUse1BackendTest.ZeRO2PacksStridedGradForLegacyAccumulator
+I20261226 20:19:53.985020 0x1ee33a240 param_and_grad_buffer.cc:732] ParamAndGradBuffer: numel_unpadded=6, numel (padded)=128
+[       OK ] PrivateUse1BackendTest.ZeRO2PacksStridedGradForLegacyAccumulator (0 ms)
+[ RUN      ] PrivateUse1BackendTest.UnpaddedVocabBackwardReceivesValidMask
+[       OK ] PrivateUse1BackendTest.UnpaddedVocabBackwardReceivesValidMask (0 ms)
+[ RUN      ] PrivateUse1BackendTest.SwiGLUReusesInputOnlyWithMatchingCapabilities
+[       OK ] PrivateUse1BackendTest.SwiGLUReusesInputOnlyWithMatchingCapabilities (0 ms)
+[ RUN      ] PrivateUse1BackendTest.LinearOutFallsBackForRestrictedCapabilities
+[       OK ] PrivateUse1BackendTest.LinearOutFallsBackForRestrictedCapabilities (0 ms)
+[ RUN      ] PrivateUse1BackendTest.RmsNormDispatchesSplitQKRowsWithoutPacking
+[       OK ] PrivateUse1BackendTest.RmsNormDispatchesSplitQKRowsWithoutPacking (0 ms)
+[ RUN      ] PrivateUse1BackendTest.SharedTestsRequireOnlyTheirOwnLayoutKernels
+[       OK ] PrivateUse1BackendTest.SharedTestsRequireOnlyTheirOwnLayoutKernels (0 ms)
+[ RUN      ] PrivateUse1BackendTest.FallsBackUntilLayoutKernelsAreRegistered
+[       OK ] PrivateUse1BackendTest.FallsBackUntilLayoutKernelsAreRegistered (0 ms)
+[ RUN      ] PrivateUse1BackendTest.FloatOnlyLayoutKernelsFallBackForOtherDtypes
+[       OK ] PrivateUse1BackendTest.FloatOnlyLayoutKernelsFallBackForOtherDtypes (16 ms)
+[ RUN      ] PrivateUse1BackendTest.UnadaptedMutationPacksOnlyReadOnlyInput
+[       OK ] PrivateUse1BackendTest.UnadaptedMutationPacksOnlyReadOnlyInput (0 ms)
+[ RUN      ] PrivateUse1BackendTest.FillInvalidatesSavedTensor
+[       OK ] PrivateUse1BackendTest.FillInvalidatesSavedTensor (0 ms)
+[ RUN      ] PrivateUse1BackendTest.RejectedStridedFillPreservesSavedTensor
+[       OK ] PrivateUse1BackendTest.RejectedStridedFillPreservesSavedTensor (0 ms)
+[ RUN      ] PrivateUse1BackendTest.LegacyRegisteredFillRejectsStridedTargetWithoutLostWrite
+[       OK ] PrivateUse1BackendTest.LegacyRegisteredFillRejectsStridedTargetWithoutLostWrite (0 ms)
+[ RUN      ] PrivateUse1BackendTest.BackwardPartialMaterializesStridedTargetForUnadaptedAccumulateGrad
+[       OK ] PrivateUse1BackendTest.BackwardPartialMaterializesStridedTargetForUnadaptedAccumulateGrad (0 ms)
+[ RUN      ] PrivateUse1BackendTest.SingleShardBackwardWithoutStridedFill
+[       OK ] PrivateUse1BackendTest.SingleShardBackwardWithoutStridedFill (0 ms)
+[ RUN      ] PrivateUse1BackendTest.SplitAndChunkSkipLegacyConcatForStridedGrads
+[       OK ] PrivateUse1BackendTest.SplitAndChunkSkipLegacyConcatForStridedGrads (0 ms)
+[ RUN      ] PrivateUse1BackendTest.LegacyLeafAccumulationPacksOnlyStridedSource
+[       OK ] PrivateUse1BackendTest.LegacyLeafAccumulationPacksOnlyStridedSource (0 ms)
+[ RUN      ] PrivateUse1BackendTest.StridedCopyInvalidatesSavedTensor
+[       OK ] PrivateUse1BackendTest.StridedCopyInvalidatesSavedTensor (0 ms)
+[ RUN      ] PrivateUse1BackendTest.ExistingViewCopiesWithoutStridedCopyKernel
+[       OK ] PrivateUse1BackendTest.ExistingViewCopiesWithoutStridedCopyKernel (0 ms)
+[ RUN      ] PrivateUse1BackendTest.SparseFallbackCopiesOnlyAddressedElements
+[       OK ] PrivateUse1BackendTest.SparseFallbackCopiesOnlyAddressedElements (0 ms)
+[ RUN      ] PrivateUse1BackendTest.SliceBackwardWithoutMatchingFill
+[       OK ] PrivateUse1BackendTest.SliceBackwardWithoutMatchingFill (0 ms)
+[ RUN      ] PrivateUse1BackendTest.ContiguousHostCopyWaitsForDeferredDownload
+[       OK ] PrivateUse1BackendTest.ContiguousHostCopyWaitsForDeferredDownload (0 ms)
+[ RUN      ] PrivateUse1BackendTest.CrossDevicePermissionIsExplicitAndBackendLocal
+[       OK ] PrivateUse1BackendTest.CrossDevicePermissionIsExplicitAndBackendLocal (0 ms)
+[ RUN      ] PrivateUse1BackendTest.TransposedHostCopyWaitsForDeferredDownload
+[       OK ] PrivateUse1BackendTest.TransposedHostCopyWaitsForDeferredDownload (0 ms)
+[ RUN      ] PrivateUse1BackendTest.DownloadFinishesBeforePackedSourceIsReleased
+[       OK ] PrivateUse1BackendTest.DownloadFinishesBeforePackedSourceIsReleased (0 ms)
+[ RUN      ] PrivateUse1BackendTest.OptimizerStepsInvalidateParameterAliases
+[       OK ] PrivateUse1BackendTest.OptimizerStepsInvalidateParameterAliases (0 ms)
+[ RUN      ] PrivateUse1BackendTest.CrossDeviceCopySynchronizesStagingInOrder
+[       OK ] PrivateUse1BackendTest.CrossDeviceCopySynchronizesStagingInOrder (0 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaLegacyDispatcherMutabilityAndRegistryReset
+[       OK ] PrivateUse1BackendTest.OfficialMacaLegacyDispatcherMutabilityAndRegistryReset (1 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaDeviceMaterializationQkvLastColumnBroadcastAndOverlap
+[       OK ] PrivateUse1BackendTest.OfficialMacaDeviceMaterializationQkvLastColumnBroadcastAndOverlap (7 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaViewAndSplitBackwardCoverExpandSliceAndPartialShards
+[       OK ] PrivateUse1BackendTest.OfficialMacaViewAndSplitBackwardCoverExpandSliceAndPartialShards (1 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaStridedLinearBf16SingleRoundingAndFp16Guard
+[       OK ] PrivateUse1BackendTest.OfficialMacaStridedLinearBf16SingleRoundingAndFp16Guard (0 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaZeroCopyGqa4d5dHighLaunchesAndFeedbackParity
+[       OK ] PrivateUse1BackendTest.OfficialMacaZeroCopyGqa4d5dHighLaunchesAndFeedbackParity (2 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaCopyChecksBackendResultsAndStaleViews
+[       OK ] PrivateUse1BackendTest.OfficialMacaCopyChecksBackendResultsAndStaleViews (0 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaSteppedBaseAndMultiAxisBroadcast
+[       OK ] PrivateUse1BackendTest.OfficialMacaSteppedBaseAndMultiAxisBroadcast (0 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaQkvGradAndForkedPermutedTail
+[       OK ] PrivateUse1BackendTest.OfficialMacaQkvGradAndForkedPermutedTail (1 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaScalarExpandAndChainedSliceBackward
+[       OK ] PrivateUse1BackendTest.OfficialMacaScalarExpandAndChainedSliceBackward (0 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaMixedSplitAndLargeStridedReduction
+[       OK ] PrivateUse1BackendTest.OfficialMacaMixedSplitAndLargeStridedReduction (0 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaLargeRotaryReusesDenseCoefficients
+[       OK ] PrivateUse1BackendTest.OfficialMacaLargeRotaryReusesDenseCoefficients (1 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaGroupedLaunchLimitPacksOnce
+[       OK ] PrivateUse1BackendTest.OfficialMacaGroupedLaunchLimitPacksOnce (0 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaRectangularGroupedBackward
+[       OK ] PrivateUse1BackendTest.OfficialMacaRectangularGroupedBackward (0 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaBatchPlansAndPackAccounting
+[       OK ] PrivateUse1BackendTest.OfficialMacaBatchPlansAndPackAccounting (7 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaLinearMixedGradAndTransposeModes
+[       OK ] PrivateUse1BackendTest.OfficialMacaLinearMixedGradAndTransposeModes (1 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaLinearZeroExtents
+[       OK ] PrivateUse1BackendTest.OfficialMacaLinearZeroExtents (0 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaLinearChecksRowsBeforeAllocation
+[       OK ] PrivateUse1BackendTest.OfficialMacaLinearChecksRowsBeforeAllocation (0 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaUnknownMutationCannotInheritCpuContract
+[       OK ] PrivateUse1BackendTest.OfficialMacaUnknownMutationCannotInheritCpuContract (0 ms)
+[ RUN      ] PrivateUse1BackendTest.OfficialMacaEndToEndLlamaTransformerStepZeroHostCopyAnd90PctReduction
+[       OK ] PrivateUse1BackendTest.OfficialMacaEndToEndLlamaTransformerStepZeroHostCopyAnd90PctReduction (718 ms)
+[----------] 55 tests from PrivateUse1BackendTest (786 ms total)
+
+[----------] Global test environment tear-down
+[==========] 55 tests from 1 test suite ran. (787 ms total)
+[  PASSED  ] 55 tests.

@@ -1,0 +1,29 @@
+(Tracer): 20:04:24 [INFO ] Tracer startup
+(Tracer): 20:04:26 [INFO ] Rpc connection established!
+E20261226 20:04:29.307833 281471456378912 main.cc:731] SYNC_MEASURE 1 0 0 815.11507 22871 22902
+E20261226 20:04:29.308522 281471456378912 main.cc:739] step    1/10 | train loss 11.761784 | lr 1.00e-05 | (815.12 ms | 314 tok/s | peak used: 22871 MB | peak reserved: 22902 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261226 20:04:29.472137 281471456378912 main.cc:731] SYNC_MEASURE 2 0 0 163.55527 22871 22902
+E20261226 20:04:29.472222 281471456378912 main.cc:739] step    2/10 | train loss 11.761784 | lr 1.00e-05 | (163.56 ms | 1565 tok/s | peak used: 22871 MB | peak reserved: 22902 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261226 20:04:29.640079 281471456378912 main.cc:731] SYNC_MEASURE 3 0 0 167.81018 22871 22900
+E20261226 20:04:29.640160 281471456378912 main.cc:739] step    3/10 | train loss 11.761784 | lr 1.00e-05 | (167.81 ms | 1526 tok/s | peak used: 22871 MB | peak reserved: 22900 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261226 20:04:29.818027 281471456378912 main.cc:731] SYNC_MEASURE 4 0 0 177.82243 22871 22900
+E20261226 20:04:29.818099 281471456378912 main.cc:739] step    4/10 | train loss 11.761784 | lr 1.00e-05 | (177.82 ms | 1440 tok/s | peak used: 22871 MB | peak reserved: 22900 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261226 20:04:29.996017 281471456378912 main.cc:731] SYNC_MEASURE 5 0 0 177.87004 22871 22900
+E20261226 20:04:29.996088 281471456378912 main.cc:739] step    5/10 | train loss 11.796193 | lr 1.00e-05 | (177.87 ms | 1439 tok/s | peak used: 22871 MB | peak reserved: 22900 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261226 20:04:30.174037 281471456378912 main.cc:731] SYNC_MEASURE 6 0 0 177.89903 22871 22900
+E20261226 20:04:30.174108 281471456378912 main.cc:739] step    6/10 | train loss 11.768376 | lr 1.00e-05 | (177.90 ms | 1439 tok/s | peak used: 22871 MB | peak reserved: 22900 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261226 20:04:30.352361 281471456378912 main.cc:731] SYNC_MEASURE 7 0 0 178.20646 22871 22900
+E20261226 20:04:30.352431 281471456378912 main.cc:739] step    7/10 | train loss 11.856244 | lr 1.00e-05 | (178.21 ms | 1437 tok/s | peak used: 22871 MB | peak reserved: 22900 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261226 20:04:30.531223 281471456378912 main.cc:731] SYNC_MEASURE 8 0 0 178.74386 22871 22900
+E20261226 20:04:30.531298 281471456378912 main.cc:739] step    8/10 | train loss 11.761784 | lr 1.00e-05 | (178.74 ms | 1432 tok/s | peak used: 22871 MB | peak reserved: 22900 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261226 20:04:30.707054 281471456378912 main.cc:731] SYNC_MEASURE 9 0 0 175.70553 22871 22900
+E20261226 20:04:30.707125 281471456378912 main.cc:739] step    9/10 | train loss 11.785095 | lr 1.00e-05 | (175.71 ms | 1457 tok/s | peak used: 22871 MB | peak reserved: 22900 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+E20261226 20:04:30.879945 281471456378912 main.cc:731] SYNC_MEASURE 10 0 0 172.77149 22871 22900
+E20261226 20:04:30.880015 281471456378912 main.cc:739] step   10/10 | train loss 11.817258 | lr 1.00e-05 | (172.77 ms | 1482 tok/s | peak used: 22871 MB | peak reserved: 22900 MB, DP=1, TP=1, SP=1, CP=1, PP=1)
+hctxAutoStart called! 
+hcToolsExtPid_UsedPort:53075-33413
+Tracer client send Connect Ack: 0, pid: 53075
+Interact with tools, pid: 53075
+(Tracer): 20:04:33 [INFO ] User process ends execution.
+(Tracer): 20:04:35 [INFO ] Output file: 	/data/bench_out_64g/hctracer/tr10_b4_pure_view/tracer_out-53075.json
+(Tracer): 20:04:35 [INFO ] Tracer ends execution.
